@@ -1,0 +1,9 @@
+{
+ "register_modal": {
+  "id": "registerModal",
+  "visible": true,
+  "heading": "H2:Регистрация"
+ },
+ "summary": "registerModal видна=True, заголовок=H2:Регистрация",
+ "at": "16.12.2026 10:45:29"
+}

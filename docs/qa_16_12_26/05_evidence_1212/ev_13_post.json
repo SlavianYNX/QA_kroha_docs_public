@@ -1,0 +1,10 @@
+{
+ "created": false,
+ "url": "https://cu890693.tw1.ru/register.php",
+ "post": "https://cu890693.tw1.ru/register.php",
+ "resp": {
+  "status": 303,
+  "location": "register.php",
+  "body_err": "Response.text: Response body is unavailable for redirect responses"
+ }
+}

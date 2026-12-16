@@ -1,0 +1,66 @@
+[
+ {
+  "defect": 13,
+  "name": "ev13_filled",
+  "shot": "ev13_filled.png",
+  "at": "14.12.2026 18:46:49"
+ },
+ {
+  "defect": 13,
+  "name": "ev13_result",
+  "shot": "ev13_result.png",
+  "at": "14.12.2026 18:46:49"
+ },
+ {
+  "defect": 13,
+  "name": "password_validation",
+  "verdict": "REGISTRATION BLOCKED",
+  "fact": "created=False, pwd_err=['Пароль — от 8 до 64 символов без пробелов и минимум три вида символов из четырёх: строчные буквы, заглавные буквы, цифры, спецсимволы.'], url=https://cu890693.tw1.ru/register.php",
+  "at": "14.12.2026 18:46:49"
+ },
+ {
+  "defect": 56,
+  "name": "ev56_form",
+  "shot": "ev56_form.png",
+  "at": "14.12.2026 18:46:49"
+ },
+ {
+  "defect": 56,
+  "name": "ev56_after",
+  "shot": "ev56_after.png",
+  "at": "14.12.2026 18:46:49"
+ },
+ {
+  "defect": 56,
+  "name": "loading_message",
+  "verdict": "CHECKING",
+  "fact": "loading_messages=[]",
+  "at": "14.12.2026 18:46:49"
+ },
+ {
+  "defect": 205,
+  "name": "ev205_name_limit",
+  "shot": "ev205_name_limit.png",
+  "at": "14.12.2026 18:46:49"
+ },
+ {
+  "defect": 205,
+  "name": "name_limit_border",
+  "verdict": "CHECKING",
+  "fact": "len=100, border=rgb(234, 217, 192), radius=12px",
+  "at": "14.12.2026 18:46:49"
+ },
+ {
+  "defect": 211,
+  "name": "ev211_city_limit",
+  "shot": "ev211_city_limit.png",
+  "at": "14.12.2026 18:46:49"
+ },
+ {
+  "defect": 211,
+  "name": "city_limit_border",
+  "verdict": "CHECKING",
+  "fact": "len=100, border=rgb(234, 217, 192)",
+  "at": "14.12.2026 18:46:49"
+ }
+]

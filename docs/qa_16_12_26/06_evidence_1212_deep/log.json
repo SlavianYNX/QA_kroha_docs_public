@@ -1,0 +1,151 @@
+[
+ {
+  "defect": 13,
+  "name": "ev13_before",
+  "shot": "ev13_before.png",
+  "at": "14.12.2026 18:41:34"
+ },
+ {
+  "defect": "#13",
+  "name": "error",
+  "verdict": "ERROR",
+  "fact": "Page.evaluate: SyntaxError: Invalid or unexpected token\n    at eval (<anonymous>)\n    at UtilityScript.evaluate (<anonymous>:370:30)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)",
+  "at": "14.12.2026 18:41:34"
+ },
+ {
+  "defect": 14,
+  "name": "ev14_catalog",
+  "shot": "ev14_catalog.png",
+  "at": "14.12.2026 18:41:34"
+ },
+ {
+  "defect": 14,
+  "name": "ev14_upload_form",
+  "shot": "ev14_upload_form.png",
+  "at": "14.12.2026 18:41:34"
+ },
+ {
+  "defect": 14,
+  "name": "file_type_validation",
+  "verdict": "CHECKING",
+  "fact": "accept attribute: no file input",
+  "at": "14.12.2026 18:41:34"
+ },
+ {
+  "defect": 56,
+  "name": "ev56_loading",
+  "shot": "ev56_loading.png",
+  "at": "14.12.2026 18:41:34"
+ },
+ {
+  "defect": "#56",
+  "name": "error",
+  "verdict": "ERROR",
+  "fact": "Page.evaluate: TypeError: Cannot read properties of undefined (reading 'includes')\n    at eval (eval at evaluate (:370:30), <anonymous>:3:44)\n    at Array.filter (<anonymous>)\n    at eval (eval at eva",
+  "at": "14.12.2026 18:41:34"
+ },
+ {
+  "defect": 113,
+  "name": "ev113_catalog",
+  "shot": "ev113_catalog.png",
+  "at": "14.12.2026 18:41:34"
+ },
+ {
+  "defect": 113,
+  "name": "ev113_listing",
+  "shot": "ev113_listing.png",
+  "at": "14.12.2026 18:41:34"
+ },
+ {
+  "defect": 113,
+  "name": "listing_page",
+  "verdict": "CHECKING",
+  "fact": "URL: https://cu890693.tw1.ru/item/97-kukla",
+  "at": "14.12.2026 18:41:34"
+ },
+ {
+  "defect": 198,
+  "name": "ev198_header",
+  "shot": "ev198_header.png",
+  "at": "14.12.2026 18:41:34"
+ },
+ {
+  "defect": 198,
+  "name": "ev198_settings",
+  "shot": "ev198_settings.png",
+  "at": "14.12.2026 18:41:34"
+ },
+ {
+  "defect": 198,
+  "name": "avatar_update",
+  "verdict": "CHECKING",
+  "fact": "header=no avatar in header, settings=no avatar in settings",
+  "at": "14.12.2026 18:41:34"
+ },
+ {
+  "defect": "#205",
+  "name": "error",
+  "verdict": "ERROR",
+  "fact": "Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"input[name=\\\"name\\\"]\")\n    - locator resolved to <input type=\"text\" name=\"name\" required=\"\" id=\"reg-name\" autocomplete=\"name\" da",
+  "at": "14.12.2026 18:41:34"
+ },
+ {
+  "defect": 210,
+  "name": "desc_limit_border",
+  "verdict": "SKIPPED",
+  "fact": "description field not found",
+  "at": "14.12.2026 18:41:34"
+ },
+ {
+  "defect": 237,
+  "name": "ev237_main",
+  "shot": "ev237_main.png",
+  "at": "14.12.2026 18:41:34"
+ },
+ {
+  "defect": 237,
+  "name": "iframe_check",
+  "verdict": "CHECKING",
+  "fact": "x-frame-options=not set",
+  "at": "14.12.2026 18:41:34"
+ },
+ {
+  "defect": 241,
+  "name": "ev241_page9999",
+  "shot": "ev241_page9999.png",
+  "at": "14.12.2026 18:41:34"
+ },
+ {
+  "defect": 241,
+  "name": "page_9999",
+  "verdict": "CHECKING",
+  "fact": "title=Кроха — Объявления и аукционы для детских вещей, bodyLen=665",
+  "at": "14.12.2026 18:41:34"
+ },
+ {
+  "defect": 243,
+  "name": "ev243_register",
+  "shot": "ev243_register.png",
+  "at": "14.12.2026 18:41:34"
+ },
+ {
+  "defect": 243,
+  "name": "register_headings",
+  "verdict": "CHECKING",
+  "fact": "has_h1=True, headings=[{\"tag\": \"H1\", \"text\": \"Такой страницы нет\"}, {\"tag\": \"H2\", \"text\": \"Свежие объявления\"}, {\"tag\": \"H3\", \"text\": \"Кукла\"}, {\"tag\": \"H3\", \"text\": \"QA фото JFIF 44f8f94d\"}, {\"tag\": \"H3\", \"text\": \"QA-ретест-1d0618e5-детскаяигрушкадетскаяигрушкадет\"}, {\"tag\": \"H3\", \"text\": \"QA ретес",
+  "at": "14.12.2026 18:41:34"
+ },
+ {
+  "defect": 234,
+  "name": "ev234_crop",
+  "shot": "ev234_crop.png",
+  "at": "14.12.2026 18:41:34"
+ },
+ {
+  "defect": 234,
+  "name": "crop_editor",
+  "verdict": "CHECKING",
+  "fact": "hasCrop=False, hasRotate=False",
+  "at": "14.12.2026 18:41:34"
+ }
+]
