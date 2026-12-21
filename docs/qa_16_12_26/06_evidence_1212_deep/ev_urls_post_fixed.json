@@ -1,0 +1,9 @@
+{
+ "defect": 0,
+ "name": "ev_urls_post_fixed",
+ "url_cfg": "https://cu890693.tw1.ru/post.php",
+ "url_final": "https://cu890693.tw1.ru/index.php",
+ "title": "Кроха — Объявления и аукционы для детских вещей",
+ "at": "15.12.2026 13:49:40",
+ "note": "заменяет ev_urls_post.png (там была склейка base_url+post.php -> index.php?post -> 404)"
+}

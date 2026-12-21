@@ -1,0 +1,14 @@
+{
+ "field": "#description",
+ "limit": 5000,
+ "state": {
+  "len": 5000,
+  "border": "rgb(201, 111, 74)",
+  "hint": "Достигнут лимит: 5000 символов.",
+  "aria": "false",
+  "real_limit": "5000"
+ },
+ "red": false,
+ "summary": "len=5000 red=False border=rgb(201, 111, 74) hint='Достигнут лимит: 5000 символов.'",
+ "at": "16.12.2026 11:06:17"
+}
