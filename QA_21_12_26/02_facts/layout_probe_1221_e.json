@@ -1,0 +1,281 @@
+{
+  "40_rating_cards": {
+    "total": 20,
+    "withRating": [],
+    "sellerSamples": [
+      "<span class=\"seller\" title=\"Москва\">Москва</span>",
+      "<span class=\"seller\" title=\"Санкт-Петербург\">Санкт-Петербург</span>"
+    ],
+    "sellerCSS": {
+      "textOverflow": "ellipsis",
+      "overflow": "hidden",
+      "ws": "nowrap",
+      "flex": "1 1 100%",
+      "basis": "100%",
+      "maxW": "none",
+      "w": 137
+    }
+  },
+  "197_search": {
+    "found": false,
+    "around": "",
+    "firstStavka": "",
+    "betEls": []
+  },
+  "48_css": {
+    ".review-row": {
+      "text": "Маша ★★★★★ 30.11.2026 Объявление: АААААА",
+      "x": 16,
+      "right": 349,
+      "y": 507,
+      "w": 333,
+      "sw": 329,
+      "cw": 329,
+      "ow": "visible",
+      "ws": "normal",
+      "toh": "clip",
+      "wrap": "normal",
+      "display": "block"
+    },
+    ".review-head": {
+      "text": "Маша ★★★★★ 30.11.2026",
+      "x": 34,
+      "right": 331,
+      "y": 521,
+      "w": 297,
+      "sw": 297,
+      "cw": 297,
+      "ow": "visible",
+      "ws": "normal",
+      "toh": "clip",
+      "wrap": "normal",
+      "display": "flex"
+    },
+    ".review-who": {
+      "text": "Маша ★★★★★",
+      "x": 74,
+      "right": 257,
+      "y": 521,
+      "w": 183,
+      "sw": 183,
+      "cw": 183,
+      "ow": "visible",
+      "ws": "normal",
+      "toh": "clip",
+      "wrap": "normal",
+      "display": "flex"
+    },
+    ".review-who strong": {
+      "text": "Маша",
+      "x": 74,
+      "right": 257,
+      "y": 521,
+      "w": 183,
+      "sw": 183,
+      "cw": 183,
+      "ow": "visible",
+      "ws": "normal",
+      "toh": "clip",
+      "wrap": "anywhere",
+      "display": "block"
+    },
+    ".review-topic": {
+      "text": "Объявление: АААААААААААААААААААААААААААА",
+      "x": 34,
+      "right": 331,
+      "y": 578,
+      "w": 297,
+      "sw": 297,
+      "cw": 297,
+      "ow": "visible",
+      "ws": "normal",
+      "toh": "clip",
+      "wrap": "anywhere",
+      "display": "block"
+    },
+    ".review-topic a": {
+      "text": "АААААААААААААААААААААААААААААААААААААААА",
+      "x": 34,
+      "right": 324,
+      "y": 599,
+      "w": 290,
+      "sw": 0,
+      "cw": 0,
+      "ow": "visible",
+      "ws": "normal",
+      "toh": "clip",
+      "wrap": "anywhere",
+      "display": "inline"
+    }
+  },
+  "12_css": {
+    "article.mng-card": {
+      "text": "На проверке 30.11.2026 Лот на модерации ",
+      "x": 16,
+      "right": 349,
+      "w": 333,
+      "sw": 329,
+      "cw": 329,
+      "ow": "visible",
+      "ws": "normal",
+      "wrap": "normal",
+      "wb": "normal",
+      "display": "flex"
+    },
+    ".mng-body": {
+      "text": "На проверке 30.11.2026 Лот на модерации ",
+      "x": 32,
+      "right": 333,
+      "w": 301,
+      "sw": 301,
+      "cw": 301,
+      "ow": "visible",
+      "ws": "normal",
+      "wrap": "normal",
+      "wb": "normal",
+      "display": "flex"
+    },
+    "h3.mng-title": {
+      "text": "Лот на модерации ретест 30.11.2026",
+      "x": 32,
+      "right": 333,
+      "w": 301,
+      "sw": 301,
+      "cw": 301,
+      "ow": "visible",
+      "ws": "normal",
+      "wrap": "anywhere",
+      "wb": "normal",
+      "display": "block"
+    },
+    "h3.mng-title a": {
+      "text": "Лот на модерации ретест 30.11.2026",
+      "x": 32,
+      "right": 302,
+      "w": 270,
+      "sw": 0,
+      "cw": 0,
+      "ow": "visible",
+      "ws": "normal",
+      "wrap": "anywhere",
+      "wb": "normal",
+      "display": "inline"
+    }
+  },
+  "72_css": {
+    "article.bid-row": {
+      "text": "тест-46e401 1 050 ₽ ваша ставка 1 050 ₽ ",
+      "x": 16,
+      "right": 349,
+      "y": 452,
+      "w": 333,
+      "sw": 329,
+      "cw": 329,
+      "ow": "visible",
+      "ws": "normal",
+      "wrap": "normal",
+      "wb": "normal"
+    },
+    ".bid-row .manage-info": {
+      "text": "тест-46e401 1 050 ₽ ваша ставка 1 050 ₽ ",
+      "x": 32,
+      "right": 333,
+      "y": 468,
+      "w": 301,
+      "sw": 301,
+      "cw": 301,
+      "ow": "visible",
+      "ws": "normal",
+      "wrap": "normal",
+      "wb": "normal"
+    },
+    ".bid-row h3": {
+      "text": "тест-46e401",
+      "x": 32,
+      "right": 333,
+      "y": 468,
+      "w": 301,
+      "sw": 301,
+      "cw": 301,
+      "ow": "visible",
+      "ws": "normal",
+      "wrap": "anywhere",
+      "wb": "normal"
+    },
+    ".bid-row h3 a": {
+      "text": "тест-46e401",
+      "x": 32,
+      "right": 127,
+      "y": 467,
+      "w": 95,
+      "sw": 0,
+      "cw": 0,
+      "ow": "visible",
+      "ws": "normal",
+      "wrap": "anywhere",
+      "wb": "normal"
+    },
+    ".bid-row .manage-actions": {
+      "text": "Выиграно Открыть лот",
+      "x": 32,
+      "right": 333,
+      "y": 620,
+      "w": 301,
+      "sw": 301,
+      "cw": 301,
+      "ow": "visible",
+      "ws": "normal",
+      "wrap": "normal",
+      "wb": "normal"
+    },
+    ".bid-row .manage-actions .btn": {
+      "text": "Открыть лот",
+      "x": 209,
+      "right": 333,
+      "y": 659,
+      "w": 124,
+      "sw": 120,
+      "cw": 120,
+      "ow": "visible",
+      "ws": "normal",
+      "wrap": "normal",
+      "wb": "normal"
+    }
+  },
+  "86_form": {
+    "url": "https://cu890693.tw1.ru/edit_review.php?id=3",
+    "h1": {
+      "tag": "H1",
+      "cls": "",
+      "text": "Изменить отзыв",
+      "x": 16,
+      "right": 349,
+      "w": 333,
+      "sw": 333,
+      "cw": 333,
+      "ow": "visible",
+      "wrap": "normal",
+      "ws": "normal",
+      "html": "<h1>Изменить отзыв</h1>"
+    },
+    "meta": {
+      "tag": "P",
+      "cls": "muted review-edit-meta",
+      "text": "Продавец Маша, лот «АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА",
+      "x": 16,
+      "right": 349,
+      "w": 333,
+      "sw": 333,
+      "cw": 333,
+      "ow": "visible",
+      "wrap": "anywhere",
+      "ws": "normal",
+      "html": "<p class=\"muted review-edit-meta\"> Продавец <strong>Маша</strong>, лот «АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА». После сохранения рядом с отзывом появится пометка, что он изменён, а продавец получит уведомление. </p>"
+    },
+    "form": {
+      "cls": "form-card",
+      "html": "<form class=\"form-card\" data-review-photo-limit=\"3\" method=\"post\" action=\"edit_review.php?id=3\" enctype=\"multipart/form-data\"> <input type=\"hidden\" name=\"csrf\" value=\"<redacted>\"> <div class=\"form-row\"> <label>Оценка</label> <div class=\"review-stars\"> <label class=\"review-star-opt\"> <input type=\"radio\" name=\"rating\" value=\"5\" required=\"\" checked=\"\"> <span>★★★★★</span> </label> <label class=\"review-star-opt\"> <input type=\"radio\" name=\"rating\" value=\"4\" required=\"\"> <span>★★★★☆</span> </label> <label class=\"review-star-opt\"> <input type=\"radio\" name=\"rating\" value=\"3\" required=\"\"> <span>★★★☆☆</span> </label> <label class=\"review-star-opt\"> <input type=\"radio\" name=\"rating\" value=\"2\" required=\"\"> <span>★★☆☆☆</span> </label> <label class=\"review-star-opt\"> <input type=\"radio\" name=\"rating\" value=\"1\" required=\"\"> <span>★☆☆☆☆</span> </label> </div> </div> <div class=\"form-row\"> <label for=\"text\">Текст отзыва</label> <textarea id=\"text\" name=\"text\" rows=\"4\" placeholder=\"Как прошла сделка? (необязательно)\" data-text-maxlength=\"500\" aria-describedby=\"char-limit-1\">Хороший лот, всё быстро и понятно.</textarea><small class=\"char-limit\" aria-live=\"polite\" id=\"char-limit-1\" hidden=\"\"></small> <span class=\"hint\">До 500 символов.</span> </div> <div class=\"form-row\"> <label for=\"review_photos\">Добавить фото</label> <input type=\"file\" id=\"review_photos\" name=\"review_photos[]\" multiple=\"\" accept=\"image/jpeg,image/png,image/webp\"> <span class=\"hint\">JPG, PNG или WebP, до 3"
+    },
+    "mainText": "Изменить отзыв Продавец Маша, лот «АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА». После сохранения рядом с отзывом появится пометка, что он изменён, а продавец получит уведомление. Оценка ★★★★★ ★★★★☆ ★★★☆☆ ★★☆☆☆ ★☆☆☆☆ Текст отзыва До 500 символов. Добавить фото JPG, PNG или WebP, до 3 снимков всего. Сохранить Отмена"
+  }
+}

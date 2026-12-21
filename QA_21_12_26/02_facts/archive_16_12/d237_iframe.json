@@ -1,0 +1,8 @@
+{
+  "iframe_src": "https://cu890693.tw1.ru/index.php",
+  "dom_access": "null (cross-origin: same-origin policy)",
+  "rendered": true,
+  "note": "сайт виден внутри красной рамки на скриншоте; DOM недоступен хосту из-за same-origin policy (это норма). X-Frame-Options в ответе стенда отсутствует (http/236_237_239_245_headers.json)",
+  "summary": "iframe заполнен контентом стенда (рендер виден на скриншоте)",
+  "at": "16.12.2026 10:45:29"
+}

@@ -1,0 +1,194 @@
+# Реестр требований маркетплейса «Кроха»
+# Источник истины для автоматизации требований.
+# Каждое требование: id, title, area, priority, source, linked_defects, automatable, accepted_criteria
+# Версия: 01.12.2026
+
+version: "1.0"
+stand: "https://cu890693.tw1.ru/index.php"
+generated: "01.12.2026"
+
+requirements:
+  - id: "REQ-AUTH-001"
+    title: "Валидация поля «Имя» при регистрации"
+    area: "auth"
+    priority: "P0"
+    source: "registry"
+    linked_defects: [1, 3, 4, 5, 6, 13, 23, 55, 156, 208, 212]
+    automatable: true
+    accepted_criteria:
+      - "Латиница в имени отклоняется с ошибкой валидации"
+      - "Цифры в имени отклоняются с ошибкой валидации"
+      - "Спецсимволы в имени отклоняются с ошибкой валидации"
+      - "Имя более 100 символов обрезается до 100"
+      - "Пароль менее 8 символов отклоняется с подсказкой требований"
+      - "Email 320 символов не принимается (лимит 254)"
+      - "Выделение текста в модалке не закрывает модалку и не сбрасывает ввод"
+      - "Иконка «Глаз» не перекрывает длинный пароль, фон прозрачный"
+
+  - id: "REQ-AUTH-002"
+    title: "Авторизация через модалку входа"
+    area: "auth"
+    priority: "P0"
+    source: "registry"
+    linked_defects: [2, 31, 44, 139, 159, 168, 209, 213, 214, 215]
+    automatable: true
+    accepted_criteria:
+      - "Модалка входа открывается по ссылке «Войти»"
+      - "Клик вне модалки не закрывает её"
+      - "Переключение на регистрацию внутри модалки работает"
+      - "Вход с корректными учётными данными успешный"
+      - "Поле пароля маскируется, иконка «Глаз» работает"
+
+  - id: "REQ-FORM-001"
+    title: "Валидация формы создания лота"
+    area: "form"
+    priority: "P0"
+    source: "registry"
+    linked_defects: [9, 10, 14, 15, 16, 119, 152, 153, 154, 155, 179, 180, 192, 205, 206, 207, 210, 211, 216, 226, 227, 228]
+    automatable: true
+    accepted_criteria:
+      - "Пустые обязательные поля подсвечиваются при сабмите"
+      - "Лимиты символов в полях лота соблюдаются"
+      - "Спецсимволы и латиница в полях валидируются"
+      - "jfif-файл не принимается как фото лота"
+      - "Счётчик символов отображает достижение лимита"
+
+  - id: "REQ-CAT-001"
+    title: "Каталог и фильтры поиска"
+    area: "catalog"
+    priority: "P0"
+    source: "registry"
+    linked_defects: [26, 27, 28, 29, 45, 57, 58, 71, 74, 80, 81, 98, 100, 107, 121, 133, 140, 145, 146, 147, 150, 151, 161, 163, 167, 170, 171, 172, 173, 176, 177, 182, 199, 203, 219, 220, 221, 222]
+    automatable: true
+    accepted_criteria:
+      - "Каталог отображает карточки лотов"
+      - "Фильтры по цене и возрасту применяются"
+      - "Поиск с подсказками (suggest) работает"
+      - "Страница 9999 не отдаёт контент вместо 404"
+      - "Несуществующий лот отдаёт 404"
+
+  - id: "REQ-ACC-001"
+    title: "Личный кабинет и действия пользователя"
+    area: "account"
+    priority: "P0"
+    source: "registry"
+    linked_defects: [19, 20, 21, 22, 30, 38, 39, 43, 51, 56, 63, 109, 110, 112, 117, 123, 125, 148, 165, 184, 188, 189, 198, 223, 224, 225]
+    automatable: true
+    accepted_criteria:
+      - "Кабинет доступен только после входа"
+      - "Повторная отправка кода подтверждения телефона не сбрасывает верификацию"
+      - "Аватар обновляется после загрузки нового файла"
+      - "Возврат средств (форма, лимиты символов) работает"
+      - "Кнопка «Опубликовать» публикует лот без обхода модерации"
+  - id: "REQ-ADM-001"
+    title: "Админка и модерация контента"
+    area: "admin"
+    priority: "P1"
+    source: "registry"
+    linked_defects: [41, 65, 94, 95, 96, 129, 130, 134, 135, 136, 137, 138, 141, 142, 143, 144, 149, 181]
+    automatable: partial
+    accepted_criteria:
+      - "Модератор может одобрять/отклонять лоты"
+      - "Публикация без модерации невозможна"
+      - "Способ повторного открытия resolved-спора отсутствует (продуктовый вопрос)"
+
+  - id: "REQ-SOC-001"
+    title: "Отзывы, уведомления, сделки"
+    area: "social"
+    priority: "P1"
+    source: "registry"
+    linked_defects: [79, 84, 101, 102, 103, 105, 106, 116, 120, 166, 190, 195, 217, 218]
+    automatable: partial
+    accepted_criteria:
+      - "Отзывы к лотам добавляются и отображаются"
+      - "Уведомления доставляются"
+      - "Заявка «Хочу купить» работает после подготовки throwaway-данных"
+
+  - id: "REQ-CAR-001"
+    title: "Носители, оплата, возврат денег, город в datalist"
+    area: "carry"
+    priority: "P1"
+    source: "registry"
+    linked_defects: [7, 8, 17, 18, 24, 52, 85, 99, 108, 126, 160, 169, 178, 193, 204]
+    automatable: partial
+    accepted_criteria:
+      - "Город в нативном datalist выбирается (ручная проверка в Яндекс Браузере)"
+      - "Сброс пароля: HTTP 500 не возникает, письмо приходит"
+      - "Возврат средств: форма и лимиты символов"
+
+  - id: "REQ-UNB-001"
+    title: "P0-Recheck-after-fix сценарии (сессия, пагинатор, лот на 2-й странице)"
+    area: "unblock"
+    priority: "P0"
+    source: "registry"
+    linked_defects: [32, 33, 34, 35, 37, 42, 46, 47, 49, 50, 53, 54, 64, 69, 78, 83, 88, 89, 90, 92, 114, 128, 131, 157, 158, 186]
+    automatable: partial
+    accepted_criteria:
+      - "Сессия не теряется после фикса login()"
+      - "Пагинатор на account.php?tab=listings работает"
+      - "Лот на 2-й странице доступен"
+
+  - id: "REQ-LAY-001"
+    title: "Адаптивная вёрстка (375–1920)"
+    area: "layout"
+    priority: "P1"
+    source: "registry"
+    linked_defects: [11, 12, 36, 40, 46, 48, 53, 59, 61, 67, 68, 69, 70, 72, 73, 75, 76, 77, 78, 83, 86, 88, 89, 90, 104, 115, 131, 186, 196, 197, 202]
+    automatable: true
+    accepted_criteria:
+      - "Нет горизонтального скролла на 375×812"
+      - "Длинные строки без пробелов не ломают карточки/таблицы/чат"
+      - "a.compare-title на 375px не выходит за границы экрана (right ≤ 375)"
+      - "Статусы, цены, даты консистентны на всех viewport"
+
+  - id: "REQ-XBR-001"
+    title: "Кросс-браузерная совместимость (Chromium / Firefox)"
+    area: "cross-browser"
+    priority: "P1"
+    source: "qa_layer"
+    linked_defects: []
+    automatable: true
+    accepted_criteria:
+      - "Auth open, login, catalog, suggest, form validation, item page — одинаково в Chromium и Firefox"
+      - "Нет расхождений вердиктов между браузерами"
+
+  - id: "REQ-SEC-001"
+    title: "Безопасность: заголовки, куки, HTTPS, CSRF, XSS"
+    area: "security"
+    priority: "P0"
+    source: "qa_layer"
+    linked_defects: []
+    automatable: true
+    accepted_criteria:
+      - "CSP, X-Frame-Options, X-Content-Type-Options, HSTS присутствуют"
+      - "Сессионные куки: HttpOnly, Secure, SameSite"
+      - "HTTP редиректит на HTTPS"
+      - "Все POST-формы имеют CSRF-токен"
+      - "Отражённый XSS отсутствует"
+      - "Нет mixed content"
+
+  - id: "REQ-A11Y-001"
+    title: "Доступность: alt, label, заголовки, lang, дубли ID"
+    area: "a11y"
+    priority: "P2"
+    source: "qa_layer"
+    linked_defects: []
+    automatable: true
+    accepted_criteria:
+      - "html имеет атрибут lang"
+      - "Каждая страница имеет один H1, без пропуска уровней"
+      - "Все img имеют alt, все поля — label/aria-label"
+      - "Нет дублей ID и tabindex > 0"
+      - "target=_blank имеет rel=noopener"
+
+  - id: "REQ-PERF-001"
+    title: "Производительность: TTFB, DCL, load, вес страницы"
+    area: "perf"
+    priority: "P2"
+    source: "qa_layer"
+    linked_defects: []
+    automatable: true
+    accepted_criteria:
+      - "TTFB < 1 с, DCL < 3.5 с, load < 6 с"
+      - "< 150 запросов, < 5 МБ на страницу"
+      - "Нет HTTP 5xx на ключевых страницах"

@@ -1,0 +1,118 @@
+{
+  "chat_1280": {
+    "head": {
+      "x": 651,
+      "right": 1173,
+      "w": 522,
+      "h": 58,
+      "sw": 522,
+      "cw": 522,
+      "disp": "flex",
+      "vis": "visible",
+      "ow": "visible",
+      "ws": "normal",
+      "toh": "clip"
+    },
+    "user": {
+      "x": 711,
+      "right": 751,
+      "w": 40,
+      "h": 33,
+      "sw": 40,
+      "cw": 40,
+      "disp": "flex",
+      "vis": "visible",
+      "ow": "visible",
+      "ws": "normal",
+      "toh": "clip"
+    },
+    "info": {
+      "x": 751,
+      "right": 751,
+      "w": 0,
+      "h": 33,
+      "sw": 0,
+      "cw": 0,
+      "disp": "flex",
+      "vis": "visible",
+      "ow": "visible",
+      "ws": "normal",
+      "toh": "clip"
+    },
+    "name": {
+      "x": 751,
+      "right": 751,
+      "w": 0,
+      "h": 18,
+      "sw": 1228,
+      "cw": 0,
+      "disp": "block",
+      "vis": "visible",
+      "ow": "hidden",
+      "ws": "nowrap",
+      "toh": "ellipsis"
+    },
+    "doc": {
+      "sw": 1270,
+      "cw": 1280
+    }
+  },
+  "chat_1920": {
+    "head": {
+      "x": 971,
+      "right": 1493,
+      "w": 522,
+      "h": 58,
+      "sw": 522,
+      "cw": 522,
+      "disp": "flex",
+      "vis": "visible",
+      "ow": "visible",
+      "ws": "normal",
+      "toh": "clip"
+    },
+    "user": {
+      "x": 1031,
+      "right": 1071,
+      "w": 40,
+      "h": 33,
+      "sw": 40,
+      "cw": 40,
+      "disp": "flex",
+      "vis": "visible",
+      "ow": "visible",
+      "ws": "normal",
+      "toh": "clip"
+    },
+    "info": {
+      "x": 1071,
+      "right": 1071,
+      "w": 0,
+      "h": 33,
+      "sw": 0,
+      "cw": 0,
+      "disp": "flex",
+      "vis": "visible",
+      "ow": "visible",
+      "ws": "normal",
+      "toh": "clip"
+    },
+    "name": {
+      "x": 1071,
+      "right": 1071,
+      "w": 0,
+      "h": 18,
+      "sw": 1228,
+      "cw": 0,
+      "disp": "block",
+      "vis": "visible",
+      "ow": "hidden",
+      "ws": "nowrap",
+      "toh": "ellipsis"
+    },
+    "doc": {
+      "sw": 1910,
+      "cw": 1920
+    }
+  }
+}

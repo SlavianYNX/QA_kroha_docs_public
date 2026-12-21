@@ -1,0 +1,782 @@
+{
+  "date": "21.12.2026",
+  "registry": "Дефекты_Кроха_15_12_26.xlsx",
+  "in_registry": 243,
+  "M": {
+    "agree": 168,
+    "conflict": 72,
+    "empty": 3,
+    "missing_sweep": 0,
+    "only_registry": [],
+    "conflict_ids": [
+      10,
+      12,
+      15,
+      17,
+      36,
+      39,
+      40,
+      43,
+      48,
+      54,
+      56,
+      57,
+      59,
+      61,
+      65,
+      66,
+      67,
+      68,
+      70,
+      72,
+      73,
+      75,
+      86,
+      95,
+      99,
+      104,
+      106,
+      108,
+      115,
+      117,
+      121,
+      125,
+      126,
+      132,
+      133,
+      137,
+      138,
+      144,
+      148,
+      151,
+      160,
+      170,
+      171,
+      172,
+      173,
+      174,
+      178,
+      181,
+      185,
+      190,
+      193,
+      196,
+      197,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      210,
+      211,
+      214,
+      215,
+      216,
+      220,
+      222,
+      223,
+      224,
+      225,
+      228,
+      237
+    ],
+    "empty_ids": [
+      227,
+      231,
+      232
+    ],
+    "conflicts": [
+      {
+        "id": 10,
+        "registry": "NOT APPLICABLE",
+        "registry_verdict": "BLOCKED",
+        "sweep": "PASS"
+      },
+      {
+        "id": 12,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 15,
+        "registry": "NOT APPLICABLE",
+        "registry_verdict": "BLOCKED",
+        "sweep": "PASS"
+      },
+      {
+        "id": 17,
+        "registry": "NOT APPLICABLE",
+        "registry_verdict": "BLOCKED",
+        "sweep": "PASS"
+      },
+      {
+        "id": 36,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 39,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 40,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 43,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 48,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 54,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 56,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 57,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 59,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 61,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 65,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 66,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 67,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 68,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 70,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 72,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 73,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 75,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 86,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 95,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 99,
+        "registry": "NOT APPLICABLE",
+        "registry_verdict": "BLOCKED",
+        "sweep": "PASS"
+      },
+      {
+        "id": 104,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 106,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 108,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 115,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 117,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 121,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 125,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 126,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 132,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 133,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 137,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 138,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 144,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 148,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 151,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 160,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 170,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 171,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 172,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 173,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 174,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 178,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 181,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 185,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 190,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 193,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 196,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 197,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 200,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 201,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 202,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 203,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 204,
+        "registry": "NOT APPLICABLE",
+        "registry_verdict": "BLOCKED",
+        "sweep": "PASS"
+      },
+      {
+        "id": 205,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 206,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 210,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 211,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 214,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 215,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 216,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 220,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 222,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 223,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 224,
+        "registry": "FAILED",
+        "registry_verdict": "FAIL",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 225,
+        "registry": "PASSED",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 228,
+        "registry": "FAIL",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 237,
+        "registry": "FAIL",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      }
+    ]
+  },
+  "N": {
+    "agree": 208,
+    "conflict": 35,
+    "empty": 0,
+    "missing_sweep": 0,
+    "only_registry": [],
+    "conflict_ids": [
+      12,
+      36,
+      40,
+      48,
+      56,
+      57,
+      59,
+      61,
+      66,
+      67,
+      68,
+      70,
+      72,
+      73,
+      75,
+      86,
+      104,
+      115,
+      117,
+      121,
+      132,
+      143,
+      173,
+      196,
+      197,
+      202,
+      203,
+      205,
+      206,
+      210,
+      211,
+      216,
+      223,
+      224,
+      237
+    ],
+    "empty_ids": [],
+    "conflicts": [
+      {
+        "id": 12,
+        "registry": "Воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 36,
+        "registry": "Воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 40,
+        "registry": "Воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 48,
+        "registry": "Воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 56,
+        "registry": "Воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 57,
+        "registry": "Не воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 59,
+        "registry": "Воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 61,
+        "registry": "Воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 66,
+        "registry": "Не воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 67,
+        "registry": "Воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 68,
+        "registry": "Воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 70,
+        "registry": "Воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 72,
+        "registry": "Воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 73,
+        "registry": "Воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 75,
+        "registry": "Воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 86,
+        "registry": "Воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 104,
+        "registry": "Воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 115,
+        "registry": "Воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 117,
+        "registry": "Не воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 121,
+        "registry": "Не воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 132,
+        "registry": "Не воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 143,
+        "registry": "Не проверено — нет данных/механики",
+        "registry_verdict": "BLOCKED",
+        "sweep": "PASS"
+      },
+      {
+        "id": 173,
+        "registry": "Не воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 196,
+        "registry": "Воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 197,
+        "registry": "Воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "FAIL",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 202,
+        "registry": "Воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 203,
+        "registry": "Не воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 205,
+        "registry": "Воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "FAIL",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 206,
+        "registry": "Воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "FAIL",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 210,
+        "registry": "Воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "FAIL",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 211,
+        "registry": "Воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "FAIL",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 216,
+        "registry": "Воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "FAIL",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 223,
+        "registry": "Не воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 224,
+        "registry": "Не воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 237,
+        "registry": "Воспроизводится — Win11/Yandex 26.8",
+        "registry_verdict": "FAIL",
+        "sweep": "PASS"
+      }
+    ]
+  }
+}

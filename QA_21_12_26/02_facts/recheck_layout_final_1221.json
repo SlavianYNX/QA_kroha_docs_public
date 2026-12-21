@@ -1,0 +1,4772 @@
+{
+  "11": {
+    "verdict": "FAIL",
+    "fact": "375x812: горизонтальный скролл документа: 365 → 1299 (окно 375); не переносится: <div.item-desc> «АААААААААААААААААААААААА» x=16..349 y=1288..1313 w=333 h=25 scroll=1283/333 wrap=normal ov=visible ellipsis=0; описание не переносится и переполняет блок: <div.item-desc> «АААААААААААААААААААААААА» x=16..349 y=1288..1313 w=333 h=25 scroll=1283/333 wrap=normal ov=visible ellipsis=0 || 768x1024: горизонтальный скролл документа: 758 → 1303 (окно 768); не переносится: <div.item-desc> «АААААААААААААААААААААААА» x=20..738 y=1276..1301 w=718 h=25 scroll=1283/718 wrap=normal ov=visible ellipsis=0; описание не переносится и переполняет блок: <div.item-desc> «АААААААААААААААААААААААА» x=20..738 y=1276..1301 w=718 h=25 scroll=1283/718 wrap=normal ov=visible ellipsis=0",
+    "shot": "vera1221_11_375x812.png, vera1221_11_768x1024.png",
+    "details": [
+      {
+        "vp": "375x812",
+        "verdict": "FAIL",
+        "fact": "горизонтальный скролл документа: 365 → 1299 (окно 375); не переносится: <div.item-desc> «АААААААААААААААААААААААА» x=16..349 y=1288..1313 w=333 h=25 scroll=1283/333 wrap=normal ov=visible ellipsis=0; описание не переносится и переполняет блок: <div.item-desc> «АААААААААААААААААААААААА» x=16..349 y=1288..1313 w=333 h=25 scroll=1283/333 wrap=normal ov=visible ellipsis=0",
+        "issues": [
+          "горизонтальный скролл документа: 365 → 1299 (окно 375)",
+          "не переносится: <div.item-desc> «АААААААААААААААААААААААА» x=16..349 y=1288..1313 w=333 h=25 scroll=1283/333 wrap=normal ov=visible ellipsis=0",
+          "описание не переносится и переполняет блок: <div.item-desc> «АААААААААААААААААААААААА» x=16..349 y=1288..1313 w=333 h=25 scroll=1283/333 wrap=normal ov=visible ellipsis=0"
+        ],
+        "measure": {
+          "before": {
+            "doc": {
+              "sw": 365,
+              "cw": 375,
+              "vw": 375
+            },
+            "observes": {
+              ".item-info": [
+                {
+                  "tag": "div",
+                  "cls": "item-info",
+                  "text": "Коляски Новое Новое с биркой Развивающий",
+                  "x": 16,
+                  "y": 492,
+                  "right": 349,
+                  "bottom": 1338,
+                  "w": 333,
+                  "h": 845,
+                  "sw": 333,
+                  "cw": 333,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": "h1.item-title",
+                "tag": "h1",
+                "cls": "item-title",
+                "text": "Развивающий коврик ретест 20261125174416",
+                "x": 16,
+                "y": 600,
+                "right": 349,
+                "bottom": 658,
+                "w": 333,
+                "h": 58,
+                "sw": 333,
+                "cw": 333,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              },
+              {
+                "sel": ".item-desc",
+                "tag": "div",
+                "cls": "item-desc",
+                "text": "Описание Тестовое состояние хорошее, сам",
+                "x": 16,
+                "y": 1144,
+                "right": 349,
+                "bottom": 1228,
+                "w": 333,
+                "h": 83,
+                "sw": 333,
+                "cw": 333,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              }
+            ]
+          },
+          "after": {
+            "doc": {
+              "sw": 1299,
+              "cw": 375,
+              "vw": 375
+            },
+            "observes": {
+              ".item-info": [
+                {
+                  "tag": "div",
+                  "cls": "item-info",
+                  "text": "Коляски Новое Новое с биркой ААААААААААА",
+                  "x": 16,
+                  "y": 492,
+                  "right": 349,
+                  "bottom": 1423,
+                  "w": 333,
+                  "h": 931,
+                  "sw": 1283,
+                  "cw": 333,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": "h1.item-title",
+                "tag": "h1",
+                "cls": "item-title",
+                "text": "АААААААААААААААААААААААААААААААААААААААА",
+                "x": 16,
+                "y": 600,
+                "right": 349,
+                "bottom": 802,
+                "w": 333,
+                "h": 202,
+                "sw": 333,
+                "cw": 333,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              },
+              {
+                "sel": ".item-desc",
+                "tag": "div",
+                "cls": "item-desc",
+                "text": "АААААААААААААААААААААААААААААААААААААААА",
+                "x": 16,
+                "y": 1288,
+                "right": 349,
+                "bottom": 1313,
+                "w": 333,
+                "h": 25,
+                "sw": 1283,
+                "cw": 333,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              }
+            ],
+            "actions": []
+          },
+          "vw": 375,
+          "vh": 812,
+          "targets": 2
+        }
+      },
+      {
+        "vp": "768x1024",
+        "verdict": "FAIL",
+        "fact": "горизонтальный скролл документа: 758 → 1303 (окно 768); не переносится: <div.item-desc> «АААААААААААААААААААААААА» x=20..738 y=1276..1301 w=718 h=25 scroll=1283/718 wrap=normal ov=visible ellipsis=0; описание не переносится и переполняет блок: <div.item-desc> «АААААААААААААААААААААААА» x=20..738 y=1276..1301 w=718 h=25 scroll=1283/718 wrap=normal ov=visible ellipsis=0",
+        "issues": [
+          "горизонтальный скролл документа: 758 → 1303 (окно 768)",
+          "не переносится: <div.item-desc> «АААААААААААААААААААААААА» x=20..738 y=1276..1301 w=718 h=25 scroll=1283/718 wrap=normal ov=visible ellipsis=0",
+          "описание не переносится и переполняет блок: <div.item-desc> «АААААААААААААААААААААААА» x=20..738 y=1276..1301 w=718 h=25 scroll=1283/718 wrap=normal ov=visible ellipsis=0"
+        ],
+        "measure": {
+          "before": {
+            "doc": {
+              "sw": 758,
+              "cw": 768,
+              "vw": 768
+            },
+            "observes": {
+              ".item-info": [
+                {
+                  "tag": "div",
+                  "cls": "item-info",
+                  "text": "Коляски Новое Новое с биркой Развивающий",
+                  "x": 20,
+                  "y": 699,
+                  "right": 738,
+                  "bottom": 1373,
+                  "w": 718,
+                  "h": 674,
+                  "sw": 718,
+                  "cw": 718,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": "h1.item-title",
+                "tag": "h1",
+                "cls": "item-title",
+                "text": "Развивающий коврик ретест 20261125174416",
+                "x": 20,
+                "y": 747,
+                "right": 738,
+                "bottom": 776,
+                "w": 718,
+                "h": 29,
+                "sw": 718,
+                "cw": 718,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              },
+              {
+                "sel": ".item-desc",
+                "tag": "div",
+                "cls": "item-desc",
+                "text": "Описание Тестовое состояние хорошее, сам",
+                "x": 20,
+                "y": 1218,
+                "right": 738,
+                "bottom": 1277,
+                "w": 718,
+                "h": 59,
+                "sw": 718,
+                "cw": 718,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              }
+            ]
+          },
+          "after": {
+            "doc": {
+              "sw": 1303,
+              "cw": 768,
+              "vw": 768
+            },
+            "observes": {
+              ".item-info": [
+                {
+                  "tag": "div",
+                  "cls": "item-info",
+                  "text": "Коляски Новое Новое с биркой ААААААААААА",
+                  "x": 20,
+                  "y": 699,
+                  "right": 738,
+                  "bottom": 1397,
+                  "w": 718,
+                  "h": 697,
+                  "sw": 1283,
+                  "cw": 718,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": "h1.item-title",
+                "tag": "h1",
+                "cls": "item-title",
+                "text": "АААААААААААААААААААААААААААААААААААААААА",
+                "x": 20,
+                "y": 747,
+                "right": 738,
+                "bottom": 834,
+                "w": 718,
+                "h": 86,
+                "sw": 718,
+                "cw": 718,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              },
+              {
+                "sel": ".item-desc",
+                "tag": "div",
+                "cls": "item-desc",
+                "text": "АААААААААААААААААААААААААААААААААААААААА",
+                "x": 20,
+                "y": 1276,
+                "right": 738,
+                "bottom": 1301,
+                "w": 718,
+                "h": 25,
+                "sw": 1283,
+                "cw": 718,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              }
+            ],
+            "actions": []
+          },
+          "vw": 768,
+          "vh": 1024,
+          "targets": 2
+        }
+      }
+    ],
+    "date": "21.12.2026"
+  },
+  "12": {
+    "verdict": "PASS",
+    "fact": "375x812: название <a.> «АААААААААААААААААААААААА» x=32..322 y=1195..1296 w=290 h=101 scroll=0/0 wrap=anywhere ov=visible ellipsis=0; карточка <article.mng-card is-closed> «На проверке 30.11.2026 А» x=16..349 y=960..1432 w=333 h=473 scroll=329/329 wrap=normal ov=visible ellipsis=0; h3 <h3.mng-title> «АААААААААААААААААААААААА» x=32..333 y=1195..1297 w=301 h=101 scroll=301/301 wrap=anywhere ov=visible ellipsis=0 || 768x1024: название <a.> «АААААААААААААААААААААААА» x=182..718 y=718..779 w=536 h=61 scroll=0/0 wrap=anywhere ov=visible ellipsis=0; карточка <article.mng-card is-closed> «На проверке 30.11.2026 А» x=20..738 y=666..905 w=718 h=239 scroll=714/714 wrap=normal ov=visible ellipsis=0; h3 <h3.mng-title> «АААААААААААААААААААААААА» x=182..722 y=718..779 w=540 h=61 scroll=540/540 wrap=anywhere ov=visible ellipsis=0",
+    "shot": "vera1221_12_375x812.png, vera1221_12_768x1024.png",
+    "details": [
+      {
+        "vp": "375x812",
+        "verdict": "PASS",
+        "fact": "название <a.> «АААААААААААААААААААААААА» x=32..322 y=1195..1296 w=290 h=101 scroll=0/0 wrap=anywhere ov=visible ellipsis=0; карточка <article.mng-card is-closed> «На проверке 30.11.2026 А» x=16..349 y=960..1432 w=333 h=473 scroll=329/329 wrap=normal ov=visible ellipsis=0; h3 <h3.mng-title> «АААААААААААААААААААААААА» x=32..333 y=1195..1297 w=301 h=101 scroll=301/301 wrap=anywhere ov=visible ellipsis=0",
+        "issues": [],
+        "measure": {
+          "before": {
+            "doc": {
+              "sw": 365,
+              "cw": 375,
+              "vw": 375
+            },
+            "observes": {
+              "article.mng-card": [
+                {
+                  "tag": "article",
+                  "cls": "mng-card is-closed",
+                  "text": "На проверке 30.11.2026 Лот на модерации ",
+                  "x": 16,
+                  "y": 960,
+                  "right": 349,
+                  "bottom": 1351,
+                  "w": 333,
+                  "h": 392,
+                  "sw": 329,
+                  "cw": 329,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ],
+              "h3.mng-title": [
+                {
+                  "tag": "h3",
+                  "cls": "mng-title",
+                  "text": "Лот на модерации ретест 30.11.2026",
+                  "x": 32,
+                  "y": 1195,
+                  "right": 333,
+                  "bottom": 1216,
+                  "w": 301,
+                  "h": 20,
+                  "sw": 301,
+                  "cw": 301,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": "article.mng-card h3.mng-title a",
+                "tag": "a",
+                "cls": "",
+                "text": "Лот на модерации ретест 30.11.2026",
+                "x": 32,
+                "y": 1195,
+                "right": 302,
+                "bottom": 1215,
+                "w": 270,
+                "h": 20,
+                "sw": 0,
+                "cw": 0,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "inline",
+                "ellipsis": false
+              }
+            ]
+          },
+          "after": {
+            "doc": {
+              "sw": 365,
+              "cw": 375,
+              "vw": 375
+            },
+            "observes": {
+              "article.mng-card": [
+                {
+                  "tag": "article",
+                  "cls": "mng-card is-closed",
+                  "text": "На проверке 30.11.2026 ААААААААААААААААА",
+                  "x": 16,
+                  "y": 960,
+                  "right": 349,
+                  "bottom": 1432,
+                  "w": 333,
+                  "h": 473,
+                  "sw": 329,
+                  "cw": 329,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ],
+              "h3.mng-title": [
+                {
+                  "tag": "h3",
+                  "cls": "mng-title",
+                  "text": "АААААААААААААААААААААААААААААААААААААААА",
+                  "x": 32,
+                  "y": 1195,
+                  "right": 333,
+                  "bottom": 1297,
+                  "w": 301,
+                  "h": 101,
+                  "sw": 301,
+                  "cw": 301,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": "article.mng-card h3.mng-title a",
+                "tag": "a",
+                "cls": "",
+                "text": "АААААААААААААААААААААААААААААААААААААААА",
+                "x": 32,
+                "y": 1195,
+                "right": 322,
+                "bottom": 1296,
+                "w": 290,
+                "h": 101,
+                "sw": 0,
+                "cw": 0,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "inline",
+                "ellipsis": false
+              }
+            ],
+            "actions": []
+          },
+          "vw": 375,
+          "vh": 812,
+          "targets": 1
+        }
+      },
+      {
+        "vp": "768x1024",
+        "verdict": "PASS",
+        "fact": "название <a.> «АААААААААААААААААААААААА» x=182..718 y=718..779 w=536 h=61 scroll=0/0 wrap=anywhere ov=visible ellipsis=0; карточка <article.mng-card is-closed> «На проверке 30.11.2026 А» x=20..738 y=666..905 w=718 h=239 scroll=714/714 wrap=normal ov=visible ellipsis=0; h3 <h3.mng-title> «АААААААААААААААААААААААА» x=182..722 y=718..779 w=540 h=61 scroll=540/540 wrap=anywhere ov=visible ellipsis=0",
+        "issues": [],
+        "measure": {
+          "before": {
+            "doc": {
+              "sw": 758,
+              "cw": 768,
+              "vw": 768
+            },
+            "observes": {
+              "article.mng-card": [
+                {
+                  "tag": "article",
+                  "cls": "mng-card is-closed",
+                  "text": "На проверке 30.11.2026 Лот на модерации ",
+                  "x": 20,
+                  "y": 666,
+                  "right": 738,
+                  "bottom": 864,
+                  "w": 718,
+                  "h": 198,
+                  "sw": 714,
+                  "cw": 714,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ],
+              "h3.mng-title": [
+                {
+                  "tag": "h3",
+                  "cls": "mng-title",
+                  "text": "Лот на модерации ретест 30.11.2026",
+                  "x": 182,
+                  "y": 718,
+                  "right": 722,
+                  "bottom": 738,
+                  "w": 540,
+                  "h": 20,
+                  "sw": 540,
+                  "cw": 540,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": "article.mng-card h3.mng-title a",
+                "tag": "a",
+                "cls": "",
+                "text": "Лот на модерации ретест 30.11.2026",
+                "x": 182,
+                "y": 718,
+                "right": 452,
+                "bottom": 738,
+                "w": 270,
+                "h": 20,
+                "sw": 0,
+                "cw": 0,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "inline",
+                "ellipsis": false
+              }
+            ]
+          },
+          "after": {
+            "doc": {
+              "sw": 758,
+              "cw": 768,
+              "vw": 768
+            },
+            "observes": {
+              "article.mng-card": [
+                {
+                  "tag": "article",
+                  "cls": "mng-card is-closed",
+                  "text": "На проверке 30.11.2026 ААААААААААААААААА",
+                  "x": 20,
+                  "y": 666,
+                  "right": 738,
+                  "bottom": 905,
+                  "w": 718,
+                  "h": 239,
+                  "sw": 714,
+                  "cw": 714,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ],
+              "h3.mng-title": [
+                {
+                  "tag": "h3",
+                  "cls": "mng-title",
+                  "text": "АААААААААААААААААААААААААААААААААААААААА",
+                  "x": 182,
+                  "y": 718,
+                  "right": 722,
+                  "bottom": 779,
+                  "w": 540,
+                  "h": 61,
+                  "sw": 540,
+                  "cw": 540,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": "article.mng-card h3.mng-title a",
+                "tag": "a",
+                "cls": "",
+                "text": "АААААААААААААААААААААААААААААААААААААААА",
+                "x": 182,
+                "y": 718,
+                "right": 718,
+                "bottom": 779,
+                "w": 536,
+                "h": 61,
+                "sw": 0,
+                "cw": 0,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "inline",
+                "ellipsis": false
+              }
+            ],
+            "actions": []
+          },
+          "vw": 768,
+          "vh": 1024,
+          "targets": 1
+        }
+      }
+    ],
+    "date": "21.12.2026"
+  },
+  "40": {
+    "verdict": "PASS",
+    "fact": "375x812: город <span.seller> «ЖелезногорскКрасноярског» x=28..165 y=635..655 w=137 h=20 scroll=642/137 wrap=normal ov=hidden ellipsis=1; кнопка «Смотреть» <a.btn btn-primary btn-sm card-cta> «Смотреть» x=28..113 y=663..707 w=85 h=44 scroll=85/85 wrap=normal ov=visible ellipsis=0 (до: <a.btn btn-primary btn-sm card-cta> «Смотреть» x=28..113 y=663..707 w=85 h=44 scroll=85/85 wrap=normal ov=visible ellipsis=0); карточка <article.card> «Новое Г2 проверка ффмтшк» x=16..177 y=418..719 w=161 h=301 scroll=157/157 wrap=normal ov=hidden ellipsis=0 || 768x1024: город <span.seller> «ЖелезногорскКрасноярског» x=36..250 y=672..692 w=214 h=20 scroll=642/214 wrap=normal ov=hidden ellipsis=1; кнопка «Смотреть» <a.btn btn-primary btn-sm card-cta> «Смотреть» x=260..353 y=663..701 w=93 h=38 scroll=93/93 wrap=normal ov=visible ellipsis=0 (до: <a.btn btn-primary btn-sm card-cta> «Смотреть» x=260..353 y=663..701 w=93 h=38 scroll=93/93 wrap=normal ov=visible ellipsis=0); карточка <article.card> «Новое Г2 проверка ффмтшк» x=20..369 y=277..717 w=349 h=440 scroll=345/345 wrap=normal ov=hidden ellipsis=0",
+    "shot": "vera1221_40_375x812.png, vera1221_40_768x1024.png",
+    "details": [
+      {
+        "vp": "375x812",
+        "verdict": "PASS",
+        "fact": "город <span.seller> «ЖелезногорскКрасноярског» x=28..165 y=635..655 w=137 h=20 scroll=642/137 wrap=normal ov=hidden ellipsis=1; кнопка «Смотреть» <a.btn btn-primary btn-sm card-cta> «Смотреть» x=28..113 y=663..707 w=85 h=44 scroll=85/85 wrap=normal ov=visible ellipsis=0 (до: <a.btn btn-primary btn-sm card-cta> «Смотреть» x=28..113 y=663..707 w=85 h=44 scroll=85/85 wrap=normal ov=visible ellipsis=0); карточка <article.card> «Новое Г2 проверка ффмтшк» x=16..177 y=418..719 w=161 h=301 scroll=157/157 wrap=normal ov=hidden ellipsis=0",
+        "issues": [],
+        "measure": {
+          "before": {
+            "doc": {
+              "sw": 365,
+              "cw": 375,
+              "vw": 375
+            },
+            "observes": {
+              "article.card": [
+                {
+                  "tag": "article",
+                  "cls": "card",
+                  "text": "Новое Г2 проверка ффмтшк 500 ₽ Москва См",
+                  "x": 16,
+                  "y": 418,
+                  "right": 177,
+                  "bottom": 719,
+                  "w": 161,
+                  "h": 301,
+                  "sw": 157,
+                  "cw": 157,
+                  "ow": "hidden",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ],
+              ".card-cta": [
+                {
+                  "tag": "a",
+                  "cls": "btn btn-primary btn-sm card-cta",
+                  "text": "Смотреть",
+                  "x": 28,
+                  "y": 663,
+                  "right": 113,
+                  "bottom": 707,
+                  "w": 85,
+                  "h": 44,
+                  "sw": 85,
+                  "cw": 85,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ],
+              ".card-footer": [
+                {
+                  "tag": "div",
+                  "cls": "card-footer",
+                  "text": "Москва Смотреть",
+                  "x": 28,
+                  "y": 635,
+                  "right": 165,
+                  "bottom": 707,
+                  "w": 137,
+                  "h": 72,
+                  "sw": 137,
+                  "cw": 137,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": ".card-footer .seller",
+                "tag": "span",
+                "cls": "seller",
+                "text": "Москва",
+                "x": 28,
+                "y": 635,
+                "right": 165,
+                "bottom": 655,
+                "w": 137,
+                "h": 20,
+                "sw": 137,
+                "cw": 137,
+                "ow": "hidden",
+                "ws": "nowrap",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "ellipsis",
+                "disp": "block",
+                "ellipsis": true
+              }
+            ]
+          },
+          "after": {
+            "doc": {
+              "sw": 365,
+              "cw": 375,
+              "vw": 375
+            },
+            "observes": {
+              "article.card": [
+                {
+                  "tag": "article",
+                  "cls": "card",
+                  "text": "Новое Г2 проверка ффмтшк 500 ₽ Железного",
+                  "x": 16,
+                  "y": 418,
+                  "right": 177,
+                  "bottom": 719,
+                  "w": 161,
+                  "h": 301,
+                  "sw": 157,
+                  "cw": 157,
+                  "ow": "hidden",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ],
+              ".card-cta": [
+                {
+                  "tag": "a",
+                  "cls": "btn btn-primary btn-sm card-cta",
+                  "text": "Смотреть",
+                  "x": 28,
+                  "y": 663,
+                  "right": 113,
+                  "bottom": 707,
+                  "w": 85,
+                  "h": 44,
+                  "sw": 85,
+                  "cw": 85,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ],
+              ".card-footer": [
+                {
+                  "tag": "div",
+                  "cls": "card-footer",
+                  "text": "ЖелезногорскКрасноярскогокраяЖелезногорс",
+                  "x": 28,
+                  "y": 635,
+                  "right": 165,
+                  "bottom": 707,
+                  "w": 137,
+                  "h": 72,
+                  "sw": 137,
+                  "cw": 137,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": ".card-footer .seller",
+                "tag": "span",
+                "cls": "seller",
+                "text": "ЖелезногорскКрасноярскогокраяЖелезногорс",
+                "x": 28,
+                "y": 635,
+                "right": 165,
+                "bottom": 655,
+                "w": 137,
+                "h": 20,
+                "sw": 642,
+                "cw": 137,
+                "ow": "hidden",
+                "ws": "nowrap",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "ellipsis",
+                "disp": "block",
+                "ellipsis": true
+              }
+            ],
+            "actions": []
+          },
+          "vw": 375,
+          "vh": 812,
+          "targets": 1
+        }
+      },
+      {
+        "vp": "768x1024",
+        "verdict": "PASS",
+        "fact": "город <span.seller> «ЖелезногорскКрасноярског» x=36..250 y=672..692 w=214 h=20 scroll=642/214 wrap=normal ov=hidden ellipsis=1; кнопка «Смотреть» <a.btn btn-primary btn-sm card-cta> «Смотреть» x=260..353 y=663..701 w=93 h=38 scroll=93/93 wrap=normal ov=visible ellipsis=0 (до: <a.btn btn-primary btn-sm card-cta> «Смотреть» x=260..353 y=663..701 w=93 h=38 scroll=93/93 wrap=normal ov=visible ellipsis=0); карточка <article.card> «Новое Г2 проверка ффмтшк» x=20..369 y=277..717 w=349 h=440 scroll=345/345 wrap=normal ov=hidden ellipsis=0",
+        "issues": [],
+        "measure": {
+          "before": {
+            "doc": {
+              "sw": 758,
+              "cw": 768,
+              "vw": 768
+            },
+            "observes": {
+              "article.card": [
+                {
+                  "tag": "article",
+                  "cls": "card",
+                  "text": "Новое Г2 проверка ффмтшк 500 ₽ Москва См",
+                  "x": 20,
+                  "y": 277,
+                  "right": 369,
+                  "bottom": 717,
+                  "w": 349,
+                  "h": 440,
+                  "sw": 345,
+                  "cw": 345,
+                  "ow": "hidden",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ],
+              ".card-cta": [
+                {
+                  "tag": "a",
+                  "cls": "btn btn-primary btn-sm card-cta",
+                  "text": "Смотреть",
+                  "x": 260,
+                  "y": 663,
+                  "right": 353,
+                  "bottom": 701,
+                  "w": 93,
+                  "h": 38,
+                  "sw": 93,
+                  "cw": 93,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ],
+              ".card-footer": [
+                {
+                  "tag": "div",
+                  "cls": "card-footer",
+                  "text": "Москва Смотреть",
+                  "x": 36,
+                  "y": 663,
+                  "right": 353,
+                  "bottom": 701,
+                  "w": 317,
+                  "h": 38,
+                  "sw": 317,
+                  "cw": 317,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": ".card-footer .seller",
+                "tag": "span",
+                "cls": "seller",
+                "text": "Москва",
+                "x": 36,
+                "y": 672,
+                "right": 82,
+                "bottom": 692,
+                "w": 46,
+                "h": 20,
+                "sw": 46,
+                "cw": 46,
+                "ow": "hidden",
+                "ws": "nowrap",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "ellipsis",
+                "disp": "block",
+                "ellipsis": true
+              }
+            ]
+          },
+          "after": {
+            "doc": {
+              "sw": 758,
+              "cw": 768,
+              "vw": 768
+            },
+            "observes": {
+              "article.card": [
+                {
+                  "tag": "article",
+                  "cls": "card",
+                  "text": "Новое Г2 проверка ффмтшк 500 ₽ Железного",
+                  "x": 20,
+                  "y": 277,
+                  "right": 369,
+                  "bottom": 717,
+                  "w": 349,
+                  "h": 440,
+                  "sw": 345,
+                  "cw": 345,
+                  "ow": "hidden",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ],
+              ".card-cta": [
+                {
+                  "tag": "a",
+                  "cls": "btn btn-primary btn-sm card-cta",
+                  "text": "Смотреть",
+                  "x": 260,
+                  "y": 663,
+                  "right": 353,
+                  "bottom": 701,
+                  "w": 93,
+                  "h": 38,
+                  "sw": 93,
+                  "cw": 93,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ],
+              ".card-footer": [
+                {
+                  "tag": "div",
+                  "cls": "card-footer",
+                  "text": "ЖелезногорскКрасноярскогокраяЖелезногорс",
+                  "x": 36,
+                  "y": 663,
+                  "right": 353,
+                  "bottom": 701,
+                  "w": 317,
+                  "h": 38,
+                  "sw": 317,
+                  "cw": 317,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": ".card-footer .seller",
+                "tag": "span",
+                "cls": "seller",
+                "text": "ЖелезногорскКрасноярскогокраяЖелезногорс",
+                "x": 36,
+                "y": 672,
+                "right": 250,
+                "bottom": 692,
+                "w": 214,
+                "h": 20,
+                "sw": 642,
+                "cw": 214,
+                "ow": "hidden",
+                "ws": "nowrap",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "ellipsis",
+                "disp": "block",
+                "ellipsis": true
+              }
+            ],
+            "actions": []
+          },
+          "vw": 768,
+          "vh": 1024,
+          "targets": 1
+        }
+      }
+    ],
+    "date": "21.12.2026"
+  },
+  "48": {
+    "verdict": "PASS",
+    "fact": "375x812: имя продавца <strong.> «АААААААААААААААААААААААА» x=74..257 y=521..720 w=183 h=198 scroll=183/183 wrap=anywhere ov=visible ellipsis=0; карточка <article.review-row> «АААААААААААААААААААААААА» x=16..349 y=507..943 w=333 h=436 scroll=329/329 wrap=normal ov=visible ellipsis=0 || 768x1024: имя продавца <strong.> «АААААААААААААААААААААААА» x=78..649 y=413..488 w=571 h=74 scroll=571/571 wrap=anywhere ov=visible ellipsis=0; карточка <article.review-row> «АААААААААААААААААААААААА» x=20..738 y=399..682 w=718 h=282 scroll=714/714 wrap=normal ov=visible ellipsis=0",
+    "shot": "vera1221_48_375x812.png, vera1221_48_768x1024.png",
+    "details": [
+      {
+        "vp": "375x812",
+        "verdict": "PASS",
+        "fact": "имя продавца <strong.> «АААААААААААААААААААААААА» x=74..257 y=521..720 w=183 h=198 scroll=183/183 wrap=anywhere ov=visible ellipsis=0; карточка <article.review-row> «АААААААААААААААААААААААА» x=16..349 y=507..943 w=333 h=436 scroll=329/329 wrap=normal ov=visible ellipsis=0",
+        "issues": [],
+        "measure": {
+          "before": {
+            "doc": {
+              "sw": 365,
+              "cw": 375,
+              "vw": 375
+            },
+            "observes": {
+              "article.review-row": [
+                {
+                  "tag": "article",
+                  "cls": "review-row",
+                  "text": "Маша ★★★★★ 30.11.2026 Объявление: АААААА",
+                  "x": 16,
+                  "y": 507,
+                  "right": 349,
+                  "bottom": 770,
+                  "w": 333,
+                  "h": 263,
+                  "sw": 329,
+                  "cw": 329,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ],
+              ".review-head": [
+                {
+                  "tag": "div",
+                  "cls": "review-head",
+                  "text": "Маша ★★★★★ 30.11.2026",
+                  "x": 34,
+                  "y": 521,
+                  "right": 331,
+                  "bottom": 570,
+                  "w": 297,
+                  "h": 48,
+                  "sw": 297,
+                  "cw": 297,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": ".review-who strong",
+                "tag": "strong",
+                "cls": "",
+                "text": "Маша",
+                "x": 74,
+                "y": 521,
+                "right": 257,
+                "bottom": 546,
+                "w": 183,
+                "h": 25,
+                "sw": 183,
+                "cw": 183,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              }
+            ]
+          },
+          "after": {
+            "doc": {
+              "sw": 365,
+              "cw": 375,
+              "vw": 375
+            },
+            "observes": {
+              "article.review-row": [
+                {
+                  "tag": "article",
+                  "cls": "review-row",
+                  "text": "АААААААААААААААААААААААААААААААААААААААА",
+                  "x": 16,
+                  "y": 507,
+                  "right": 349,
+                  "bottom": 943,
+                  "w": 333,
+                  "h": 436,
+                  "sw": 329,
+                  "cw": 329,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ],
+              ".review-head": [
+                {
+                  "tag": "div",
+                  "cls": "review-head",
+                  "text": "АААААААААААААААААААААААААААААААААААААААА",
+                  "x": 34,
+                  "y": 521,
+                  "right": 331,
+                  "bottom": 743,
+                  "w": 297,
+                  "h": 222,
+                  "sw": 297,
+                  "cw": 297,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": ".review-who strong",
+                "tag": "strong",
+                "cls": "",
+                "text": "АААААААААААААААААААААААААААААААААААААААА",
+                "x": 74,
+                "y": 521,
+                "right": 257,
+                "bottom": 720,
+                "w": 183,
+                "h": 198,
+                "sw": 183,
+                "cw": 183,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              }
+            ],
+            "actions": []
+          },
+          "vw": 375,
+          "vh": 812,
+          "targets": 1
+        }
+      },
+      {
+        "vp": "768x1024",
+        "verdict": "PASS",
+        "fact": "имя продавца <strong.> «АААААААААААААААААААААААА» x=78..649 y=413..488 w=571 h=74 scroll=571/571 wrap=anywhere ov=visible ellipsis=0; карточка <article.review-row> «АААААААААААААААААААААААА» x=20..738 y=399..682 w=718 h=282 scroll=714/714 wrap=normal ov=visible ellipsis=0",
+        "issues": [],
+        "measure": {
+          "before": {
+            "doc": {
+              "sw": 758,
+              "cw": 768,
+              "vw": 768
+            },
+            "observes": {
+              "article.review-row": [
+                {
+                  "tag": "article",
+                  "cls": "review-row",
+                  "text": "Маша ★★★★★ 30.11.2026 Объявление: АААААА",
+                  "x": 20,
+                  "y": 399,
+                  "right": 738,
+                  "bottom": 632,
+                  "w": 718,
+                  "h": 233,
+                  "sw": 714,
+                  "cw": 714,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ],
+              ".review-head": [
+                {
+                  "tag": "div",
+                  "cls": "review-head",
+                  "text": "Маша ★★★★★ 30.11.2026",
+                  "x": 38,
+                  "y": 413,
+                  "right": 720,
+                  "bottom": 462,
+                  "w": 682,
+                  "h": 48,
+                  "sw": 682,
+                  "cw": 682,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": ".review-who strong",
+                "tag": "strong",
+                "cls": "",
+                "text": "Маша",
+                "x": 78,
+                "y": 413,
+                "right": 649,
+                "bottom": 438,
+                "w": 571,
+                "h": 25,
+                "sw": 571,
+                "cw": 571,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              }
+            ]
+          },
+          "after": {
+            "doc": {
+              "sw": 758,
+              "cw": 768,
+              "vw": 768
+            },
+            "observes": {
+              "article.review-row": [
+                {
+                  "tag": "article",
+                  "cls": "review-row",
+                  "text": "АААААААААААААААААААААААААААААААААААААААА",
+                  "x": 20,
+                  "y": 399,
+                  "right": 738,
+                  "bottom": 682,
+                  "w": 718,
+                  "h": 282,
+                  "sw": 714,
+                  "cw": 714,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ],
+              ".review-head": [
+                {
+                  "tag": "div",
+                  "cls": "review-head",
+                  "text": "АААААААААААААААААААААААААААААААААААААААА",
+                  "x": 38,
+                  "y": 413,
+                  "right": 720,
+                  "bottom": 512,
+                  "w": 682,
+                  "h": 98,
+                  "sw": 682,
+                  "cw": 682,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": ".review-who strong",
+                "tag": "strong",
+                "cls": "",
+                "text": "АААААААААААААААААААААААААААААААААААААААА",
+                "x": 78,
+                "y": 413,
+                "right": 649,
+                "bottom": 488,
+                "w": 571,
+                "h": 74,
+                "sw": 571,
+                "cw": 571,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              }
+            ],
+            "actions": []
+          },
+          "vw": 768,
+          "vh": 1024,
+          "targets": 1
+        }
+      }
+    ],
+    "date": "21.12.2026"
+  },
+  "67": {
+    "verdict": "PASS",
+    "fact": "375x812: значения характеристик: <dd.> «ЖелезногорскКрасноярског» x=34..174 y=979..1128 w=140 h=149 scroll=140/140 wrap=anywhere ov=visible ellipsis=0; <dd.> «ЖелезногорскКрасноярског» x=192..331 y=979..1128 w=140 h=149 scroll=140/140 wrap=anywhere ov=visible ellipsis=0; <dd.> «ЖелезногорскКрасноярског» x=34..174 y=1156..1305 w=140 h=149 scroll=140/140 wrap=anywhere ov=visible ellipsis=0; <dd.> «ЖелезногорскКрасноярског» x=192..331 y=1156..1305 w=140 h=149 scroll=140/140 wrap=anywhere ov=visible ellipsis=0; dl.specs <dl.specs> «СОСТОЯНИЕ ЖелезногорскКр» x=16..349 y=942..1500 w=333 h=558 scroll=329/329 wrap=normal ov=visible ellipsis=0 || 768x1024: значения характеристик: <dd.> «ЖелезногорскКрасноярског» x=38..370 y=1053..1127 w=332 h=74 scroll=332/332 wrap=anywhere ov=visible ellipsis=0; <dd.> «ЖелезногорскКрасноярског» x=388..720 y=1053..1127 w=332 h=74 scroll=332/332 wrap=anywhere ov=visible ellipsis=0; <dd.> «ЖелезногорскКрасноярског» x=38..370 y=1156..1230 w=332 h=74 scroll=332/332 wrap=anywhere ov=visible ellipsis=0; <dd.> «ЖелезногорскКрасноярског» x=388..720 y=1156..1230 w=332 h=74 scroll=332/332 wrap=anywhere ov=visible ellipsis=0; dl.specs <dl.specs> «СОСТОЯНИЕ ЖелезногорскКр» x=20..738 y=1016..1351 w=718 h=335 scroll=714/714 wrap=normal ov=visible ellipsis=0",
+    "shot": "vera1221_67_375x812.png, vera1221_67_768x1024.png",
+    "details": [
+      {
+        "vp": "375x812",
+        "verdict": "PASS",
+        "fact": "значения характеристик: <dd.> «ЖелезногорскКрасноярског» x=34..174 y=979..1128 w=140 h=149 scroll=140/140 wrap=anywhere ov=visible ellipsis=0; <dd.> «ЖелезногорскКрасноярског» x=192..331 y=979..1128 w=140 h=149 scroll=140/140 wrap=anywhere ov=visible ellipsis=0; <dd.> «ЖелезногорскКрасноярског» x=34..174 y=1156..1305 w=140 h=149 scroll=140/140 wrap=anywhere ov=visible ellipsis=0; <dd.> «ЖелезногорскКрасноярског» x=192..331 y=1156..1305 w=140 h=149 scroll=140/140 wrap=anywhere ov=visible ellipsis=0; dl.specs <dl.specs> «СОСТОЯНИЕ ЖелезногорскКр» x=16..349 y=942..1500 w=333 h=558 scroll=329/329 wrap=normal ov=visible ellipsis=0",
+        "issues": [],
+        "measure": {
+          "before": {
+            "doc": {
+              "sw": 365,
+              "cw": 375,
+              "vw": 375
+            },
+            "observes": {
+              "dl.specs": [
+                {
+                  "tag": "dl",
+                  "cls": "specs",
+                  "text": "СОСТОЯНИЕ Новое с биркой ДЛЯ КОГО Любому",
+                  "x": 16,
+                  "y": 942,
+                  "right": 349,
+                  "bottom": 1128,
+                  "w": 333,
+                  "h": 186,
+                  "sw": 329,
+                  "cw": 329,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "grid",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": "dl.specs dd",
+                "tag": "dd",
+                "cls": "",
+                "text": "Новое с биркой",
+                "x": 34,
+                "y": 979,
+                "right": 174,
+                "bottom": 1004,
+                "w": 140,
+                "h": 25,
+                "sw": 140,
+                "cw": 140,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              },
+              {
+                "sel": "dl.specs dd",
+                "tag": "dd",
+                "cls": "",
+                "text": "Любому",
+                "x": 192,
+                "y": 979,
+                "right": 331,
+                "bottom": 1004,
+                "w": 140,
+                "h": 25,
+                "sw": 140,
+                "cw": 140,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              },
+              {
+                "sel": "dl.specs dd",
+                "tag": "dd",
+                "cls": "",
+                "text": "0–3 лет",
+                "x": 34,
+                "y": 1032,
+                "right": 174,
+                "bottom": 1057,
+                "w": 140,
+                "h": 25,
+                "sw": 140,
+                "cw": 140,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              },
+              {
+                "sel": "dl.specs dd",
+                "tag": "dd",
+                "cls": "",
+                "text": "Москва",
+                "x": 192,
+                "y": 1032,
+                "right": 331,
+                "bottom": 1057,
+                "w": 140,
+                "h": 25,
+                "sw": 140,
+                "cw": 140,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              },
+              {
+                "sel": "dl.specs dd",
+                "tag": "dd",
+                "cls": "",
+                "text": "Самовывоз",
+                "x": 34,
+                "y": 1086,
+                "right": 174,
+                "bottom": 1110,
+                "w": 140,
+                "h": 25,
+                "sw": 140,
+                "cw": 140,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              },
+              {
+                "sel": "dl.specs dd",
+                "tag": "dd",
+                "cls": "",
+                "text": "25.11.2026",
+                "x": 192,
+                "y": 1086,
+                "right": 331,
+                "bottom": 1110,
+                "w": 140,
+                "h": 25,
+                "sw": 140,
+                "cw": 140,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              }
+            ]
+          },
+          "after": {
+            "doc": {
+              "sw": 365,
+              "cw": 375,
+              "vw": 375
+            },
+            "observes": {
+              "dl.specs": [
+                {
+                  "tag": "dl",
+                  "cls": "specs",
+                  "text": "СОСТОЯНИЕ ЖелезногорскКрасноярскогокраяЖ",
+                  "x": 16,
+                  "y": 942,
+                  "right": 349,
+                  "bottom": 1500,
+                  "w": 333,
+                  "h": 558,
+                  "sw": 329,
+                  "cw": 329,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "grid",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": "dl.specs dd",
+                "tag": "dd",
+                "cls": "",
+                "text": "ЖелезногорскКрасноярскогокраяЖелезногорс",
+                "x": 34,
+                "y": 979,
+                "right": 174,
+                "bottom": 1128,
+                "w": 140,
+                "h": 149,
+                "sw": 140,
+                "cw": 140,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              },
+              {
+                "sel": "dl.specs dd",
+                "tag": "dd",
+                "cls": "",
+                "text": "ЖелезногорскКрасноярскогокраяЖелезногорс",
+                "x": 192,
+                "y": 979,
+                "right": 331,
+                "bottom": 1128,
+                "w": 140,
+                "h": 149,
+                "sw": 140,
+                "cw": 140,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              },
+              {
+                "sel": "dl.specs dd",
+                "tag": "dd",
+                "cls": "",
+                "text": "ЖелезногорскКрасноярскогокраяЖелезногорс",
+                "x": 34,
+                "y": 1156,
+                "right": 174,
+                "bottom": 1305,
+                "w": 140,
+                "h": 149,
+                "sw": 140,
+                "cw": 140,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              },
+              {
+                "sel": "dl.specs dd",
+                "tag": "dd",
+                "cls": "",
+                "text": "ЖелезногорскКрасноярскогокраяЖелезногорс",
+                "x": 192,
+                "y": 1156,
+                "right": 331,
+                "bottom": 1305,
+                "w": 140,
+                "h": 149,
+                "sw": 140,
+                "cw": 140,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              },
+              {
+                "sel": "dl.specs dd",
+                "tag": "dd",
+                "cls": "",
+                "text": "ЖелезногорскКрасноярскогокраяЖелезногорс",
+                "x": 34,
+                "y": 1333,
+                "right": 174,
+                "bottom": 1482,
+                "w": 140,
+                "h": 149,
+                "sw": 140,
+                "cw": 140,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              },
+              {
+                "sel": "dl.specs dd",
+                "tag": "dd",
+                "cls": "",
+                "text": "ЖелезногорскКрасноярскогокраяЖелезногорс",
+                "x": 192,
+                "y": 1333,
+                "right": 331,
+                "bottom": 1482,
+                "w": 140,
+                "h": 149,
+                "sw": 140,
+                "cw": 140,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              }
+            ],
+            "actions": []
+          },
+          "vw": 375,
+          "vh": 812,
+          "targets": 6
+        }
+      },
+      {
+        "vp": "768x1024",
+        "verdict": "PASS",
+        "fact": "значения характеристик: <dd.> «ЖелезногорскКрасноярског» x=38..370 y=1053..1127 w=332 h=74 scroll=332/332 wrap=anywhere ov=visible ellipsis=0; <dd.> «ЖелезногорскКрасноярског» x=388..720 y=1053..1127 w=332 h=74 scroll=332/332 wrap=anywhere ov=visible ellipsis=0; <dd.> «ЖелезногорскКрасноярског» x=38..370 y=1156..1230 w=332 h=74 scroll=332/332 wrap=anywhere ov=visible ellipsis=0; <dd.> «ЖелезногорскКрасноярског» x=388..720 y=1156..1230 w=332 h=74 scroll=332/332 wrap=anywhere ov=visible ellipsis=0; dl.specs <dl.specs> «СОСТОЯНИЕ ЖелезногорскКр» x=20..738 y=1016..1351 w=718 h=335 scroll=714/714 wrap=normal ov=visible ellipsis=0",
+        "issues": [],
+        "measure": {
+          "before": {
+            "doc": {
+              "sw": 758,
+              "cw": 768,
+              "vw": 768
+            },
+            "observes": {
+              "dl.specs": [
+                {
+                  "tag": "dl",
+                  "cls": "specs",
+                  "text": "СОСТОЯНИЕ Новое с биркой ДЛЯ КОГО Любому",
+                  "x": 20,
+                  "y": 1016,
+                  "right": 738,
+                  "bottom": 1202,
+                  "w": 718,
+                  "h": 186,
+                  "sw": 714,
+                  "cw": 714,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "grid",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": "dl.specs dd",
+                "tag": "dd",
+                "cls": "",
+                "text": "Новое с биркой",
+                "x": 38,
+                "y": 1053,
+                "right": 370,
+                "bottom": 1077,
+                "w": 332,
+                "h": 25,
+                "sw": 332,
+                "cw": 332,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              },
+              {
+                "sel": "dl.specs dd",
+                "tag": "dd",
+                "cls": "",
+                "text": "Любому",
+                "x": 388,
+                "y": 1053,
+                "right": 720,
+                "bottom": 1077,
+                "w": 332,
+                "h": 25,
+                "sw": 332,
+                "cw": 332,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              },
+              {
+                "sel": "dl.specs dd",
+                "tag": "dd",
+                "cls": "",
+                "text": "0–3 лет",
+                "x": 38,
+                "y": 1106,
+                "right": 370,
+                "bottom": 1131,
+                "w": 332,
+                "h": 25,
+                "sw": 332,
+                "cw": 332,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              },
+              {
+                "sel": "dl.specs dd",
+                "tag": "dd",
+                "cls": "",
+                "text": "Москва",
+                "x": 388,
+                "y": 1106,
+                "right": 720,
+                "bottom": 1131,
+                "w": 332,
+                "h": 25,
+                "sw": 332,
+                "cw": 332,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              },
+              {
+                "sel": "dl.specs dd",
+                "tag": "dd",
+                "cls": "",
+                "text": "Самовывоз",
+                "x": 38,
+                "y": 1159,
+                "right": 370,
+                "bottom": 1184,
+                "w": 332,
+                "h": 25,
+                "sw": 332,
+                "cw": 332,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              },
+              {
+                "sel": "dl.specs dd",
+                "tag": "dd",
+                "cls": "",
+                "text": "25.11.2026",
+                "x": 388,
+                "y": 1159,
+                "right": 720,
+                "bottom": 1184,
+                "w": 332,
+                "h": 25,
+                "sw": 332,
+                "cw": 332,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              }
+            ]
+          },
+          "after": {
+            "doc": {
+              "sw": 758,
+              "cw": 768,
+              "vw": 768
+            },
+            "observes": {
+              "dl.specs": [
+                {
+                  "tag": "dl",
+                  "cls": "specs",
+                  "text": "СОСТОЯНИЕ ЖелезногорскКрасноярскогокраяЖ",
+                  "x": 20,
+                  "y": 1016,
+                  "right": 738,
+                  "bottom": 1351,
+                  "w": 718,
+                  "h": 335,
+                  "sw": 714,
+                  "cw": 714,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "grid",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": "dl.specs dd",
+                "tag": "dd",
+                "cls": "",
+                "text": "ЖелезногорскКрасноярскогокраяЖелезногорс",
+                "x": 38,
+                "y": 1053,
+                "right": 370,
+                "bottom": 1127,
+                "w": 332,
+                "h": 74,
+                "sw": 332,
+                "cw": 332,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              },
+              {
+                "sel": "dl.specs dd",
+                "tag": "dd",
+                "cls": "",
+                "text": "ЖелезногорскКрасноярскогокраяЖелезногорс",
+                "x": 388,
+                "y": 1053,
+                "right": 720,
+                "bottom": 1127,
+                "w": 332,
+                "h": 74,
+                "sw": 332,
+                "cw": 332,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              },
+              {
+                "sel": "dl.specs dd",
+                "tag": "dd",
+                "cls": "",
+                "text": "ЖелезногорскКрасноярскогокраяЖелезногорс",
+                "x": 38,
+                "y": 1156,
+                "right": 370,
+                "bottom": 1230,
+                "w": 332,
+                "h": 74,
+                "sw": 332,
+                "cw": 332,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              },
+              {
+                "sel": "dl.specs dd",
+                "tag": "dd",
+                "cls": "",
+                "text": "ЖелезногорскКрасноярскогокраяЖелезногорс",
+                "x": 388,
+                "y": 1156,
+                "right": 720,
+                "bottom": 1230,
+                "w": 332,
+                "h": 74,
+                "sw": 332,
+                "cw": 332,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              },
+              {
+                "sel": "dl.specs dd",
+                "tag": "dd",
+                "cls": "",
+                "text": "ЖелезногорскКрасноярскогокраяЖелезногорс",
+                "x": 38,
+                "y": 1259,
+                "right": 370,
+                "bottom": 1333,
+                "w": 332,
+                "h": 74,
+                "sw": 332,
+                "cw": 332,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              },
+              {
+                "sel": "dl.specs dd",
+                "tag": "dd",
+                "cls": "",
+                "text": "ЖелезногорскКрасноярскогокраяЖелезногорс",
+                "x": 388,
+                "y": 1259,
+                "right": 720,
+                "bottom": 1333,
+                "w": 332,
+                "h": 74,
+                "sw": 332,
+                "cw": 332,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              }
+            ],
+            "actions": []
+          },
+          "vw": 768,
+          "vh": 1024,
+          "targets": 6
+        }
+      }
+    ],
+    "date": "21.12.2026"
+  },
+  "72": {
+    "verdict": "PASS",
+    "fact": "375x812: название <a.> «АААААААААААААААААААААААА» x=32..330 y=467..572 w=298 h=105 scroll=0/0 wrap=anywhere ov=visible ellipsis=0; кнопка «Открыть лот» <a.btn btn-secondary> «Открыть лот» x=209..333 y=742..786 w=124 h=44 scroll=120/120 wrap=normal ov=visible ellipsis=0; строка <article.manage-row bid-row is-closed> «АААААААААААААААААААААААА» x=16..349 y=452..802 w=333 h=350 scroll=329/329 wrap=normal ov=visible ellipsis=0 || 768x1024: название <a.> «АААААААААААААААААААААААА» x=38..574 y=343..414 w=536 h=72 scroll=0/0 wrap=anywhere ov=visible ellipsis=0; кнопка «Открыть лот» <a.btn btn-secondary> «Открыть лот» x=596..720 y=381..415 w=124 h=34 scroll=120/120 wrap=normal ov=visible ellipsis=0; строка <article.manage-row bid-row is-closed> «АААААААААААААААААААААААА» x=20..738 y=328..530 w=718 h=202 scroll=714/714 wrap=normal ov=visible ellipsis=0",
+    "shot": "vera1221_72_375x812.png, vera1221_72_768x1024.png",
+    "details": [
+      {
+        "vp": "375x812",
+        "verdict": "PASS",
+        "fact": "название <a.> «АААААААААААААААААААААААА» x=32..330 y=467..572 w=298 h=105 scroll=0/0 wrap=anywhere ov=visible ellipsis=0; кнопка «Открыть лот» <a.btn btn-secondary> «Открыть лот» x=209..333 y=742..786 w=124 h=44 scroll=120/120 wrap=normal ov=visible ellipsis=0; строка <article.manage-row bid-row is-closed> «АААААААААААААААААААААААА» x=16..349 y=452..802 w=333 h=350 scroll=329/329 wrap=normal ov=visible ellipsis=0",
+        "issues": [],
+        "measure": {
+          "before": {
+            "doc": {
+              "sw": 365,
+              "cw": 375,
+              "vw": 375
+            },
+            "observes": {
+              "article.bid-row": [
+                {
+                  "tag": "article",
+                  "cls": "manage-row bid-row is-closed",
+                  "text": "тест-46e401 1 050 ₽ ваша ставка 1 050 ₽ ",
+                  "x": 16,
+                  "y": 452,
+                  "right": 349,
+                  "bottom": 719,
+                  "w": 333,
+                  "h": 267,
+                  "sw": 329,
+                  "cw": 329,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ],
+              "h3": [
+                {
+                  "tag": "h3",
+                  "cls": "",
+                  "text": "тест-46e401",
+                  "x": 32,
+                  "y": 468,
+                  "right": 333,
+                  "bottom": 489,
+                  "w": 301,
+                  "h": 21,
+                  "sw": 301,
+                  "cw": 301,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": "article.bid-row h3 a",
+                "tag": "a",
+                "cls": "",
+                "text": "тест-46e401",
+                "x": 32,
+                "y": 467,
+                "right": 127,
+                "bottom": 489,
+                "w": 95,
+                "h": 22,
+                "sw": 0,
+                "cw": 0,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "inline",
+                "ellipsis": false
+              }
+            ]
+          },
+          "after": {
+            "doc": {
+              "sw": 365,
+              "cw": 375,
+              "vw": 375
+            },
+            "observes": {
+              "article.bid-row": [
+                {
+                  "tag": "article",
+                  "cls": "manage-row bid-row is-closed",
+                  "text": "АААААААААААААААААААААААААААААААААААААААА",
+                  "x": 16,
+                  "y": 452,
+                  "right": 349,
+                  "bottom": 802,
+                  "w": 333,
+                  "h": 350,
+                  "sw": 329,
+                  "cw": 329,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ],
+              "h3": [
+                {
+                  "tag": "h3",
+                  "cls": "",
+                  "text": "АААААААААААААААААААААААААААААААААААААААА",
+                  "x": 32,
+                  "y": 468,
+                  "right": 333,
+                  "bottom": 572,
+                  "w": 301,
+                  "h": 104,
+                  "sw": 301,
+                  "cw": 301,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": "article.bid-row h3 a",
+                "tag": "a",
+                "cls": "",
+                "text": "АААААААААААААААААААААААААААААААААААААААА",
+                "x": 32,
+                "y": 467,
+                "right": 330,
+                "bottom": 572,
+                "w": 298,
+                "h": 105,
+                "sw": 0,
+                "cw": 0,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "inline",
+                "ellipsis": false
+              }
+            ],
+            "actions": [
+              {
+                "q": "Открыть лот",
+                "tag": "a",
+                "cls": "btn btn-secondary",
+                "text": "Открыть лот",
+                "x": 209,
+                "y": 742,
+                "right": 333,
+                "bottom": 786,
+                "w": 124,
+                "h": 44,
+                "sw": 120,
+                "cw": 120,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "flex",
+                "ellipsis": false
+              }
+            ]
+          },
+          "vw": 375,
+          "vh": 812,
+          "targets": 1
+        }
+      },
+      {
+        "vp": "768x1024",
+        "verdict": "PASS",
+        "fact": "название <a.> «АААААААААААААААААААААААА» x=38..574 y=343..414 w=536 h=72 scroll=0/0 wrap=anywhere ov=visible ellipsis=0; кнопка «Открыть лот» <a.btn btn-secondary> «Открыть лот» x=596..720 y=381..415 w=124 h=34 scroll=120/120 wrap=normal ov=visible ellipsis=0; строка <article.manage-row bid-row is-closed> «АААААААААААААААААААААААА» x=20..738 y=328..530 w=718 h=202 scroll=714/714 wrap=normal ov=visible ellipsis=0",
+        "issues": [],
+        "measure": {
+          "before": {
+            "doc": {
+              "sw": 758,
+              "cw": 768,
+              "vw": 768
+            },
+            "observes": {
+              "article.bid-row": [
+                {
+                  "tag": "article",
+                  "cls": "manage-row bid-row is-closed",
+                  "text": "тест-46e401 1 050 ₽ ваша ставка 1 050 ₽ ",
+                  "x": 20,
+                  "y": 328,
+                  "right": 738,
+                  "bottom": 480,
+                  "w": 718,
+                  "h": 153,
+                  "sw": 714,
+                  "cw": 714,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ],
+              "h3": [
+                {
+                  "tag": "h3",
+                  "cls": "",
+                  "text": "тест-46e401",
+                  "x": 38,
+                  "y": 342,
+                  "right": 582,
+                  "bottom": 366,
+                  "w": 544,
+                  "h": 25,
+                  "sw": 544,
+                  "cw": 544,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": "article.bid-row h3 a",
+                "tag": "a",
+                "cls": "",
+                "text": "тест-46e401",
+                "x": 38,
+                "y": 343,
+                "right": 133,
+                "bottom": 365,
+                "w": 95,
+                "h": 22,
+                "sw": 0,
+                "cw": 0,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "inline",
+                "ellipsis": false
+              }
+            ]
+          },
+          "after": {
+            "doc": {
+              "sw": 758,
+              "cw": 768,
+              "vw": 768
+            },
+            "observes": {
+              "article.bid-row": [
+                {
+                  "tag": "article",
+                  "cls": "manage-row bid-row is-closed",
+                  "text": "АААААААААААААААААААААААААААААААААААААААА",
+                  "x": 20,
+                  "y": 328,
+                  "right": 738,
+                  "bottom": 530,
+                  "w": 718,
+                  "h": 202,
+                  "sw": 714,
+                  "cw": 714,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ],
+              "h3": [
+                {
+                  "tag": "h3",
+                  "cls": "",
+                  "text": "АААААААААААААААААААААААААААААААААААААААА",
+                  "x": 38,
+                  "y": 342,
+                  "right": 582,
+                  "bottom": 416,
+                  "w": 544,
+                  "h": 74,
+                  "sw": 544,
+                  "cw": 544,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": "article.bid-row h3 a",
+                "tag": "a",
+                "cls": "",
+                "text": "АААААААААААААААААААААААААААААААААААААААА",
+                "x": 38,
+                "y": 343,
+                "right": 574,
+                "bottom": 414,
+                "w": 536,
+                "h": 72,
+                "sw": 0,
+                "cw": 0,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "inline",
+                "ellipsis": false
+              }
+            ],
+            "actions": [
+              {
+                "q": "Открыть лот",
+                "tag": "a",
+                "cls": "btn btn-secondary",
+                "text": "Открыть лот",
+                "x": 596,
+                "y": 381,
+                "right": 720,
+                "bottom": 415,
+                "w": 124,
+                "h": 34,
+                "sw": 120,
+                "cw": 120,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "flex",
+                "ellipsis": false
+              }
+            ]
+          },
+          "vw": 768,
+          "vh": 1024,
+          "targets": 1
+        }
+      }
+    ],
+    "date": "21.12.2026"
+  },
+  "73": {
+    "verdict": "PASS",
+    "fact": "375x812: колонки (x,w) до=[(17, 160), (177, 160), (337, 160), (497, 160), (657, 160)] после=[(17, 160), (177, 160), (337, 160), (497, 160), (657, 160)] (не изменились: True); название <a.compare-title> «АААААААААААААААААААААААА» x=191..323 y=458..706 w=132 h=248 scroll=132/132 wrap=anywhere ov=visible ellipsis=0; обёртка таблицы <div.compare-wrap> «Характеристика × ААААААА» x=16..349 y=329..1496 w=333 h=1167 scroll=802/333 wrap=normal ov=auto ellipsis=0 — overflow-x:auto, внутренний скролл таблицы штатный; документ 365/375 || 768x1024: колонки (x,w) до=[(21, 160), (181, 160), (341, 160), (501, 160), (661, 160)] после=[(21, 160), (181, 160), (341, 160), (501, 160), (661, 160)] (не изменились: True); название <a.compare-title> «АААААААААААААААААААААААА» x=195..327 y=352..600 w=132 h=248 scroll=132/132 wrap=anywhere ov=visible ellipsis=0; обёртка таблицы <div.compare-wrap> «Характеристика × ААААААА» x=20..738 y=223..1384 w=718 h=1161 scroll=802/718 wrap=normal ov=auto ellipsis=0 — overflow-x:auto, внутренний скролл таблицы штатный; документ 758/768",
+    "shot": "vera1221_73_375x812.png, vera1221_73_768x1024.png",
+    "details": [
+      {
+        "vp": "375x812",
+        "verdict": "PASS",
+        "fact": "колонки (x,w) до=[(17, 160), (177, 160), (337, 160), (497, 160), (657, 160)] после=[(17, 160), (177, 160), (337, 160), (497, 160), (657, 160)] (не изменились: True); название <a.compare-title> «АААААААААААААААААААААААА» x=191..323 y=458..706 w=132 h=248 scroll=132/132 wrap=anywhere ov=visible ellipsis=0; обёртка таблицы <div.compare-wrap> «Характеристика × ААААААА» x=16..349 y=329..1496 w=333 h=1167 scroll=802/333 wrap=normal ov=auto ellipsis=0 — overflow-x:auto, внутренний скролл таблицы штатный; документ 365/375",
+        "issues": [],
+        "measure": {
+          "before": {
+            "doc": {
+              "sw": 365,
+              "cw": 375,
+              "vw": 375
+            },
+            "observes": {
+              ".compare-wrap": [
+                {
+                  "tag": "div",
+                  "cls": "compare-wrap",
+                  "text": "Характеристика × Г2 проверка ффмтшк Ново",
+                  "x": 16,
+                  "y": 329,
+                  "right": 349,
+                  "bottom": 1371,
+                  "w": 333,
+                  "h": 1042,
+                  "sw": 802,
+                  "cw": 333,
+                  "ow": "auto",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ],
+              ".compare-table thead th": [
+                {
+                  "tag": "th",
+                  "cls": "compare-corner",
+                  "text": "Характеристика",
+                  "x": 17,
+                  "y": 330,
+                  "right": 177,
+                  "bottom": 630,
+                  "w": 160,
+                  "h": 300,
+                  "sw": 159,
+                  "cw": 159,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "table-cell",
+                  "ellipsis": false
+                },
+                {
+                  "tag": "th",
+                  "cls": "",
+                  "text": "× Г2 проверка ффмтшк Новое",
+                  "x": 177,
+                  "y": 330,
+                  "right": 337,
+                  "bottom": 630,
+                  "w": 160,
+                  "h": 300,
+                  "sw": 160,
+                  "cw": 160,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "table-cell",
+                  "ellipsis": false
+                },
+                {
+                  "tag": "th",
+                  "cls": "",
+                  "text": "× Кукла б/у",
+                  "x": 337,
+                  "y": 330,
+                  "right": 497,
+                  "bottom": 630,
+                  "w": 160,
+                  "h": 300,
+                  "sw": 160,
+                  "cw": 160,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "table-cell",
+                  "ellipsis": false
+                },
+                {
+                  "tag": "th",
+                  "cls": "",
+                  "text": "× QA фото JFIF 44f8f94d б/у",
+                  "x": 497,
+                  "y": 330,
+                  "right": 657,
+                  "bottom": 630,
+                  "w": 160,
+                  "h": 300,
+                  "sw": 160,
+                  "cw": 160,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "table-cell",
+                  "ellipsis": false
+                },
+                {
+                  "tag": "th",
+                  "cls": "",
+                  "text": "× QA-ретест-1d0618e5-детскаяигрушкадетск",
+                  "x": 657,
+                  "y": 330,
+                  "right": 817,
+                  "bottom": 630,
+                  "w": 160,
+                  "h": 300,
+                  "sw": 159,
+                  "cw": 159,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "table-cell",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": "a.compare-title",
+                "tag": "a",
+                "cls": "compare-title",
+                "text": "Г2 проверка ффмтшк",
+                "x": 191,
+                "y": 458,
+                "right": 323,
+                "bottom": 508,
+                "w": 132,
+                "h": 50,
+                "sw": 132,
+                "cw": 132,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              }
+            ]
+          },
+          "after": {
+            "doc": {
+              "sw": 365,
+              "cw": 375,
+              "vw": 375
+            },
+            "observes": {
+              ".compare-wrap": [
+                {
+                  "tag": "div",
+                  "cls": "compare-wrap",
+                  "text": "Характеристика × ААААААААААААААААААААААА",
+                  "x": 16,
+                  "y": 329,
+                  "right": 349,
+                  "bottom": 1496,
+                  "w": 333,
+                  "h": 1167,
+                  "sw": 802,
+                  "cw": 333,
+                  "ow": "auto",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ],
+              ".compare-table thead th": [
+                {
+                  "tag": "th",
+                  "cls": "compare-corner",
+                  "text": "Характеристика",
+                  "x": 17,
+                  "y": 330,
+                  "right": 177,
+                  "bottom": 755,
+                  "w": 160,
+                  "h": 424,
+                  "sw": 159,
+                  "cw": 159,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "table-cell",
+                  "ellipsis": false
+                },
+                {
+                  "tag": "th",
+                  "cls": "",
+                  "text": "× АААААААААААААААААААААААААААААААААААААА",
+                  "x": 177,
+                  "y": 330,
+                  "right": 337,
+                  "bottom": 755,
+                  "w": 160,
+                  "h": 424,
+                  "sw": 160,
+                  "cw": 160,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "table-cell",
+                  "ellipsis": false
+                },
+                {
+                  "tag": "th",
+                  "cls": "",
+                  "text": "× Кукла б/у",
+                  "x": 337,
+                  "y": 330,
+                  "right": 497,
+                  "bottom": 755,
+                  "w": 160,
+                  "h": 424,
+                  "sw": 160,
+                  "cw": 160,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "table-cell",
+                  "ellipsis": false
+                },
+                {
+                  "tag": "th",
+                  "cls": "",
+                  "text": "× QA фото JFIF 44f8f94d б/у",
+                  "x": 497,
+                  "y": 330,
+                  "right": 657,
+                  "bottom": 755,
+                  "w": 160,
+                  "h": 424,
+                  "sw": 160,
+                  "cw": 160,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "table-cell",
+                  "ellipsis": false
+                },
+                {
+                  "tag": "th",
+                  "cls": "",
+                  "text": "× QA-ретест-1d0618e5-детскаяигрушкадетск",
+                  "x": 657,
+                  "y": 330,
+                  "right": 817,
+                  "bottom": 755,
+                  "w": 160,
+                  "h": 424,
+                  "sw": 159,
+                  "cw": 159,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "table-cell",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": "a.compare-title",
+                "tag": "a",
+                "cls": "compare-title",
+                "text": "АААААААААААААААААААААААААААААААААААААААА",
+                "x": 191,
+                "y": 458,
+                "right": 323,
+                "bottom": 706,
+                "w": 132,
+                "h": 248,
+                "sw": 132,
+                "cw": 132,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              }
+            ],
+            "actions": []
+          },
+          "vw": 375,
+          "vh": 812,
+          "targets": 1
+        }
+      },
+      {
+        "vp": "768x1024",
+        "verdict": "PASS",
+        "fact": "колонки (x,w) до=[(21, 160), (181, 160), (341, 160), (501, 160), (661, 160)] после=[(21, 160), (181, 160), (341, 160), (501, 160), (661, 160)] (не изменились: True); название <a.compare-title> «АААААААААААААААААААААААА» x=195..327 y=352..600 w=132 h=248 scroll=132/132 wrap=anywhere ov=visible ellipsis=0; обёртка таблицы <div.compare-wrap> «Характеристика × ААААААА» x=20..738 y=223..1384 w=718 h=1161 scroll=802/718 wrap=normal ov=auto ellipsis=0 — overflow-x:auto, внутренний скролл таблицы штатный; документ 758/768",
+        "issues": [],
+        "measure": {
+          "before": {
+            "doc": {
+              "sw": 758,
+              "cw": 768,
+              "vw": 768
+            },
+            "observes": {
+              ".compare-wrap": [
+                {
+                  "tag": "div",
+                  "cls": "compare-wrap",
+                  "text": "Характеристика × Г2 проверка ффмтшк Ново",
+                  "x": 20,
+                  "y": 223,
+                  "right": 738,
+                  "bottom": 1259,
+                  "w": 718,
+                  "h": 1036,
+                  "sw": 802,
+                  "cw": 718,
+                  "ow": "auto",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ],
+              ".compare-table thead th": [
+                {
+                  "tag": "th",
+                  "cls": "compare-corner",
+                  "text": "Характеристика",
+                  "x": 21,
+                  "y": 224,
+                  "right": 181,
+                  "bottom": 524,
+                  "w": 160,
+                  "h": 300,
+                  "sw": 159,
+                  "cw": 159,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "table-cell",
+                  "ellipsis": false
+                },
+                {
+                  "tag": "th",
+                  "cls": "",
+                  "text": "× Г2 проверка ффмтшк Новое",
+                  "x": 181,
+                  "y": 224,
+                  "right": 341,
+                  "bottom": 524,
+                  "w": 160,
+                  "h": 300,
+                  "sw": 160,
+                  "cw": 160,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "table-cell",
+                  "ellipsis": false
+                },
+                {
+                  "tag": "th",
+                  "cls": "",
+                  "text": "× Кукла б/у",
+                  "x": 341,
+                  "y": 224,
+                  "right": 501,
+                  "bottom": 524,
+                  "w": 160,
+                  "h": 300,
+                  "sw": 160,
+                  "cw": 160,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "table-cell",
+                  "ellipsis": false
+                },
+                {
+                  "tag": "th",
+                  "cls": "",
+                  "text": "× QA фото JFIF 44f8f94d б/у",
+                  "x": 501,
+                  "y": 224,
+                  "right": 661,
+                  "bottom": 524,
+                  "w": 160,
+                  "h": 300,
+                  "sw": 160,
+                  "cw": 160,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "table-cell",
+                  "ellipsis": false
+                },
+                {
+                  "tag": "th",
+                  "cls": "",
+                  "text": "× QA-ретест-1d0618e5-детскаяигрушкадетск",
+                  "x": 661,
+                  "y": 224,
+                  "right": 821,
+                  "bottom": 524,
+                  "w": 160,
+                  "h": 300,
+                  "sw": 159,
+                  "cw": 159,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "table-cell",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": "a.compare-title",
+                "tag": "a",
+                "cls": "compare-title",
+                "text": "Г2 проверка ффмтшк",
+                "x": 195,
+                "y": 352,
+                "right": 327,
+                "bottom": 402,
+                "w": 132,
+                "h": 50,
+                "sw": 132,
+                "cw": 132,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              }
+            ]
+          },
+          "after": {
+            "doc": {
+              "sw": 758,
+              "cw": 768,
+              "vw": 768
+            },
+            "observes": {
+              ".compare-wrap": [
+                {
+                  "tag": "div",
+                  "cls": "compare-wrap",
+                  "text": "Характеристика × ААААААААААААААААААААААА",
+                  "x": 20,
+                  "y": 223,
+                  "right": 738,
+                  "bottom": 1384,
+                  "w": 718,
+                  "h": 1161,
+                  "sw": 802,
+                  "cw": 718,
+                  "ow": "auto",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ],
+              ".compare-table thead th": [
+                {
+                  "tag": "th",
+                  "cls": "compare-corner",
+                  "text": "Характеристика",
+                  "x": 21,
+                  "y": 224,
+                  "right": 181,
+                  "bottom": 649,
+                  "w": 160,
+                  "h": 424,
+                  "sw": 159,
+                  "cw": 159,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "table-cell",
+                  "ellipsis": false
+                },
+                {
+                  "tag": "th",
+                  "cls": "",
+                  "text": "× АААААААААААААААААААААААААААААААААААААА",
+                  "x": 181,
+                  "y": 224,
+                  "right": 341,
+                  "bottom": 649,
+                  "w": 160,
+                  "h": 424,
+                  "sw": 160,
+                  "cw": 160,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "table-cell",
+                  "ellipsis": false
+                },
+                {
+                  "tag": "th",
+                  "cls": "",
+                  "text": "× Кукла б/у",
+                  "x": 341,
+                  "y": 224,
+                  "right": 501,
+                  "bottom": 649,
+                  "w": 160,
+                  "h": 424,
+                  "sw": 160,
+                  "cw": 160,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "table-cell",
+                  "ellipsis": false
+                },
+                {
+                  "tag": "th",
+                  "cls": "",
+                  "text": "× QA фото JFIF 44f8f94d б/у",
+                  "x": 501,
+                  "y": 224,
+                  "right": 661,
+                  "bottom": 649,
+                  "w": 160,
+                  "h": 424,
+                  "sw": 160,
+                  "cw": 160,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "table-cell",
+                  "ellipsis": false
+                },
+                {
+                  "tag": "th",
+                  "cls": "",
+                  "text": "× QA-ретест-1d0618e5-детскаяигрушкадетск",
+                  "x": 661,
+                  "y": 224,
+                  "right": 821,
+                  "bottom": 649,
+                  "w": 160,
+                  "h": 424,
+                  "sw": 159,
+                  "cw": 159,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "anywhere",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "table-cell",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": "a.compare-title",
+                "tag": "a",
+                "cls": "compare-title",
+                "text": "АААААААААААААААААААААААААААААААААААААААА",
+                "x": 195,
+                "y": 352,
+                "right": 327,
+                "bottom": 600,
+                "w": 132,
+                "h": 248,
+                "sw": 132,
+                "cw": 132,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              }
+            ],
+            "actions": []
+          },
+          "vw": 768,
+          "vh": 1024,
+          "targets": 1
+        }
+      }
+    ],
+    "date": "21.12.2026"
+  },
+  "86": {
+    "verdict": "PASS",
+    "fact": "375x812: мета <p.muted review-edit-meta> «АААААААААААААААААААААААА» x=16..349 y=218..318 w=333 h=99 scroll=333/333 wrap=anywhere ov=visible ellipsis=0; H1 <h1.> «Изменить отзыв» x=16..349 y=147..197 w=333 h=50 scroll=333/333 wrap=normal ov=visible ellipsis=0; документ 365/375 || 768x1024: мета <p.muted review-edit-meta> «АААААААААААААААААААААААА» x=20..738 y=166..216 w=718 h=50 scroll=718/718 wrap=anywhere ov=visible ellipsis=0; H1 <h1.> «Изменить отзыв» x=20..738 y=95..145 w=718 h=50 scroll=718/718 wrap=normal ov=visible ellipsis=0; документ 758/768",
+    "shot": "vera1221_86_375x812.png, vera1221_86_768x1024.png",
+    "details": [
+      {
+        "vp": "375x812",
+        "verdict": "PASS",
+        "fact": "мета <p.muted review-edit-meta> «АААААААААААААААААААААААА» x=16..349 y=218..318 w=333 h=99 scroll=333/333 wrap=anywhere ov=visible ellipsis=0; H1 <h1.> «Изменить отзыв» x=16..349 y=147..197 w=333 h=50 scroll=333/333 wrap=normal ov=visible ellipsis=0; документ 365/375",
+        "issues": [],
+        "measure": {
+          "before": {
+            "doc": {
+              "sw": 365,
+              "cw": 375,
+              "vw": 375
+            },
+            "observes": {
+              "main": [
+                {
+                  "tag": "main",
+                  "cls": "container",
+                  "text": "Изменить отзыв Продавец Маша, лот «ААААА",
+                  "x": 0,
+                  "y": 126,
+                  "right": 365,
+                  "bottom": 1203,
+                  "w": 365,
+                  "h": 1077,
+                  "sw": 365,
+                  "cw": 365,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ],
+              "h1": [
+                {
+                  "tag": "h1",
+                  "cls": "",
+                  "text": "Изменить отзыв",
+                  "x": 16,
+                  "y": 147,
+                  "right": 349,
+                  "bottom": 197,
+                  "w": 333,
+                  "h": 50,
+                  "sw": 333,
+                  "cw": 333,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": "p.review-edit-meta",
+                "tag": "p",
+                "cls": "muted review-edit-meta",
+                "text": "Продавец Маша, лот «АААААААААААААААААААА",
+                "x": 16,
+                "y": 218,
+                "right": 349,
+                "bottom": 466,
+                "w": 333,
+                "h": 248,
+                "sw": 333,
+                "cw": 333,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              }
+            ]
+          },
+          "after": {
+            "doc": {
+              "sw": 365,
+              "cw": 375,
+              "vw": 375
+            },
+            "observes": {
+              "main": [
+                {
+                  "tag": "main",
+                  "cls": "container",
+                  "text": "Изменить отзыв ААААААААААААААААААААААААА",
+                  "x": 0,
+                  "y": 126,
+                  "right": 365,
+                  "bottom": 1054,
+                  "w": 365,
+                  "h": 928,
+                  "sw": 365,
+                  "cw": 365,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ],
+              "h1": [
+                {
+                  "tag": "h1",
+                  "cls": "",
+                  "text": "Изменить отзыв",
+                  "x": 16,
+                  "y": 147,
+                  "right": 349,
+                  "bottom": 197,
+                  "w": 333,
+                  "h": 50,
+                  "sw": 333,
+                  "cw": 333,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": "p.review-edit-meta",
+                "tag": "p",
+                "cls": "muted review-edit-meta",
+                "text": "АААААААААААААААААААААААААААААААААААААААА",
+                "x": 16,
+                "y": 218,
+                "right": 349,
+                "bottom": 318,
+                "w": 333,
+                "h": 99,
+                "sw": 333,
+                "cw": 333,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              }
+            ],
+            "actions": []
+          },
+          "vw": 375,
+          "vh": 812,
+          "targets": 1
+        }
+      },
+      {
+        "vp": "768x1024",
+        "verdict": "PASS",
+        "fact": "мета <p.muted review-edit-meta> «АААААААААААААААААААААААА» x=20..738 y=166..216 w=718 h=50 scroll=718/718 wrap=anywhere ov=visible ellipsis=0; H1 <h1.> «Изменить отзыв» x=20..738 y=95..145 w=718 h=50 scroll=718/718 wrap=normal ov=visible ellipsis=0; документ 758/768",
+        "issues": [],
+        "measure": {
+          "before": {
+            "doc": {
+              "sw": 758,
+              "cw": 768,
+              "vw": 768
+            },
+            "observes": {
+              "main": [
+                {
+                  "tag": "main",
+                  "cls": "container",
+                  "text": "Изменить отзыв Продавец Маша, лот «ААААА",
+                  "x": 0,
+                  "y": 74,
+                  "right": 758,
+                  "bottom": 931,
+                  "w": 758,
+                  "h": 857,
+                  "sw": 758,
+                  "cw": 758,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ],
+              "h1": [
+                {
+                  "tag": "h1",
+                  "cls": "",
+                  "text": "Изменить отзыв",
+                  "x": 20,
+                  "y": 95,
+                  "right": 738,
+                  "bottom": 145,
+                  "w": 718,
+                  "h": 50,
+                  "sw": 718,
+                  "cw": 718,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": "p.review-edit-meta",
+                "tag": "p",
+                "cls": "muted review-edit-meta",
+                "text": "Продавец Маша, лот «АААААААААААААААААААА",
+                "x": 20,
+                "y": 166,
+                "right": 738,
+                "bottom": 290,
+                "w": 718,
+                "h": 124,
+                "sw": 718,
+                "cw": 718,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              }
+            ]
+          },
+          "after": {
+            "doc": {
+              "sw": 758,
+              "cw": 768,
+              "vw": 768
+            },
+            "observes": {
+              "main": [
+                {
+                  "tag": "main",
+                  "cls": "container",
+                  "text": "Изменить отзыв ААААААААААААААААААААААААА",
+                  "x": 0,
+                  "y": 74,
+                  "right": 758,
+                  "bottom": 931,
+                  "w": 758,
+                  "h": 857,
+                  "sw": 758,
+                  "cw": 758,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ],
+              "h1": [
+                {
+                  "tag": "h1",
+                  "cls": "",
+                  "text": "Изменить отзыв",
+                  "x": 20,
+                  "y": 95,
+                  "right": 738,
+                  "bottom": 145,
+                  "w": 718,
+                  "h": 50,
+                  "sw": 718,
+                  "cw": 718,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": "p.review-edit-meta",
+                "tag": "p",
+                "cls": "muted review-edit-meta",
+                "text": "АААААААААААААААААААААААААААААААААААААААА",
+                "x": 20,
+                "y": 166,
+                "right": 738,
+                "bottom": 216,
+                "w": 718,
+                "h": 50,
+                "sw": 718,
+                "cw": 718,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              }
+            ],
+            "actions": []
+          },
+          "vw": 768,
+          "vh": 1024,
+          "targets": 1
+        }
+      }
+    ],
+    "date": "21.12.2026"
+  },
+  "104": {
+    "verdict": "PASS",
+    "fact": "375x812: имя <span.chat-user-name> «АААААААААААААААААААААААА» x=126..279 y=167..185 w=153 h=18 scroll=1228/153 wrap=normal ov=hidden ellipsis=1; шапка <header.chat-head> «АААААААААААААААААААААААА» x=18..347 y=144..275 w=329 h=131 scroll=329/329 wrap=normal ov=visible ellipsis=0; кнопка «Ко всем диалогам» <a.icon-btn chat-back> «» x=32..76 y=154..198 w=44 h=44 scroll=55/40 wrap=normal ov=visible ellipsis=0; кнопка «В архив» <button.icon-btn> «» x=289..333 y=154..198 w=44 h=44 scroll=46/40 wrap=normal ov=visible ellipsis=0; документ 365/375 || 768x1024: контентный элемент не найден",
+    "shot": "vera1221_104_375x812.png, vera1221_104_768x1024.png",
+    "details": [
+      {
+        "vp": "375x812",
+        "verdict": "PASS",
+        "fact": "имя <span.chat-user-name> «АААААААААААААААААААААААА» x=126..279 y=167..185 w=153 h=18 scroll=1228/153 wrap=normal ov=hidden ellipsis=1; шапка <header.chat-head> «АААААААААААААААААААААААА» x=18..347 y=144..275 w=329 h=131 scroll=329/329 wrap=normal ov=visible ellipsis=0; кнопка «Ко всем диалогам» <a.icon-btn chat-back> «» x=32..76 y=154..198 w=44 h=44 scroll=55/40 wrap=normal ov=visible ellipsis=0; кнопка «В архив» <button.icon-btn> «» x=289..333 y=154..198 w=44 h=44 scroll=46/40 wrap=normal ov=visible ellipsis=0; документ 365/375",
+        "issues": [],
+        "measure": {
+          "before": {
+            "doc": {
+              "sw": 365,
+              "cw": 375,
+              "vw": 375
+            },
+            "observes": {
+              ".chat-head": [
+                {
+                  "tag": "header",
+                  "cls": "chat-head",
+                  "text": "Маша ОБЪЯВЛЕНИЕ Развивающий коврик ретес",
+                  "x": 18,
+                  "y": 144,
+                  "right": 347,
+                  "bottom": 275,
+                  "w": 329,
+                  "h": 131,
+                  "sw": 329,
+                  "cw": 329,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": ".chat-user-name",
+                "tag": "span",
+                "cls": "chat-user-name",
+                "text": "Маша",
+                "x": 126,
+                "y": 167,
+                "right": 279,
+                "bottom": 185,
+                "w": 153,
+                "h": 18,
+                "sw": 153,
+                "cw": 153,
+                "ow": "hidden",
+                "ws": "nowrap",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "ellipsis",
+                "disp": "block",
+                "ellipsis": true
+              }
+            ]
+          },
+          "after": {
+            "doc": {
+              "sw": 365,
+              "cw": 375,
+              "vw": 375
+            },
+            "observes": {
+              ".chat-head": [
+                {
+                  "tag": "header",
+                  "cls": "chat-head",
+                  "text": "АААААААААААААААААААААААААААААААААААААААА",
+                  "x": 18,
+                  "y": 144,
+                  "right": 347,
+                  "bottom": 275,
+                  "w": 329,
+                  "h": 131,
+                  "sw": 329,
+                  "cw": 329,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": ".chat-user-name",
+                "tag": "span",
+                "cls": "chat-user-name",
+                "text": "АААААААААААААААААААААААААААААААААААААААА",
+                "x": 126,
+                "y": 167,
+                "right": 279,
+                "bottom": 185,
+                "w": 153,
+                "h": 18,
+                "sw": 1228,
+                "cw": 153,
+                "ow": "hidden",
+                "ws": "nowrap",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "ellipsis",
+                "disp": "block",
+                "ellipsis": true
+              }
+            ],
+            "actions": [
+              {
+                "q": "В архив",
+                "tag": "button",
+                "cls": "icon-btn",
+                "text": "",
+                "x": 289,
+                "y": 154,
+                "right": 333,
+                "bottom": 198,
+                "w": 44,
+                "h": 44,
+                "sw": 46,
+                "cw": 40,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "inline-grid",
+                "ellipsis": false
+              },
+              {
+                "q": "Ко всем диалогам",
+                "tag": "a",
+                "cls": "icon-btn chat-back",
+                "text": "",
+                "x": 32,
+                "y": 154,
+                "right": 76,
+                "bottom": 198,
+                "w": 44,
+                "h": 44,
+                "sw": 55,
+                "cw": 40,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "grid",
+                "ellipsis": false
+              }
+            ]
+          },
+          "vw": 375,
+          "vh": 812,
+          "targets": 1
+        }
+      },
+      {
+        "vp": "768x1024",
+        "verdict": "BLOCKED",
+        "fact": "контентный элемент не найден",
+        "issues": [
+          "контентный элемент не найден"
+        ],
+        "measure": {
+          "before": {
+            "doc": {
+              "sw": 758,
+              "cw": 768,
+              "vw": 768
+            },
+            "observes": {
+              ".chat-head": [
+                {
+                  "tag": "header",
+                  "cls": "chat-head",
+                  "text": "Маша Москва · рейтинг 4.7/5 Развивающий ",
+                  "x": 268,
+                  "y": 92,
+                  "right": 736,
+                  "bottom": 150,
+                  "w": 468,
+                  "h": 58,
+                  "sw": 468,
+                  "cw": 468,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": []
+          },
+          "after": {
+            "doc": {
+              "sw": 758,
+              "cw": 768,
+              "vw": 768
+            },
+            "observes": {
+              ".chat-head": [
+                {
+                  "tag": "header",
+                  "cls": "chat-head",
+                  "text": "Маша Москва · рейтинг 4.7/5 Развивающий ",
+                  "x": 268,
+                  "y": 92,
+                  "right": 736,
+                  "bottom": 150,
+                  "w": 468,
+                  "h": 58,
+                  "sw": 468,
+                  "cw": 468,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [],
+            "actions": [
+              {
+                "q": "В архив",
+                "tag": "button",
+                "cls": "icon-btn",
+                "text": "",
+                "x": 640,
+                "y": 102,
+                "right": 676,
+                "bottom": 138,
+                "w": 36,
+                "h": 36,
+                "sw": 42,
+                "cw": 32,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "inline-grid",
+                "ellipsis": false
+              },
+              {
+                "q": "Ко всем диалогам",
+                "tag": "a",
+                "cls": "icon-btn chat-back",
+                "text": "",
+                "x": 282,
+                "y": 102,
+                "right": 318,
+                "bottom": 138,
+                "w": 36,
+                "h": 36,
+                "sw": 51,
+                "cw": 32,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "grid",
+                "ellipsis": false
+              }
+            ]
+          },
+          "vw": 768,
+          "vh": 1024,
+          "targets": 0
+        }
+      }
+    ],
+    "date": "21.12.2026"
+  },
+  "115": {
+    "verdict": "PASS",
+    "fact": "375x812: имя <span.chat-user-name> «АААААААААААААААААААААААА» x=126..279 y=167..185 w=153 h=18 scroll=1228/153 wrap=normal ov=hidden ellipsis=1; шапка <header.chat-head> «АААААААААААААААААААААААА» x=18..347 y=144..275 w=329 h=131 scroll=329/329 wrap=normal ov=visible ellipsis=0; кнопка «Ко всем диалогам» <a.icon-btn chat-back> «» x=32..76 y=154..198 w=44 h=44 scroll=55/40 wrap=normal ov=visible ellipsis=0; кнопка «В архив» <button.icon-btn> «» x=289..333 y=154..198 w=44 h=44 scroll=46/40 wrap=normal ov=visible ellipsis=0; документ 365/375 || 768x1024: контентный элемент не найден",
+    "shot": "vera1221_115_375x812.png, vera1221_115_768x1024.png",
+    "details": [
+      {
+        "vp": "375x812",
+        "verdict": "PASS",
+        "fact": "имя <span.chat-user-name> «АААААААААААААААААААААААА» x=126..279 y=167..185 w=153 h=18 scroll=1228/153 wrap=normal ov=hidden ellipsis=1; шапка <header.chat-head> «АААААААААААААААААААААААА» x=18..347 y=144..275 w=329 h=131 scroll=329/329 wrap=normal ov=visible ellipsis=0; кнопка «Ко всем диалогам» <a.icon-btn chat-back> «» x=32..76 y=154..198 w=44 h=44 scroll=55/40 wrap=normal ov=visible ellipsis=0; кнопка «В архив» <button.icon-btn> «» x=289..333 y=154..198 w=44 h=44 scroll=46/40 wrap=normal ov=visible ellipsis=0; документ 365/375",
+        "issues": [],
+        "measure": {
+          "before": {
+            "doc": {
+              "sw": 365,
+              "cw": 375,
+              "vw": 375
+            },
+            "observes": {
+              ".chat-head": [
+                {
+                  "tag": "header",
+                  "cls": "chat-head",
+                  "text": "Маша ОБЪЯВЛЕНИЕ Развивающий коврик ретес",
+                  "x": 18,
+                  "y": 144,
+                  "right": 347,
+                  "bottom": 275,
+                  "w": 329,
+                  "h": 131,
+                  "sw": 329,
+                  "cw": 329,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": ".chat-user-name",
+                "tag": "span",
+                "cls": "chat-user-name",
+                "text": "Маша",
+                "x": 126,
+                "y": 167,
+                "right": 279,
+                "bottom": 185,
+                "w": 153,
+                "h": 18,
+                "sw": 153,
+                "cw": 153,
+                "ow": "hidden",
+                "ws": "nowrap",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "ellipsis",
+                "disp": "block",
+                "ellipsis": true
+              }
+            ]
+          },
+          "after": {
+            "doc": {
+              "sw": 365,
+              "cw": 375,
+              "vw": 375
+            },
+            "observes": {
+              ".chat-head": [
+                {
+                  "tag": "header",
+                  "cls": "chat-head",
+                  "text": "АААААААААААААААААААААААААААААААААААААААА",
+                  "x": 18,
+                  "y": 144,
+                  "right": 347,
+                  "bottom": 275,
+                  "w": 329,
+                  "h": 131,
+                  "sw": 329,
+                  "cw": 329,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": ".chat-user-name",
+                "tag": "span",
+                "cls": "chat-user-name",
+                "text": "АААААААААААААААААААААААААААААААААААААААА",
+                "x": 126,
+                "y": 167,
+                "right": 279,
+                "bottom": 185,
+                "w": 153,
+                "h": 18,
+                "sw": 1228,
+                "cw": 153,
+                "ow": "hidden",
+                "ws": "nowrap",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "ellipsis",
+                "disp": "block",
+                "ellipsis": true
+              }
+            ],
+            "actions": [
+              {
+                "q": "В архив",
+                "tag": "button",
+                "cls": "icon-btn",
+                "text": "",
+                "x": 289,
+                "y": 154,
+                "right": 333,
+                "bottom": 198,
+                "w": 44,
+                "h": 44,
+                "sw": 46,
+                "cw": 40,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "inline-grid",
+                "ellipsis": false
+              },
+              {
+                "q": "Ко всем диалогам",
+                "tag": "a",
+                "cls": "icon-btn chat-back",
+                "text": "",
+                "x": 32,
+                "y": 154,
+                "right": 76,
+                "bottom": 198,
+                "w": 44,
+                "h": 44,
+                "sw": 55,
+                "cw": 40,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "grid",
+                "ellipsis": false
+              }
+            ]
+          },
+          "vw": 375,
+          "vh": 812,
+          "targets": 1
+        }
+      },
+      {
+        "vp": "768x1024",
+        "verdict": "BLOCKED",
+        "fact": "контентный элемент не найден",
+        "issues": [
+          "контентный элемент не найден"
+        ],
+        "measure": {
+          "before": {
+            "doc": {
+              "sw": 758,
+              "cw": 768,
+              "vw": 768
+            },
+            "observes": {
+              ".chat-head": [
+                {
+                  "tag": "header",
+                  "cls": "chat-head",
+                  "text": "Маша Москва · рейтинг 4.7/5 Развивающий ",
+                  "x": 268,
+                  "y": 92,
+                  "right": 736,
+                  "bottom": 150,
+                  "w": 468,
+                  "h": 58,
+                  "sw": 468,
+                  "cw": 468,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": []
+          },
+          "after": {
+            "doc": {
+              "sw": 758,
+              "cw": 768,
+              "vw": 768
+            },
+            "observes": {
+              ".chat-head": [
+                {
+                  "tag": "header",
+                  "cls": "chat-head",
+                  "text": "Маша Москва · рейтинг 4.7/5 Развивающий ",
+                  "x": 268,
+                  "y": 92,
+                  "right": 736,
+                  "bottom": 150,
+                  "w": 468,
+                  "h": 58,
+                  "sw": 468,
+                  "cw": 468,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [],
+            "actions": [
+              {
+                "q": "В архив",
+                "tag": "button",
+                "cls": "icon-btn",
+                "text": "",
+                "x": 640,
+                "y": 102,
+                "right": 676,
+                "bottom": 138,
+                "w": 36,
+                "h": 36,
+                "sw": 42,
+                "cw": 32,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "inline-grid",
+                "ellipsis": false
+              },
+              {
+                "q": "Ко всем диалогам",
+                "tag": "a",
+                "cls": "icon-btn chat-back",
+                "text": "",
+                "x": 282,
+                "y": 102,
+                "right": 318,
+                "bottom": 138,
+                "w": 36,
+                "h": 36,
+                "sw": 51,
+                "cw": 32,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "grid",
+                "ellipsis": false
+              }
+            ]
+          },
+          "vw": 768,
+          "vh": 1024,
+          "targets": 0
+        }
+      }
+    ],
+    "date": "21.12.2026"
+  },
+  "196": {
+    "verdict": "PASS",
+    "fact": "812x375: контентный элемент не найден || 667x375: имя <span.chat-user-name> «АААААААААААААААААААААААА» x=126..571 y=167..185 w=445 h=18 scroll=1228/445 wrap=normal ov=hidden ellipsis=1; шапка <header.chat-head> «АААААААААААААААААААААААА» x=18..639 y=144..263 w=621 h=119 scroll=621/621 wrap=normal ov=visible ellipsis=0; центры по Y: имя=176, Ко всем диалогам=176, В архив=176 (разброс 0px); кнопка «Ко всем диалогам» <a.icon-btn chat-back> «» x=32..76 y=154..198 w=44 h=44 scroll=55/40 wrap=normal ov=visible ellipsis=0; кнопка «В архив» <button.icon-btn> «» x=581..625 y=154..198 w=44 h=44 scroll=46/40 wrap=normal ov=visible ellipsis=0; документ 657/667 || 375x812: имя <span.chat-user-name> «АААААААААААААААААААААААА» x=126..279 y=167..185 w=153 h=18 scroll=1228/153 wrap=normal ov=hidden ellipsis=1; шапка <header.chat-head> «АААААААААААААААААААААААА» x=18..347 y=144..275 w=329 h=131 scroll=329/329 wrap=normal ov=visible ellipsis=0; центры по Y: имя=176, Ко всем диалогам=176, В архив=176 (разброс 0px); кнопка «Ко всем диалогам» <a.icon-btn chat-back> «» x=32..76 y=154..198 w=44 h=44 scroll=55/40 wrap=normal ov=visible ellipsis=0; кнопка «В архив» <button.icon-btn> «» x=289..333 y=154..198 w=44 h=44 scroll=46/40 wrap=normal ov=visible ellipsis=0; документ 365/375",
+    "shot": "vera1221_196_812x375.png, vera1221_196_667x375.png, vera1221_196_375x812.png",
+    "details": [
+      {
+        "vp": "812x375",
+        "verdict": "BLOCKED",
+        "fact": "контентный элемент не найден",
+        "issues": [
+          "контентный элемент не найден"
+        ],
+        "measure": {
+          "before": {
+            "doc": {
+              "sw": 802,
+              "cw": 812,
+              "vw": 812
+            },
+            "observes": {
+              ".chat-head": [
+                {
+                  "tag": "header",
+                  "cls": "chat-head",
+                  "text": "Маша Москва · рейтинг 4.7/5 Развивающий ",
+                  "x": 268,
+                  "y": 92,
+                  "right": 780,
+                  "bottom": 150,
+                  "w": 512,
+                  "h": 58,
+                  "sw": 512,
+                  "cw": 512,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": []
+          },
+          "after": {
+            "doc": {
+              "sw": 802,
+              "cw": 812,
+              "vw": 812
+            },
+            "observes": {
+              ".chat-head": [
+                {
+                  "tag": "header",
+                  "cls": "chat-head",
+                  "text": "Маша Москва · рейтинг 4.7/5 Развивающий ",
+                  "x": 268,
+                  "y": 92,
+                  "right": 780,
+                  "bottom": 150,
+                  "w": 512,
+                  "h": 58,
+                  "sw": 512,
+                  "cw": 512,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [],
+            "actions": [
+              {
+                "q": "В архив",
+                "tag": "button",
+                "cls": "icon-btn",
+                "text": "",
+                "x": 684,
+                "y": 102,
+                "right": 720,
+                "bottom": 138,
+                "w": 36,
+                "h": 36,
+                "sw": 42,
+                "cw": 32,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "inline-grid",
+                "ellipsis": false
+              },
+              {
+                "q": "Ко всем диалогам",
+                "tag": "a",
+                "cls": "icon-btn chat-back",
+                "text": "",
+                "x": 282,
+                "y": 102,
+                "right": 318,
+                "bottom": 138,
+                "w": 36,
+                "h": 36,
+                "sw": 51,
+                "cw": 32,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "grid",
+                "ellipsis": false
+              }
+            ]
+          },
+          "vw": 812,
+          "vh": 375,
+          "targets": 0
+        }
+      },
+      {
+        "vp": "667x375",
+        "verdict": "PASS",
+        "fact": "имя <span.chat-user-name> «АААААААААААААААААААААААА» x=126..571 y=167..185 w=445 h=18 scroll=1228/445 wrap=normal ov=hidden ellipsis=1; шапка <header.chat-head> «АААААААААААААААААААААААА» x=18..639 y=144..263 w=621 h=119 scroll=621/621 wrap=normal ov=visible ellipsis=0; центры по Y: имя=176, Ко всем диалогам=176, В архив=176 (разброс 0px); кнопка «Ко всем диалогам» <a.icon-btn chat-back> «» x=32..76 y=154..198 w=44 h=44 scroll=55/40 wrap=normal ov=visible ellipsis=0; кнопка «В архив» <button.icon-btn> «» x=581..625 y=154..198 w=44 h=44 scroll=46/40 wrap=normal ov=visible ellipsis=0; документ 657/667",
+        "issues": [],
+        "measure": {
+          "before": {
+            "doc": {
+              "sw": 657,
+              "cw": 667,
+              "vw": 667
+            },
+            "observes": {
+              ".chat-head": [
+                {
+                  "tag": "header",
+                  "cls": "chat-head",
+                  "text": "Маша ОБЪЯВЛЕНИЕ Развивающий коврик ретес",
+                  "x": 18,
+                  "y": 144,
+                  "right": 639,
+                  "bottom": 263,
+                  "w": 621,
+                  "h": 119,
+                  "sw": 621,
+                  "cw": 621,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": ".chat-user-name",
+                "tag": "span",
+                "cls": "chat-user-name",
+                "text": "Маша",
+                "x": 126,
+                "y": 167,
+                "right": 571,
+                "bottom": 185,
+                "w": 445,
+                "h": 18,
+                "sw": 445,
+                "cw": 445,
+                "ow": "hidden",
+                "ws": "nowrap",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "ellipsis",
+                "disp": "block",
+                "ellipsis": true
+              }
+            ]
+          },
+          "after": {
+            "doc": {
+              "sw": 657,
+              "cw": 667,
+              "vw": 667
+            },
+            "observes": {
+              ".chat-head": [
+                {
+                  "tag": "header",
+                  "cls": "chat-head",
+                  "text": "АААААААААААААААААААААААААААААААААААААААА",
+                  "x": 18,
+                  "y": 144,
+                  "right": 639,
+                  "bottom": 263,
+                  "w": 621,
+                  "h": 119,
+                  "sw": 621,
+                  "cw": 621,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": ".chat-user-name",
+                "tag": "span",
+                "cls": "chat-user-name",
+                "text": "АААААААААААААААААААААААААААААААААААААААА",
+                "x": 126,
+                "y": 167,
+                "right": 571,
+                "bottom": 185,
+                "w": 445,
+                "h": 18,
+                "sw": 1228,
+                "cw": 445,
+                "ow": "hidden",
+                "ws": "nowrap",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "ellipsis",
+                "disp": "block",
+                "ellipsis": true
+              }
+            ],
+            "actions": [
+              {
+                "q": "В архив",
+                "tag": "button",
+                "cls": "icon-btn",
+                "text": "",
+                "x": 581,
+                "y": 154,
+                "right": 625,
+                "bottom": 198,
+                "w": 44,
+                "h": 44,
+                "sw": 46,
+                "cw": 40,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "inline-grid",
+                "ellipsis": false
+              },
+              {
+                "q": "Ко всем диалогам",
+                "tag": "a",
+                "cls": "icon-btn chat-back",
+                "text": "",
+                "x": 32,
+                "y": 154,
+                "right": 76,
+                "bottom": 198,
+                "w": 44,
+                "h": 44,
+                "sw": 55,
+                "cw": 40,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "grid",
+                "ellipsis": false
+              }
+            ]
+          },
+          "vw": 667,
+          "vh": 375,
+          "targets": 1
+        }
+      },
+      {
+        "vp": "375x812",
+        "verdict": "PASS",
+        "fact": "имя <span.chat-user-name> «АААААААААААААААААААААААА» x=126..279 y=167..185 w=153 h=18 scroll=1228/153 wrap=normal ov=hidden ellipsis=1; шапка <header.chat-head> «АААААААААААААААААААААААА» x=18..347 y=144..275 w=329 h=131 scroll=329/329 wrap=normal ov=visible ellipsis=0; центры по Y: имя=176, Ко всем диалогам=176, В архив=176 (разброс 0px); кнопка «Ко всем диалогам» <a.icon-btn chat-back> «» x=32..76 y=154..198 w=44 h=44 scroll=55/40 wrap=normal ov=visible ellipsis=0; кнопка «В архив» <button.icon-btn> «» x=289..333 y=154..198 w=44 h=44 scroll=46/40 wrap=normal ov=visible ellipsis=0; документ 365/375",
+        "issues": [],
+        "measure": {
+          "before": {
+            "doc": {
+              "sw": 365,
+              "cw": 375,
+              "vw": 375
+            },
+            "observes": {
+              ".chat-head": [
+                {
+                  "tag": "header",
+                  "cls": "chat-head",
+                  "text": "Маша ОБЪЯВЛЕНИЕ Развивающий коврик ретес",
+                  "x": 18,
+                  "y": 144,
+                  "right": 347,
+                  "bottom": 275,
+                  "w": 329,
+                  "h": 131,
+                  "sw": 329,
+                  "cw": 329,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": ".chat-user-name",
+                "tag": "span",
+                "cls": "chat-user-name",
+                "text": "Маша",
+                "x": 126,
+                "y": 167,
+                "right": 279,
+                "bottom": 185,
+                "w": 153,
+                "h": 18,
+                "sw": 153,
+                "cw": 153,
+                "ow": "hidden",
+                "ws": "nowrap",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "ellipsis",
+                "disp": "block",
+                "ellipsis": true
+              }
+            ]
+          },
+          "after": {
+            "doc": {
+              "sw": 365,
+              "cw": 375,
+              "vw": 375
+            },
+            "observes": {
+              ".chat-head": [
+                {
+                  "tag": "header",
+                  "cls": "chat-head",
+                  "text": "АААААААААААААААААААААААААААААААААААААААА",
+                  "x": 18,
+                  "y": 144,
+                  "right": 347,
+                  "bottom": 275,
+                  "w": 329,
+                  "h": 131,
+                  "sw": 329,
+                  "cw": 329,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "flex",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": ".chat-user-name",
+                "tag": "span",
+                "cls": "chat-user-name",
+                "text": "АААААААААААААААААААААААААААААААААААААААА",
+                "x": 126,
+                "y": 167,
+                "right": 279,
+                "bottom": 185,
+                "w": 153,
+                "h": 18,
+                "sw": 1228,
+                "cw": 153,
+                "ow": "hidden",
+                "ws": "nowrap",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "ellipsis",
+                "disp": "block",
+                "ellipsis": true
+              }
+            ],
+            "actions": [
+              {
+                "q": "В архив",
+                "tag": "button",
+                "cls": "icon-btn",
+                "text": "",
+                "x": 289,
+                "y": 154,
+                "right": 333,
+                "bottom": 198,
+                "w": 44,
+                "h": 44,
+                "sw": 46,
+                "cw": 40,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "inline-grid",
+                "ellipsis": false
+              },
+              {
+                "q": "Ко всем диалогам",
+                "tag": "a",
+                "cls": "icon-btn chat-back",
+                "text": "",
+                "x": 32,
+                "y": 154,
+                "right": 76,
+                "bottom": 198,
+                "w": 44,
+                "h": 44,
+                "sw": 55,
+                "cw": 40,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "normal",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "grid",
+                "ellipsis": false
+              }
+            ]
+          },
+          "vw": 375,
+          "vh": 812,
+          "targets": 1
+        }
+      }
+    ],
+    "date": "21.12.2026"
+  },
+  "202": {
+    "verdict": "PASS",
+    "fact": "375x812: имя победителя <strong.winner-banner-name> «АААААААААААААААААААААААА» x=94..216 y=721..941 w=122 h=220 scroll=122/122 wrap=anywhere ov=visible ellipsis=0; баннер <div.winner-banner> «✓ АУКЦИОН ЗАВЕРШЁН ПОБЕД» x=16..349 y=656..959 w=333 h=303 scroll=329/329 wrap=normal ov=visible ellipsis=0 || 768x1024: имя победителя <strong.winner-banner-name> «АААААААААААААААААААААААА» x=98..605 y=852..912 w=507 h=60 scroll=507/507 wrap=anywhere ov=visible ellipsis=0; баннер <div.winner-banner> «✓ АУКЦИОН ЗАВЕРШЁН ПОБЕД» x=20..738 y=788..930 w=718 h=142 scroll=714/714 wrap=normal ov=visible ellipsis=0",
+    "shot": "vera1221_202_375x812.png, vera1221_202_768x1024.png",
+    "details": [
+      {
+        "vp": "375x812",
+        "verdict": "PASS",
+        "fact": "имя победителя <strong.winner-banner-name> «АААААААААААААААААААААААА» x=94..216 y=721..941 w=122 h=220 scroll=122/122 wrap=anywhere ov=visible ellipsis=0; баннер <div.winner-banner> «✓ АУКЦИОН ЗАВЕРШЁН ПОБЕД» x=16..349 y=656..959 w=333 h=303 scroll=329/329 wrap=normal ov=visible ellipsis=0",
+        "issues": [],
+        "measure": {
+          "before": {
+            "doc": {
+              "sw": 365,
+              "cw": 375,
+              "vw": 375
+            },
+            "observes": {
+              ".winner-banner": [
+                {
+                  "tag": "div",
+                  "cls": "winner-banner",
+                  "text": "✓ АУКЦИОН ЗАВЕРШЁН ПОБЕДИТЕЛЬ Тест Участ",
+                  "x": 16,
+                  "y": 656,
+                  "right": 349,
+                  "bottom": 770,
+                  "w": 333,
+                  "h": 114,
+                  "sw": 329,
+                  "cw": 329,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": ".winner-banner-name",
+                "tag": "strong",
+                "cls": "winner-banner-name",
+                "text": "Тест Участник",
+                "x": 94,
+                "y": 727,
+                "right": 216,
+                "bottom": 747,
+                "w": 122,
+                "h": 20,
+                "sw": 122,
+                "cw": 122,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              }
+            ]
+          },
+          "after": {
+            "doc": {
+              "sw": 365,
+              "cw": 375,
+              "vw": 375
+            },
+            "observes": {
+              ".winner-banner": [
+                {
+                  "tag": "div",
+                  "cls": "winner-banner",
+                  "text": "✓ АУКЦИОН ЗАВЕРШЁН ПОБЕДИТЕЛЬ АААААААААА",
+                  "x": 16,
+                  "y": 656,
+                  "right": 349,
+                  "bottom": 959,
+                  "w": 333,
+                  "h": 303,
+                  "sw": 329,
+                  "cw": 329,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": ".winner-banner-name",
+                "tag": "strong",
+                "cls": "winner-banner-name",
+                "text": "АААААААААААААААААААААААААААААААААААААААА",
+                "x": 94,
+                "y": 721,
+                "right": 216,
+                "bottom": 941,
+                "w": 122,
+                "h": 220,
+                "sw": 122,
+                "cw": 122,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              }
+            ],
+            "actions": []
+          },
+          "vw": 375,
+          "vh": 812,
+          "targets": 1
+        }
+      },
+      {
+        "vp": "768x1024",
+        "verdict": "PASS",
+        "fact": "имя победителя <strong.winner-banner-name> «АААААААААААААААААААААААА» x=98..605 y=852..912 w=507 h=60 scroll=507/507 wrap=anywhere ov=visible ellipsis=0; баннер <div.winner-banner> «✓ АУКЦИОН ЗАВЕРШЁН ПОБЕД» x=20..738 y=788..930 w=718 h=142 scroll=714/714 wrap=normal ov=visible ellipsis=0",
+        "issues": [],
+        "measure": {
+          "before": {
+            "doc": {
+              "sw": 758,
+              "cw": 768,
+              "vw": 768
+            },
+            "observes": {
+              ".winner-banner": [
+                {
+                  "tag": "div",
+                  "cls": "winner-banner",
+                  "text": "✓ АУКЦИОН ЗАВЕРШЁН ПОБЕДИТЕЛЬ Тест Участ",
+                  "x": 20,
+                  "y": 788,
+                  "right": 738,
+                  "bottom": 902,
+                  "w": 718,
+                  "h": 114,
+                  "sw": 714,
+                  "cw": 714,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": ".winner-banner-name",
+                "tag": "strong",
+                "cls": "winner-banner-name",
+                "text": "Тест Участник",
+                "x": 98,
+                "y": 858,
+                "right": 605,
+                "bottom": 878,
+                "w": 507,
+                "h": 20,
+                "sw": 507,
+                "cw": 507,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              }
+            ]
+          },
+          "after": {
+            "doc": {
+              "sw": 758,
+              "cw": 768,
+              "vw": 768
+            },
+            "observes": {
+              ".winner-banner": [
+                {
+                  "tag": "div",
+                  "cls": "winner-banner",
+                  "text": "✓ АУКЦИОН ЗАВЕРШЁН ПОБЕДИТЕЛЬ АААААААААА",
+                  "x": 20,
+                  "y": 788,
+                  "right": 738,
+                  "bottom": 930,
+                  "w": 718,
+                  "h": 142,
+                  "sw": 714,
+                  "cw": 714,
+                  "ow": "visible",
+                  "ws": "normal",
+                  "wrap": "normal",
+                  "wb": "normal",
+                  "toh": "clip",
+                  "disp": "block",
+                  "ellipsis": false
+                }
+              ]
+            },
+            "targets": [
+              {
+                "sel": ".winner-banner-name",
+                "tag": "strong",
+                "cls": "winner-banner-name",
+                "text": "АААААААААААААААААААААААААААААААААААААААА",
+                "x": 98,
+                "y": 852,
+                "right": 605,
+                "bottom": 912,
+                "w": 507,
+                "h": 60,
+                "sw": 507,
+                "cw": 507,
+                "ow": "visible",
+                "ws": "normal",
+                "wrap": "anywhere",
+                "wb": "normal",
+                "toh": "clip",
+                "disp": "block",
+                "ellipsis": false
+              }
+            ],
+            "actions": []
+          },
+          "vw": 768,
+          "vh": 1024,
+          "targets": 1
+        }
+      }
+    ],
+    "date": "21.12.2026"
+  },
+  "197": {
+    "verdict": "BLOCKED",
+    "fact": "21.12.2026: в БД auctions 35/35 finished, активных аукционов нет; на завершённых аукционах 11/9/2 блок «Ваша ставка» отсутствует (проверка qa_order_buyer: элементов [class*=bet] и текста «Ваша ставка» нет). Сценарий недоступен без активного аукциона со ставкой.",
+    "shot": "recheck1221_197_1024x768.png",
+    "details": [],
+    "date": "21.12.2026"
+  }
+}

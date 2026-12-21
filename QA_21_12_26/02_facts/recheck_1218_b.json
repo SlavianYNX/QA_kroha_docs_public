@@ -1,0 +1,46 @@
+{
+  "c206": {
+    "at_limit": {
+      "len": 20,
+      "ss": 20,
+      "se": 20,
+      "tail": "Новогодний комбинезо",
+      "border": "rgb(234, 217, 192)",
+      "aria": "false"
+    },
+    "after_extra": {
+      "len": 20,
+      "ss": 20,
+      "se": 20,
+      "tail": "Новогодний комбинезо",
+      "border": "rgb(234, 217, 192)",
+      "aria": "false"
+    }
+  },
+  "c211": {
+    "at_limit": {
+      "len": 100,
+      "ss": 100,
+      "se": 100,
+      "tail": "Санкт-Петербург Санк",
+      "border": "rgb(234, 217, 192)",
+      "aria": null
+    },
+    "after_extra": {
+      "len": 100,
+      "ss": 100,
+      "se": 100,
+      "tail": "Санкт-Петербург Санк",
+      "border": "rgb(234, 217, 192)",
+      "aria": null
+    }
+  },
+  "register_links": [],
+  "register_fresh": {
+    "url": "https://cu890693.tw1.ru/register.php",
+    "h1": [],
+    "h2": [
+      "Регистрация"
+    ]
+  }
+}

@@ -1,0 +1,1292 @@
+{
+ "built_at": "16.12.2026",
+ "source": "D:\\ПРОЕКТЫ_АКАТОСФЕРА\\Кроха\\retest_automation\\results\\sweep_results.json",
+ "registry": "D:\\ПРОЕКТЫ_АКАТОСФЕРА\\Кроха\\Дефекты_Кроха_15_12_26.xlsx",
+ "totals": {
+  "PASS": 173,
+  "FAIL": 44,
+  "BLOCKED": 28
+ },
+ "registry_totals": {
+  "M": {
+   "PASS": 177,
+   "FAIL": 54,
+   "BLOCKED": 9,
+   "?": 3
+  },
+  "N": {
+   "PASS": 171,
+   "FAIL": 43,
+   "BLOCKED": 29
+  }
+ },
+ "registry_vs_sweep": {
+  "n_diff": [
+   {
+    "id": 143,
+    "n": "Не проверено — нет данных/механики",
+    "sweep": "PASS"
+   }
+  ],
+  "m_diff_count": 42,
+  "m_diff": [
+   {
+    "id": 10,
+    "m": "NOT APPLICABLE",
+    "sweep": "PASS"
+   },
+   {
+    "id": 15,
+    "m": "NOT APPLICABLE",
+    "sweep": "PASS"
+   },
+   {
+    "id": 17,
+    "m": "NOT APPLICABLE",
+    "sweep": "PASS"
+   },
+   {
+    "id": 39,
+    "m": "PASSED",
+    "sweep": "BLOCKED"
+   },
+   {
+    "id": 43,
+    "m": "PASSED",
+    "sweep": "BLOCKED"
+   },
+   {
+    "id": 54,
+    "m": "PASSED",
+    "sweep": "BLOCKED"
+   },
+   {
+    "id": 65,
+    "m": "PASSED",
+    "sweep": "BLOCKED"
+   },
+   {
+    "id": 95,
+    "m": "PASSED",
+    "sweep": "BLOCKED"
+   },
+   {
+    "id": 99,
+    "m": "NOT APPLICABLE",
+    "sweep": "PASS"
+   },
+   {
+    "id": 106,
+    "m": "PASSED",
+    "sweep": "BLOCKED"
+   },
+   {
+    "id": 108,
+    "m": "FAILED",
+    "sweep": "PASS"
+   },
+   {
+    "id": 125,
+    "m": "PASSED",
+    "sweep": "BLOCKED"
+   },
+   {
+    "id": 126,
+    "m": "FAILED",
+    "sweep": "BLOCKED"
+   },
+   {
+    "id": 133,
+    "m": "PASSED",
+    "sweep": "BLOCKED"
+   },
+   {
+    "id": 137,
+    "m": "PASSED",
+    "sweep": "BLOCKED"
+   },
+   {
+    "id": 138,
+    "m": "PASSED",
+    "sweep": "BLOCKED"
+   },
+   {
+    "id": 144,
+    "m": "PASSED",
+    "sweep": "BLOCKED"
+   },
+   {
+    "id": 148,
+    "m": "PASSED",
+    "sweep": "BLOCKED"
+   },
+   {
+    "id": 151,
+    "m": "PASSED",
+    "sweep": "BLOCKED"
+   },
+   {
+    "id": 160,
+    "m": "FAILED",
+    "sweep": "PASS"
+   },
+   {
+    "id": 170,
+    "m": "PASSED",
+    "sweep": "BLOCKED"
+   },
+   {
+    "id": 171,
+    "m": "PASSED",
+    "sweep": "BLOCKED"
+   },
+   {
+    "id": 172,
+    "m": "PASSED",
+    "sweep": "BLOCKED"
+   },
+   {
+    "id": 174,
+    "m": "PASSED",
+    "sweep": "BLOCKED"
+   },
+   {
+    "id": 178,
+    "m": "FAILED",
+    "sweep": "PASS"
+   },
+   {
+    "id": 181,
+    "m": "PASSED",
+    "sweep": "BLOCKED"
+   },
+   {
+    "id": 185,
+    "m": "PASSED",
+    "sweep": "BLOCKED"
+   },
+   {
+    "id": 190,
+    "m": "PASSED",
+    "sweep": "BLOCKED"
+   },
+   {
+    "id": 193,
+    "m": "FAILED",
+    "sweep": "PASS"
+   },
+   {
+    "id": 200,
+    "m": "PASSED",
+    "sweep": "BLOCKED"
+   },
+   {
+    "id": 201,
+    "m": "PASSED",
+    "sweep": "BLOCKED"
+   },
+   {
+    "id": 204,
+    "m": "NOT APPLICABLE",
+    "sweep": "PASS"
+   },
+   {
+    "id": 214,
+    "m": "FAILED",
+    "sweep": "PASS"
+   },
+   {
+    "id": 215,
+    "m": "FAILED",
+    "sweep": "PASS"
+   },
+   {
+    "id": 220,
+    "m": "FAILED",
+    "sweep": "PASS"
+   },
+   {
+    "id": 222,
+    "m": "FAILED",
+    "sweep": "PASS"
+   },
+   {
+    "id": 224,
+    "m": "FAILED",
+    "sweep": "PASS"
+   },
+   {
+    "id": 225,
+    "m": "PASSED",
+    "sweep": "BLOCKED"
+   },
+   {
+    "id": 227,
+    "m": "(пусто)",
+    "sweep": "PASS"
+   },
+   {
+    "id": 228,
+    "m": "FAIL",
+    "sweep": "PASS"
+   },
+   {
+    "id": 231,
+    "m": "(пусто)",
+    "sweep": "PASS"
+   },
+   {
+    "id": 232,
+    "m": "(пусто)",
+    "sweep": "PASS"
+   }
+  ],
+  "ids_missing_in_registry": [
+   244,
+   245
+  ],
+  "ids_extra_in_registry": []
+ },
+ "categories": [
+  {
+   "category": "Исправлено в обновлении — нужен ретест",
+   "items": [
+    {
+     "id": 242,
+     "verdict": "PASS",
+     "fact": "уровни заголовков идут без пропусков: ['H1', 'H2', 'H2', 'H2', 'H2', 'H2', 'H2', 'H2', 'H2', 'H2', 'H2', 'H2']",
+     "report_claim": "Исправлено в обновлении — нужен ретест",
+     "evidence": [
+      "02_screenshots/f242_headings.png",
+      "02_screenshots/facts/f242_headings.json"
+     ],
+     "reg_m": "PASSED",
+     "reg_n": "Не Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 238,
+     "verdict": "PASS",
+     "fact": "HTTP 200: X-Content-Type-Options: nosniff",
+     "report_claim": "Исправлено в обновлении — нужен ретест",
+     "evidence": [
+      "04_http/238_xcto_page.json",
+      "04_http/238_xcto_404.json",
+      "04_http/238_xcto_json.json",
+      "02_screenshots/f238_244_headers.png"
+     ],
+     "reg_m": "PASSED",
+     "reg_n": "Не Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 244,
+     "verdict": "PASS",
+     "fact": "Referrer-Policy: strict-origin-when-cross-origin; Permissions-Policy: camera=(), microphone=(), geolocation=()",
+     "report_claim": "Исправлено в обновлении — нужен ретест",
+     "evidence": [
+      "04_http/244_policies.json",
+      "04_http/244_policies.txt",
+      "02_screenshots/f238_244_headers.png"
+     ],
+     "reg_m": "<нет в реестре>",
+     "reg_n": "<нет в реестре>"
+    },
+    {
+     "id": null,
+     "verdict": null,
+     "fact": "",
+     "report_claim": "(—) Разные лимиты email в форме и схеме базы (единый предел 254)",
+     "evidence": [
+      "02_screenshots/n5_email_paste.png",
+      "02_screenshots/n5_email_typed.png"
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Не является багом (по отчёту)",
+   "items": [
+    {
+     "id": 4,
+     "verdict": "FAIL",
+     "fact": "Латиница в «Имени»: ошибка='', форма осталась=False (регистрация=True)",
+     "report_claim": "Не является багом (по отчёту)",
+     "evidence": [
+      "02_screenshots/b4_latin_name.png",
+      "02_screenshots/facts/b4_latin_name.json"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 8,
+     "verdict": "FAIL",
+     "fact": "datalist: list=cities-post, всего=72, «Железногорск*»=[], «Железногорск-Илимский» подсказывается=False",
+     "report_claim": "Не является багом (по отчёту)",
+     "evidence": [
+      "02_screenshots/b8_city_manual.png",
+      "02_screenshots/facts/b8_city_manual.json"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 14,
+     "verdict": "FAIL",
+     "fact": "jfif: превью=1, ошибки=[]; txt: превью=0, ошибки=['Некоторые файлы не подходят по формату. Нужны JPG, PNG или WebP.']",
+     "report_claim": "Не является багом (по отчёту)",
+     "evidence": [
+      "02_screenshots/b14_jfif.png",
+      "02_screenshots/facts/b14_jfif.json",
+      "06_evidence_1212_deep/ev14_catalog.png",
+      "06_evidence_1212_deep/ev14_upload_form.png"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 85,
+     "verdict": "FAIL",
+     "fact": "Перенесено из прогона 25.11.2026: Повторяется — ожидает решения ТЗ. Лот «Тест счётчика 99 шестой» (item/7) сразу после публикации появился в общем каталоге в статусе активного без модерации (s48_catalog.png). Поведение дефекта сохраняется. Нужно решение ПО/ТЗ: предусмотрена ли модерация объявлений и аукционов.",
+     "report_claim": "Не является багом (по отчёту)",
+     "evidence": [
+      "02_screenshots/b85_n229_catalog.png",
+      "04_http/85_catalog_visible.json",
+      "02_screenshots/facts/b85_n229_catalog.json"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 169,
+     "verdict": "FAIL",
+     "fact": "Повторяется — ожидает решения ТЗ. Регистрация с городом «Moscow» прошла без ошибок валидации (s40_latin_register.png). Аналогично #4: нужно решение ТЗ о допустимости латиницы в поле «Город».",
+     "report_claim": "Не является багом (по отчёту)",
+     "evidence": [
+      "02_screenshots/b169_moscow.png",
+      "02_screenshots/facts/b169_moscow.json"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 219,
+     "verdict": "FAIL",
+     "fact": "значения '0567'/'0893' приняты без ошибки валидации (URL: type=all&sort=newest&category=&price_min=567&price_max=893&age_min=&age_max=&size=&season=&condition=&gender=&handover=&)",
+     "report_claim": "Не является багом (по отчёту)",
+     "evidence": [
+      "02_screenshots/b219_221_zeros.png",
+      "02_screenshots/facts/b219_221_zeros.json"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 221,
+     "verdict": "FAIL",
+     "fact": "значения '0001'/'0003' приняты без ошибки валидации (URL: type=all&sort=newest&category=&price_min=&price_max=&age_min=1&age_max=3&size=&season=&condition=&gender=&handover=&city)",
+     "report_claim": "Не является багом (по отчёту)",
+     "evidence": [
+      "02_screenshots/b219_221_zeros.png",
+      "02_screenshots/facts/b219_221_zeros.json"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 234,
+     "verdict": "FAIL",
+     "fact": "после загрузки фото кроппера нет: crop=0, zoom=0, кнопок кадрирования нет; превью=1, модалки=['photo-previews', 'photo-preview is-first'] — обрезка только автоматическая",
+     "report_claim": "Не является багом (по отчёту)",
+     "evidence": [
+      "02_screenshots/b234_crop.png",
+      "02_screenshots/facts/b234_crop.json",
+      "06_evidence_1212_deep/ev234_crop.png"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 243,
+     "verdict": "FAIL",
+     "fact": "H1 на странице регистрации отсутствует (https://cu890693.tw1.ru/register.php)",
+     "report_claim": "Не является багом (по отчёту)",
+     "evidence": [
+      "02_screenshots/n243_page.png",
+      "02_screenshots/b243_popup.png",
+      "02_screenshots/facts/n243_page.json",
+      "06_evidence_1212_deep/ev243c_register.png"
+     ],
+     "reg_m": "FAIL",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    }
+   ]
+  },
+  {
+   "category": "Не подтверждено по имеющимся материалам",
+   "items": [
+    {
+     "id": 5,
+     "verdict": "FAIL",
+     "fact": "Email 320 символов не принимается: после вставки=0, после ввода=254, счётчики=['Осталось: 100 из 100', 'Достигнут лимит: 254 символов.', 'Осталось: 100 из 100']",
+     "report_claim": "Не подтверждено по имеющимся материалам",
+     "evidence": [
+      "02_screenshots/n5_email_paste.png",
+      "02_screenshots/n5_email_typed.png",
+      "02_screenshots/facts/n5_email_typed.json",
+      "05_evidence_1212/ev_05_field.png",
+      "05_evidence_1212/ev_05_submit.png"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 13,
+     "verdict": "PASS",
+     "fact": "FAIL->PASS 15.12.2026: серверная валидация пароля работает. POST register.php с CSRF (password=tttttttt) -> 200 register.php, field-error «Пароль — от 8 до 64 символов без пробелов и минимум три вида символов из четырёх: строчные буквы, заглавные буквы, цифры, спецсимволы»; аккаунт НЕ создан (created=false, в БД p13%@kroha.test — 0 записей). Playwright 11:54 — та же ошибка в форме (p13_15.12.json)",
+     "report_claim": "Не подтверждено по имеющимся материалам",
+     "evidence": [
+      "03_videos/v13_register.webm",
+      "03_videos/preview_v13_register.png",
+      "05_evidence_1212/p13_server_15.12.json",
+      "05_evidence_1212/p13_server_15.12.html",
+      "05_evidence_1212/ev_13_submit.png",
+      "05_evidence_1212/ev_13_post.png",
+      "06_evidence_1212_deep/ev13c_result.png"
+     ],
+     "reg_m": "PASSED",
+     "reg_n": "Не Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 24,
+     "verdict": "FAIL",
+     "fact": "уведомление об отправке появилось=True («Запрос принят. Если аккаунт с таким email существует и почтовый сервис доступен…»); POST=200. Письмо не может дойти: SMTP на стенде не настроен (эндпоинтов теста/relay нет), домен получателя kroha.test — NXDOMAIN без MX. Для закрытия нужен почтовый ящик.",
+     "report_claim": "Не подтверждено по имеющимся материалам",
+     "evidence": [
+      "02_screenshots/n24_reset.png",
+      "02_screenshots/facts/n24_reset.json",
+      "05_evidence_1212/ev_24_response.png",
+      "05_evidence_1212/ev_24_error.png"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 233,
+     "verdict": "FAIL",
+     "fact": "интерфейс сообщает об успехе ('Запрос принят. Если аккаунт с таким email существует и почтовый сервис доступен, ссылка для смены пароля посту'), reset-запись создана (id=['16']), но письмо не доставляется — SMTP не настроен (подтверждено по #24); UI='Запрос принят. Если аккаунт с таким email существует и почтовый сервис доступен, ссылка для смены пароля поступит на почту. Провер', POST=[(200, 'for",
+     "report_claim": "Не подтверждено по имеющимся материалам",
+     "evidence": [
+      "02_screenshots/n24_reset.png",
+      "02_screenshots/facts/n24_reset.json"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 56,
+     "verdict": "FAIL",
+     "fact": "URL=https://cu890693.tw1.ru/account.php; модальных окон: 1; ['Разместить объявление × Заполнять не нужно Заголовок * Категория * Выберите… Коляски Комбинезоны и в']",
+     "report_claim": "Не подтверждено по имеющимся материалам",
+     "evidence": [
+      "06_evidence_1212_deep/ev56_loading.png",
+      "06_evidence_1212_deep/ev56_form.png",
+      "06_evidence_1212_deep/ev56_after.png",
+      "06_evidence_1212_deep/log.json"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 113,
+     "verdict": "PASS",
+     "fact": "после «Продано» (лот 51, заявок 2) страница https://cu890693.tw1.ru/item.php?id=51 доступна (HTTP=200, ошибок нет: []), лот sold; лот восстановлен в active",
+     "report_claim": "Не подтверждено по имеющимся материалам",
+     "evidence": [
+      "05_evidence_1212/ev_113_sold.png",
+      "05_evidence_1212/ev_113_unavailable.png",
+      "05_evidence_1212/ev_113.json",
+      "06_evidence_1212_deep/ev113_catalog.png",
+      "06_evidence_1212_deep/ev113_listing.png"
+     ],
+     "reg_m": "PASSED",
+     "reg_n": "Не Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 147,
+     "verdict": "PASS",
+     "fact": "спецсимволы блокируются валидацией, фильтр не применяется: [('%', ['Город — от 2 до 100 символов.']), ('_', ['Город — от 2 до 100 символов.'])]",
+     "report_claim": "Не подтверждено по имеющимся материалам",
+     "evidence": [
+      "03_videos/v147_filter.webm",
+      "03_videos/preview_v147_filter.png",
+      "02_screenshots/n147_percent.png",
+      "04_http/147_city_percent.json",
+      "05_evidence_1212/ev_147_pct.png",
+      "05_evidence_1212/ev_147_und.png"
+     ],
+     "reg_m": "PASSED",
+     "reg_n": "Не Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 198,
+     "verdict": "FAIL",
+     "fact": "в настройках: uploads/t_0005ccfd499e3850.jpg → uploads/t_880c76ca26906047.jpg; в шапке: uploads/t_0005ccfd499e3850.jpg → uploads/t_880c76ca26906047.jpg",
+     "report_claim": "Не подтверждено по имеющимся материалам",
+     "evidence": [
+      "02_screenshots/n198_avatar.png",
+      "02_screenshots/facts/n198_avatar.json",
+      "05_evidence_1212/ev_198_settings.png",
+      "05_evidence_1212/ev_198_header.png",
+      "06_evidence_1212_deep/ev198_settings.png"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 229,
+     "verdict": "PASS",
+     "fact": "лот «Качалка» в БД отсутствует; проверено 6 лотов в каталоге — все фото загружаются (naturalWidth>0), 404 не найдено",
+     "report_claim": "Не подтверждено по имеющимся материалам",
+     "evidence": [
+      "02_screenshots/b85_n229_catalog.png",
+      "05_evidence_1212/ev_229_search.png"
+     ],
+     "reg_m": "PASSED",
+     "reg_n": "Не воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 241,
+     "verdict": "FAIL",
+     "fact": "HTTP 200, bytes=106318 — отдаёт полный контент вместо 404",
+     "report_claim": "Не подтверждено по имеющимся материалам",
+     "evidence": [
+      "04_http/241_page9999.json",
+      "04_http/241_page9999_head.html",
+      "05_evidence_1212/ev_241_page9999.png",
+      "06_evidence_1212_deep/ev241_page9999.png"
+     ],
+     "reg_m": "FAIL",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    }
+   ]
+  },
+  {
+   "category": "Не подтверждено — 19 замечаний по вёрстке",
+   "items": [
+    {
+     "id": 11,
+     "verdict": "FAIL",
+     "fact": "375×812: <h2 class='' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> scrollWidth=1392 > clientWidth=333; появился горизонтальный скролл: scrollWidth 365 → 1408 (+1043px). <h1 class='item-title' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> rect=x=16,y=600,right=349,bottom=802,w=333,h=202, scroll=333/333, wrap=anywhere, контейнер=x=16,y=492,right=349,b",
+     "report_claim": "Не подтверждено — 19 замечаний по вёрстке",
+     "evidence": [
+      "02_screenshots/layout/g10_11_375.png",
+      "02_screenshots/layout/g10_11_768.png",
+      "02_screenshots/layout/g10_11_1024.png",
+      "02_screenshots/layout/g10_11_1920.png"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 12,
+     "verdict": "FAIL",
+     "fact": "375×812: <h1 class='' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> scrollWidth=2166 > clientWidth=245; <h2 class='' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> scrollWidth=1964 > clientWidth=333; появился горизонтальный скролл: scrollWidth 365 → 2270 (+1905px). <h1 class='' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> rect",
+     "report_claim": "Не подтверждено — 19 замечаний по вёрстке",
+     "evidence": [
+      "02_screenshots/layout/g10_12_375.png",
+      "02_screenshots/layout/g10_12_768.png",
+      "02_screenshots/layout/g10_12_1024.png",
+      "02_screenshots/layout/g10_12_1920.png"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 36,
+     "verdict": "FAIL",
+     "fact": "375×812: <h1 class='' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> scrollWidth=2166 > clientWidth=293. <h1 class='' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> rect=x=36,y=172,right=329,bottom=201,w=293,h=29, scroll=2166/293, wrap=normal, контейнер=x=16,y=142,right=349,bottom=289,w=333,h=147 <h3 class='ac-title' текст='АААААААААААААААААААААААААААА",
+     "report_claim": "Не подтверждено — 19 замечаний по вёрстке",
+     "evidence": [
+      "02_screenshots/layout/g10_36_375.png",
+      "02_screenshots/layout/g10_36_768.png",
+      "02_screenshots/layout/g10_36_1024.png",
+      "02_screenshots/layout/g10_36_1920.png"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 40,
+     "verdict": "FAIL",
+     "fact": "375×812: <article class='card' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> scrollWidth=1283 > clientWidth=157; <article class='card' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> scrollWidth=1283 > clientWidth=157. <article class='card' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> rect=x=16,y=869,right=177,bottom=898,w=161,",
+     "report_claim": "Не подтверждено — 19 замечаний по вёрстке",
+     "evidence": [
+      "02_screenshots/layout/g10_40_375.png",
+      "02_screenshots/layout/g10_40_768.png",
+      "02_screenshots/layout/g10_40_1024.png",
+      "02_screenshots/layout/g10_40_1920.png"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 48,
+     "verdict": "FAIL",
+     "fact": "375×812: <article class='manage-row' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> scrollWidth=1297 > clientWidth=329; появился горизонтальный скролл: scrollWidth 365 → 1315 (+950px). <article class='manage-row' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> rect=x=16,y=511,right=349,bottom=568,w=333,h=57, scroll=1297/329, wrap=normal, контейнер=x=16,",
+     "report_claim": "Не подтверждено — 19 замечаний по вёрстке",
+     "evidence": [
+      "02_screenshots/layout/g10_48_375.png",
+      "02_screenshots/layout/g10_48_768.png",
+      "02_screenshots/layout/g10_48_1024.png",
+      "02_screenshots/layout/g10_48_1920.png"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 59,
+     "verdict": "FAIL",
+     "fact": "375×812: <h1 class='' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> выходит за окно справа: right=2635 > 375; <h2 class='' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> scrollWidth=1473 > clientWidth=289; появился горизонтальный скролл: scrollWidth 365 → 2635 (+2270px). <h1 class='' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'",
+     "report_claim": "Не подтверждено — 19 замечаний по вёрстке",
+     "evidence": [
+      "02_screenshots/layout/g10_59_375.png",
+      "02_screenshots/layout/g10_59_768.png",
+      "02_screenshots/layout/g10_59_1024.png",
+      "02_screenshots/layout/g10_59_1920.png"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 61,
+     "verdict": "FAIL",
+     "fact": "375×812: <span class='cat-tile-name' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> выходит за окно справа: right=1228 > 375; <span class='cat-tile-name' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> выходит за окно справа: right=2475 > 375. <span class='cat-tile-name' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> rect=x=82,y=6",
+     "report_claim": "Не подтверждено — 19 замечаний по вёрстке",
+     "evidence": [
+      "02_screenshots/layout/g10_61_375.png",
+      "02_screenshots/layout/g10_61_768.png",
+      "02_screenshots/layout/g10_61_1024.png",
+      "02_screenshots/layout/g10_61_1920.png"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 67,
+     "verdict": "FAIL",
+     "fact": "375×812: <dl class='specs' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> scrollWidth=1299 > clientWidth=329; появился горизонтальный скролл: scrollWidth 365 → 1317 (+952px). <dl class='specs' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> rect=x=16,y=942,right=349,bottom=1003,w=333,h=61, scroll=1299/329, wrap=normal, контейнер=x=16,y=492,right=349,bot",
+     "report_claim": "Не подтверждено — 19 замечаний по вёрстке",
+     "evidence": [
+      "02_screenshots/layout/g10_67_375.png",
+      "02_screenshots/layout/g10_67_768.png",
+      "02_screenshots/layout/g10_67_1024.png",
+      "02_screenshots/layout/g10_67_1920.png"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 68,
+     "verdict": "FAIL",
+     "fact": "375×812: <h1 class='' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> scrollWidth=2166 > clientWidth=245; <h2 class='' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> scrollWidth=1964 > clientWidth=333; появился горизонтальный скролл: scrollWidth 365 → 2270 (+1905px). <h1 class='' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> rect",
+     "report_claim": "Не подтверждено — 19 замечаний по вёрстке",
+     "evidence": [
+      "02_screenshots/layout/g10_68_375.png",
+      "02_screenshots/layout/g10_68_768.png",
+      "02_screenshots/layout/g10_68_1024.png",
+      "02_screenshots/layout/g10_68_1920.png"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 70,
+     "verdict": "FAIL",
+     "fact": "375×812: <h1 class='' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> scrollWidth=2166 > clientWidth=245; <h2 class='' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> scrollWidth=1964 > clientWidth=333; появился горизонтальный скролл: scrollWidth 369 → 2270 (+1901px). <h1 class='' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> rect",
+     "report_claim": "Не подтверждено — 19 замечаний по вёрстке",
+     "evidence": [
+      "02_screenshots/layout/g10_70_375.png",
+      "02_screenshots/layout/g10_70_768.png",
+      "02_screenshots/layout/g10_70_1024.png",
+      "02_screenshots/layout/g10_70_1920.png"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 72,
+     "verdict": "FAIL",
+     "fact": "375×812: <h1 class='' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> scrollWidth=2166 > clientWidth=245; <h2 class='' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> scrollWidth=1964 > clientWidth=333; появился горизонтальный скролл: scrollWidth 365 → 2270 (+1905px). <h1 class='' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> rect",
+     "report_claim": "Не подтверждено — 19 замечаний по вёрстке",
+     "evidence": [
+      "02_screenshots/layout/g10_72_375.png",
+      "02_screenshots/layout/g10_72_768.png",
+      "02_screenshots/layout/g10_72_1024.png",
+      "02_screenshots/layout/g10_72_1920.png"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 73,
+     "verdict": "FAIL",
+     "fact": "375×812: <a class='compare-title' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> выходит за окно справа: right=483 > 375. <a class='compare-title' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> rect=x=191,y=458,right=323,bottom=706,w=132,h=248, scroll=132/132, wrap=anywhere, контейнер=x=16,y=329,right=818,bottom=1491,w=802,h=1161 <a class='compare-titl",
+     "report_claim": "Не подтверждено — 19 замечаний по вёрстке",
+     "evidence": [
+      "02_screenshots/layout/g10_73_375.png",
+      "02_screenshots/layout/g10_73_768.png",
+      "02_screenshots/layout/g10_73_1024.png",
+      "02_screenshots/layout/g10_73_1920.png"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 75,
+     "verdict": "FAIL",
+     "fact": "375×812: <h1 class='' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> scrollWidth=2166 > clientWidth=245; <h2 class='' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> scrollWidth=1964 > clientWidth=333; появился горизонтальный скролл: scrollWidth 365 → 2270 (+1905px). <h1 class='' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> rect",
+     "report_claim": "Не подтверждено — 19 замечаний по вёрстке",
+     "evidence": [
+      "02_screenshots/layout/g10_75_375.png",
+      "02_screenshots/layout/g10_75_768.png",
+      "02_screenshots/layout/g10_75_1024.png",
+      "02_screenshots/layout/g10_75_1920.png"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 86,
+     "verdict": "FAIL",
+     "fact": "375×812: <h1 class='' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> scrollWidth=2166 > clientWidth=245; <h2 class='' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> scrollWidth=1964 > clientWidth=333; появился горизонтальный скролл: scrollWidth 365 → 2270 (+1905px). <h1 class='' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> rect",
+     "report_claim": "Не подтверждено — 19 замечаний по вёрстке",
+     "evidence": [
+      "02_screenshots/layout/g10_86_375.png",
+      "02_screenshots/layout/g10_86_768.png",
+      "02_screenshots/layout/g10_86_1024.png",
+      "02_screenshots/layout/g10_86_1920.png"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 104,
+     "verdict": "FAIL",
+     "fact": "375×812: <span class='chat-user-name' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> scrollWidth=1228 > clientWidth=153. «» внутри области (x=289,y=154,right=333,bottom=198,w=44,h=44) <span class='chat-user-name' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> rect=x=126,y=167,right=279,bottom=185,w=153,h=18, scroll=1228/153, wrap=normal, контейнер=x=12",
+     "report_claim": "Не подтверждено — 19 замечаний по вёрстке",
+     "evidence": [
+      "02_screenshots/layout/g10_104_375.png",
+      "02_screenshots/layout/g10_104_768.png",
+      "02_screenshots/layout/g10_104_1024.png",
+      "02_screenshots/layout/g10_104_1920.png"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 115,
+     "verdict": "FAIL",
+     "fact": "375×812: <span class='chat-user-name' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> scrollWidth=1228 > clientWidth=153. <span class='chat-user-name' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> rect=x=126,y=167,right=279,bottom=185,w=153,h=18, scroll=1228/153, wrap=normal, контейнер=x=126,y=167,right=279,bottom=185,w=153,h=18 <span class='chat-topic",
+     "report_claim": "Не подтверждено — 19 замечаний по вёрстке",
+     "evidence": [
+      "02_screenshots/layout/g10_115_375.png",
+      "02_screenshots/layout/g10_115_768.png",
+      "02_screenshots/layout/g10_115_1024.png",
+      "02_screenshots/layout/g10_115_1920.png"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 196,
+     "verdict": "FAIL",
+     "fact": "375×812: <span class='chat-user-name' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> scrollWidth=1228 > clientWidth=153. <span class='chat-user-name' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> rect=x=126,y=167,right=279,bottom=185,w=153,h=18, scroll=1228/153, wrap=normal, контейнер=x=126,y=167,right=279,bottom=185,w=153,h=18 <span class='chat-topic",
+     "report_claim": "Не подтверждено — 19 замечаний по вёрстке",
+     "evidence": [
+      "02_screenshots/layout/g10_196_375.png",
+      "02_screenshots/layout/g10_196_768.png",
+      "02_screenshots/layout/g10_196_1024.png",
+      "02_screenshots/layout/g10_196_1920.png"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 197,
+     "verdict": "FAIL",
+     "fact": "375×812: <strong class='seller-name' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> scrollWidth=1309 > clientWidth=237; появился горизонтальный скролл: scrollWidth 365 → 1403 (+1038px). <strong class='seller-name' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> rect=x=94,y=1043,right=331,bottom=1067,w=237,h=25, scroll=1309/237, wrap=normal, контейнер=x=",
+     "report_claim": "Не подтверждено — 19 замечаний по вёрстке",
+     "evidence": [
+      "02_screenshots/layout/g10_197_375.png",
+      "02_screenshots/layout/g10_197_768.png",
+      "02_screenshots/layout/g10_197_1024.png",
+      "02_screenshots/layout/g10_197_1920.png"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 202,
+     "verdict": "FAIL",
+     "fact": "375×812: <strong class='seller-name' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> scrollWidth=1309 > clientWidth=237; <span class='winner-banner-check' текст='АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА'> scrollWidth=1035 > clientWidth=20; появился горизонтальный скролл: scrollWidth 367 → 1403 (+1036px). <strong class='seller-name' текст='ААААААААААААААААА",
+     "report_claim": "Не подтверждено — 19 замечаний по вёрстке",
+     "evidence": [
+      "02_screenshots/layout/g10_202_375.png",
+      "02_screenshots/layout/g10_202_768.png",
+      "02_screenshots/layout/g10_202_1024.png",
+      "02_screenshots/layout/g10_202_1920.png"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    }
+   ]
+  },
+  {
+   "category": "Не подтверждено — выделение/замена текста при лимите (просили видео)",
+   "items": [
+    {
+     "id": 205,
+     "verdict": "FAIL",
+     "fact": "заголовок 201 (красная рамка=False): len=0, aria=None, border=rgb(234, 217, 192), hint='Осталось: 100 из 100' (char-limit)",
+     "report_claim": "Не подтверждено — выделение/замена текста при лимите (просили видео)",
+     "evidence": [
+      "03_videos/v205_title.webm",
+      "03_videos/preview_v205_title.png",
+      "02_screenshots/facts/v205_title.json",
+      "06_evidence_1212_deep/ev205c_name_limit.png"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 206,
+     "verdict": "FAIL",
+     "fact": "размер 21 (красная рамка=False): len=0, aria=None, border=rgb(234, 217, 192), hint='' (char-limit)",
+     "report_claim": "Не подтверждено — выделение/замена текста при лимите (просили видео)",
+     "evidence": [
+      "03_videos/v206_size.webm",
+      "03_videos/preview_v206_size.png",
+      "02_screenshots/facts/v206_size.json"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 210,
+     "verdict": "FAIL",
+     "fact": "описание 5001 (красная рамка=False): len=0, aria=None, border=rgb(201, 111, 74), hint='Осталось: 100 из 100' (char-limit)",
+     "report_claim": "Не подтверждено — выделение/замена текста при лимите (просили видео)",
+     "evidence": [
+      "03_videos/v210_desc.webm",
+      "03_videos/preview_v210_desc.png",
+      "02_screenshots/facts/v210_desc.json"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 211,
+     "verdict": "FAIL",
+     "fact": "город 100: len=100, aria=None, border=rgb(234, 217, 192), hint='' (char-limit) | город 101 (красная рамка=False): len=0, aria=None, border=rgb(234, 217, 192), hint='' (char-limit)",
+     "report_claim": "Не подтверждено — выделение/замена текста при лимите (просили видео)",
+     "evidence": [
+      "03_videos/v211_city.webm",
+      "03_videos/preview_v211_city.png",
+      "02_screenshots/facts/v211_city.json",
+      "06_evidence_1212_deep/ev211_city_limit.png"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 216,
+     "verdict": "FAIL",
+     "fact": "имя ребёнка 60: len=60, aria=None, border=rgb(234, 217, 192), hint='' (char-limit) | имя ребёнка 61 (красная рамка=False): len=60, aria=None, border=rgb(234, 217, 192), hint='' (char-limit)",
+     "report_claim": "Не подтверждено — выделение/замена текста при лимите (просили видео)",
+     "evidence": [
+      "03_videos/v216_child.webm",
+      "03_videos/preview_v216_child.png",
+      "02_screenshots/facts/v216_child.json"
+     ],
+     "reg_m": "FAILED",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    }
+   ]
+  },
+  {
+   "category": "Отложено и требует уточнения",
+   "items": [
+    {
+     "id": 236,
+     "verdict": "FAIL",
+     "fact": "HTTP 200: заголовка Content-Security-Policy нет (ключи ответа: ['cache-control', 'connection', 'content-type', 'date', 'expires', 'permissions-policy', 'pragma', 'referrer-policy', 'server', 'set-cookie', 'transfer-encoding', 'vary'])",
+     "report_claim": "Отложено и требует уточнения",
+     "evidence": [
+      "04_http/236_237_239_245_headers.json",
+      "02_screenshots/f238_244_headers.png"
+     ],
+     "reg_m": "FAIL",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 237,
+     "verdict": "FAIL",
+     "fact": "HTTP 200: X-Frame-Options отсутствует, frame-ancestors в CSP нет — страницы можно встроить в iframe",
+     "report_claim": "Отложено и требует уточнения",
+     "evidence": [
+      "02_screenshots/d237_iframe.png",
+      "04_http/iframe_demo.html",
+      "04_http/236_237_239_245_headers.json",
+      "05_evidence_1212/ev_237_iframe.png",
+      "05_evidence_1212/host_237.html",
+      "06_evidence_1212_deep/ev237_main.png"
+     ],
+     "reg_m": "FAIL",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 239,
+     "verdict": "FAIL",
+     "fact": "HTTP 0: Strict-Transport-Security отсутствует (HTTPS не принудителен)",
+     "report_claim": "Отложено и требует уточнения",
+     "evidence": [
+      "04_http/236_237_239_245_headers.json",
+      "04_http/240_http_no_redirect.json"
+     ],
+     "reg_m": "FAIL",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 240,
+     "verdict": "FAIL",
+     "fact": "http://cu890693.tw1.ru/ отдаёт HTTP 200 без редиректа на HTTPS (Location=http://cu890693.tw1.ru/)",
+     "report_claim": "Отложено и требует уточнения",
+     "evidence": [
+      "04_http/240_http_no_redirect.json"
+     ],
+     "reg_m": "FAIL",
+     "reg_n": "Воспроизводится — Win11/Yandex 26.8"
+    },
+    {
+     "id": 245,
+     "verdict": "FAIL",
+     "fact": "раскрывается: Server=nginx/1.30.9, X-Powered-by=— (HTTP 200)",
+     "report_claim": "Отложено и требует уточнения",
+     "evidence": [
+      "04_http/236_237_239_245_headers.json"
+     ],
+     "reg_m": "<нет в реестре>",
+     "reg_n": "<нет в реестре>"
+    }
+   ]
+  },
+  {
+   "category": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+   "items": [
+    {
+     "id": 7,
+     "verdict": "BLOCKED",
+     "fact": "Перенесено из прогона 25.11.2026: Ожидает ручной проверки. Поле «Город» формы лота — нативный <datalist id=cities-post> с 72 городами (порядок фиксирован). Нативное всплывающее меню браузера недоступно для автоматического однозначного считывания: в headless и при синтетических keydown для кириллицы попап не открывается. Нужна ручная проверка в Яндекс Браузере и решение ТЗ: фильтр «начинается с» vs",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [],
+     "reg_m": "NOT APPLICABLE",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 18,
+     "verdict": "BLOCKED",
+     "fact": "смена пароля не выполнена: Пока нельзя: 4 незакрытые сделки: сначала завершите их или оформите возврат. — сценарий требует ручной проверки",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [
+      "02_screenshots/layout/g7_18.png"
+     ],
+     "reg_m": "NOT APPLICABLE",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 27,
+     "verdict": "BLOCKED",
+     "fact": "на стенде нет лота «развивающий коврик» (карточки: Г2 проверка ффмтшк, Кукла, QA фото JFIF 44f8f94d, QA-ретест-1d0618e5-детскаяигрушкадетскаяигрушкадетскаяигрушк…, QA-ретест-e513fa5a-детскаяи) — проверить поиск по двум словам нельзя",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [
+      "02_screenshots/layout/g3_027.png"
+     ],
+     "reg_m": "NOT APPLICABLE",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 39,
+     "verdict": "BLOCKED",
+     "fact": "поле телефона недоступно: .phone-verify-card рендерится hidden/inert, видимого триггера «Изменить номер» нет (07.12.2026, проверено у authorized/buyer/masha на 1280 и 375); 30.11 поле #pphone было в форме",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [
+      "02_screenshots/layout/g4_039.png"
+     ],
+     "reg_m": "PASSED",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 43,
+     "verdict": "BLOCKED",
+     "fact": "форма подтверждения телефона недоступна на стенде 07.12.2026: input=1 видимых=0 btn=1 — .phone-verify-card hidden/inert, триггера «Изменить номер» нет; 30.11.2026 дефект был подтверждён (повторная отправка сбрасывала phone_verified_at, восстановлено в БД) | К\nКроха\nНайти\nКаталог\n2\n72\nРазместить\nМой кабинет\n\nТест Ретест\nМосква\nбез оценок\nпродано 1\n\nМой профиль\nОбзор\nМои покупки\n1\nМои объявления\nМои",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [
+      "02_screenshots/layout/g9_43.png"
+     ],
+     "reg_m": "PASSED",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 52,
+     "verdict": "BLOCKED",
+     "fact": "заблокировано #18: смена пароля не выполнена",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [],
+     "reg_m": "NOT APPLICABLE",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 54,
+     "verdict": "BLOCKED",
+     "fact": "Блокировка входа в другом браузере — сценарий авторизации/браузеров.",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [],
+     "reg_m": "PASSED",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 65,
+     "verdict": "BLOCKED",
+     "fact": "Проверка HTTP 500 требует подтверждения удаления реального объявления в «Моих объявлениях» — разрушительное действие; не выполнялось. Наличие кнопки удаления проверялось без отправки формы.",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [
+      "02_screenshots/layout/g5_065.png"
+     ],
+     "reg_m": "PASSED",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 95,
+     "verdict": "BLOCKED",
+     "fact": "Для проверки нужно, чтобы обычный пользователь удалил свой неопубликованный отзыв, после чего сравнить счётчик сайдбара — это изменение данных; не выполнялось.",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [
+      "02_screenshots/layout/g5_095.png"
+     ],
+     "reg_m": "PASSED",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 106,
+     "verdict": "BLOCKED",
+     "fact": "в доступных диалогах нет ни одного сообщения со временем; отправка сообщений запрещена сценарием",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [
+      "02_screenshots/layout/g6_106.png"
+     ],
+     "reg_m": "PASSED",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 125,
+     "verdict": "BLOCKED",
+     "fact": "кнопки «Вперед» нет (истории меньше 10 записей: адетскаяигрушкадетскаяигрушкадетскаяигрушкадетск…  Текущая ставка: 1 000 ₽ · просмотрено 1)",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [
+      "02_screenshots/layout/g4_125.png"
+     ],
+     "reg_m": "PASSED",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 126,
+     "verdict": "BLOCKED",
+     "fact": "Сценарий недоступен: у продавца нет уведомления об отклонённом отзыве о площадке. В `account.php?tab=notifications` ссылок с текстом «отзыв…отклонён» не найдено (0 совпадений), клик по такому уведомлению проверить нечем.",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [],
+     "reg_m": "FAILED",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 133,
+     "verdict": "BLOCKED",
+     "fact": "в разделе «Поиски» одна страница сохранённых поисков — элементов пагинации нет, переход проверить нельзя",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [
+      "02_screenshots/layout/g3_133.png"
+     ],
+     "reg_m": "PASSED",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 137,
+     "verdict": "BLOCKED",
+     "fact": "Для проверки нужно скрыть/удалить лот на 2-й или последующей странице пагинации и сравнить URL — разрушительное действие. Ссылок пагинации на стенде: 0; проверка не выполнялась.",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [
+      "02_screenshots/layout/g5_137.png"
+     ],
+     "reg_m": "PASSED",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 138,
+     "verdict": "BLOCKED",
+     "fact": "Жалоб до поиска: 4, после поиска по «Игрушки»: 0; без эталонной жалобы на отзыв нельзя определить, пропала ли она из выдачи (создание жалобы — изменение данных).",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [
+      "02_screenshots/layout/g5_138.png"
+     ],
+     "reg_m": "PASSED",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 143,
+     "verdict": "PASS",
+     "fact": "sr_id=19 после sr_publish: {'status': 'published', 'published_at': '2026-12-15 14:18:34', 'moderated_by': '3'}",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [
+      "02_screenshots/layout/g5_143.png"
+     ],
+     "reg_m": "PASSED",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 144,
+     "verdict": "BLOCKED",
+     "fact": "форма sr_reject для sr_id=19 не найдена (07.12.2026: отзыв в БД переведён в published, но админ-UI его не показывает). UI: Все отзывы (21), 19\nЖДУТ ПРОВЕРКИ, sr_id на странице=['21', '20', '18', '17', '16', '15', '14', '13', '12', '11', '10', '9', '8', '7', '6', '5', '4', '3', '2', '19', '1']; url=https://cu890693.tw1.ru/admin.php?tab=sitereviews",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [
+      "02_screenshots/layout/g5_144.png"
+     ],
+     "reg_m": "PASSED",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 148,
+     "verdict": "BLOCKED",
+     "fact": "no listings pager; candidates=[{'t': '2', 'href': 'account.php?tab=favorites', 'inNav': True, 'outer': '<a class=\"nav-fav\" href=\"account.php?tab=favorites\" aria-label=\"Избранное\">\\n                    <svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" st'}] pagers=[]",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [
+      "02_screenshots/layout/nc148_fixc.png"
+     ],
+     "reg_m": "PASSED",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 151,
+     "verdict": "BLOCKED",
+     "fact": "на стенде нет поднятых лотов (карточки: Г2 проверка ффмтшк, Кукла, QA фото JFIF 44f8f94d, QA-ретест-e513fa5a-детскаяигрушкадетскаяигрушкадетскаяигрушк…, QA-ретест-1d0618e5-детскаяи); поднимать лот за оплату нельзя по условию проверки",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [
+      "02_screenshots/layout/g3_151.png"
+     ],
+     "reg_m": "PASSED",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 170,
+     "verdict": "BLOCKED",
+     "fact": "поднятых лотов на стенде нет; для проверки пришлось бы оплатить продвижение",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [
+      "02_screenshots/layout/g3_170.png"
+     ],
+     "reg_m": "PASSED",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 171,
+     "verdict": "BLOCKED",
+     "fact": "поднятых лотов на стенде нет; оплачивать продвижение нельзя",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [
+      "02_screenshots/layout/g3_171.png"
+     ],
+     "reg_m": "PASSED",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 172,
+     "verdict": "BLOCKED",
+     "fact": "поднятых лотов на стенде нет; оплачивать продвижение нельзя",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [
+      "02_screenshots/layout/g3_172.png"
+     ],
+     "reg_m": "PASSED",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 174,
+     "verdict": "BLOCKED",
+     "fact": "сценарий требует5 невалидных регистраций (исчерпание квоты по IP в auth_throttle); таблица auth_throttle вне whitelist pma_write — квоту нельзя восстановить, что сломает регистрационные автотесты (AUTH02/03) до истечения окна",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [],
+     "reg_m": "PASSED",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 181,
+     "verdict": "BLOCKED",
+     "fact": "для проверки нужно инициировать повторный спор по уже разобранному заказу — это изменение статуса сделки, сценарием запрещено. В «Платежах» сейчас: Ждёт разбора KR-000003 10.12.2026 13:19 Лот для ретеста 224 ПОКУПАТЕЛЬ Тест Покуп ПРОДАВЕЦ Тест Ретест СУММА 300 ₽ КОМИССИЯ 15 ₽ ОТКРЫЛ СПОР",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [
+      "02_screenshots/layout/g6_181.png"
+     ],
+     "reg_m": "PASSED",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 185,
+     "verdict": "BLOCKED",
+     "fact": "нет отзыва с тремя фото: reviews.photos пуст у всех4 записей, у site_reviews колонки photos нет; создание отзыва с3 фото требует новой завершённой сделки с фото — не выполнено в рамках прогона",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [],
+     "reg_m": "PASSED",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 190,
+     "verdict": "BLOCKED",
+     "fact": "для проверки нужны бесплатный лот и отправленная/отменённая заявка; бесплатных лотов в каталоге нет (найдено 0), создание и отмена заявки изменило бы данные стенда",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [
+      "02_screenshots/layout/g6_190.png"
+     ],
+     "reg_m": "PASSED",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 200,
+     "verdict": "BLOCKED",
+     "fact": "промо-лоты (id=['1', '16', '24', '46']) не отображаются на первых страницах каталога и главной — рамку выделения проверить не на чем",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [],
+     "reg_m": "PASSED",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 201,
+     "verdict": "BLOCKED",
+     "fact": "предусловие не выполнено: сохранённых поисков нет ни у admin (0), ни у moderator (0) — данные: {'admin': 0, 'moderator': 0}; уведомления по поиску проверяются только при наличии сохранённых поисков у роли",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [],
+     "reg_m": "PASSED",
+     "reg_n": "Не проверено — нет данных/механики"
+    },
+    {
+     "id": 225,
+     "verdict": "BLOCKED",
+     "fact": "У seller нет аукционов в разделе Мои аукционы; url=https://cu890693.tw1.ru/account.php?tab=auctions",
+     "report_claim": "Проверки не завершены — 29 BLOCKED (по отчёту)",
+     "evidence": [
+      "02_screenshots/layout/nc225.png"
+     ],
+     "reg_m": "PASSED",
+     "reg_n": "Не проверено — нет данных/механики"
+    }
+   ]
+  }
+ ]
+}

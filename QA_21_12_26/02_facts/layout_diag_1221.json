@@ -1,0 +1,1321 @@
+{
+  "11": {
+    "note": "страница лота: h1.item-title",
+    "url": "https://cu890693.tw1.ru/item/16-razvivayuschiy-kovrik-retest-20261125174416",
+    "res": {
+      "item_title": {
+        "count": 1,
+        "before": [
+          {
+            "tag": "h1",
+            "cls": "item-title",
+            "text": "Развивающий коврик ретест 20261125174416",
+            "x": 16,
+            "right": 349,
+            "w": 333,
+            "sw": 333,
+            "cw": 333,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "anywhere",
+              "disp": "block"
+            }
+          }
+        ],
+        "after": [
+          {
+            "tag": "h1",
+            "cls": "item-title",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": 16,
+            "right": 349,
+            "w": 333,
+            "sw": 333,
+            "cw": 333,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "anywhere",
+              "disp": "block"
+            }
+          }
+        ]
+      },
+      "desc": {
+        "count": 1,
+        "before": [
+          {
+            "tag": "div",
+            "cls": "item-desc",
+            "text": "Описание Тестовое состояние хорошее, самовывоз, Мо",
+            "x": 16,
+            "right": 349,
+            "w": 333,
+            "sw": 333,
+            "cw": 333,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "block"
+            }
+          }
+        ],
+        "after": [
+          {
+            "tag": "div",
+            "cls": "item-desc",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": 16,
+            "right": 349,
+            "w": 333,
+            "sw": 1283,
+            "cw": 333,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "block"
+            }
+          }
+        ]
+      },
+      "docScroller": {
+        "sw": 1299,
+        "cw": 375,
+        "vw": 375
+      }
+    }
+  },
+  "71": {
+    "note": "«Мои объявления»: контейнеры строк",
+    "url": "https://cu890693.tw1.ru/account.php?tab=items",
+    "res": {
+      "rows": {
+        "count": 45,
+        "before": [
+          {
+            "tag": "a",
+            "cls": "account-menu-item mi-main is-active",
+            "text": "Мои объявления",
+            "x": 103,
+            "right": 258,
+            "w": 155,
+            "sw": 151,
+            "cw": 151,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "nowrap",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "flex"
+            }
+          },
+          {
+            "tag": "a",
+            "cls": "btn btn-secondary btn-sm",
+            "text": "Показать скрытые лоты",
+            "x": 16,
+            "right": 213,
+            "w": 197,
+            "sw": 193,
+            "cw": 193,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "inline-flex"
+            }
+          },
+          {
+            "tag": "article",
+            "cls": "mng-card is-closed",
+            "text": "На проверке 30.11.2026 Лот на модерации ретест 30.",
+            "x": 16,
+            "right": 349,
+            "w": 333,
+            "sw": 329,
+            "cw": 329,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "flex"
+            }
+          }
+        ],
+        "after": [
+          {
+            "tag": "a",
+            "cls": "account-menu-item mi-main is-active",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": 103,
+            "right": 1325,
+            "w": 1223,
+            "sw": 1219,
+            "cw": 1219,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "nowrap",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "flex"
+            }
+          },
+          {
+            "tag": "a",
+            "cls": "btn btn-secondary btn-sm",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": 16,
+            "right": 1194,
+            "w": 1178,
+            "sw": 1174,
+            "cw": 1174,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "inline-flex"
+            }
+          }
+        ]
+      },
+      "docScroller": {
+        "sw": 1194,
+        "cw": 375,
+        "vw": 375
+      }
+    }
+  },
+  "40": {
+    "note": "каталог: заголовок карточки vs целая карточка",
+    "url": "https://cu890693.tw1.ru/index.php?type=all",
+    "res": {
+      "card_titles": {
+        "count": 80,
+        "before": [
+          {
+            "tag": "a",
+            "cls": "card-media",
+            "text": "Новое",
+            "x": 18,
+            "right": 175,
+            "w": 157,
+            "sw": 157,
+            "cw": 157,
+            "css": {
+              "ow": "hidden",
+              "oy": "hidden",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "block"
+            }
+          },
+          {
+            "tag": "h2",
+            "cls": "card-title",
+            "text": "Г2 проверка ффмтшк",
+            "x": 28,
+            "right": 165,
+            "w": 137,
+            "sw": 137,
+            "cw": 137,
+            "css": {
+              "ow": "hidden",
+              "oy": "hidden",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "anywhere",
+              "disp": "flow-root"
+            }
+          },
+          {
+            "tag": "a",
+            "cls": "",
+            "text": "Г2 проверка ффмтшк",
+            "x": 28,
+            "right": 113,
+            "w": 85,
+            "sw": 0,
+            "cw": 0,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "anywhere",
+              "disp": "inline"
+            }
+          }
+        ],
+        "after": [
+          {
+            "tag": "a",
+            "cls": "card-media",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": 18,
+            "right": 175,
+            "w": 157,
+            "sw": 1283,
+            "cw": 157,
+            "css": {
+              "ow": "hidden",
+              "oy": "hidden",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "block"
+            }
+          },
+          {
+            "tag": "h2",
+            "cls": "card-title",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": 28,
+            "right": 165,
+            "w": 137,
+            "sw": 137,
+            "cw": 137,
+            "css": {
+              "ow": "hidden",
+              "oy": "hidden",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "anywhere",
+              "disp": "flow-root"
+            }
+          }
+        ]
+      },
+      "card": {
+        "count": 20,
+        "before": [
+          {
+            "tag": "article",
+            "cls": "card",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": 16,
+            "right": 177,
+            "w": 161,
+            "sw": 157,
+            "cw": 157,
+            "css": {
+              "ow": "hidden",
+              "oy": "hidden",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "flex"
+            }
+          },
+          {
+            "tag": "article",
+            "cls": "card",
+            "text": "б/у Кукла 100 ₽ Как новое Санкт-Петербург Смотреть",
+            "x": 189,
+            "right": 349,
+            "w": 161,
+            "sw": 157,
+            "cw": 157,
+            "css": {
+              "ow": "hidden",
+              "oy": "hidden",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "flex"
+            }
+          },
+          {
+            "tag": "article",
+            "cls": "card",
+            "text": "б/у QA фото JFIF 44f8f94d 1 000 ₽ Как новое Москва",
+            "x": 16,
+            "right": 177,
+            "w": 161,
+            "sw": 157,
+            "cw": 157,
+            "css": {
+              "ow": "hidden",
+              "oy": "hidden",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "flex"
+            }
+          }
+        ],
+        "after": [
+          {
+            "tag": "article",
+            "cls": "card",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": 16,
+            "right": 177,
+            "w": 161,
+            "sw": 1283,
+            "cw": 157,
+            "css": {
+              "ow": "hidden",
+              "oy": "hidden",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "flex"
+            }
+          },
+          {
+            "tag": "article",
+            "cls": "card",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": 189,
+            "right": 349,
+            "w": 161,
+            "sw": 1283,
+            "cw": 157,
+            "css": {
+              "ow": "hidden",
+              "oy": "hidden",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "flex"
+            }
+          }
+        ]
+      },
+      "docScroller": {
+        "sw": 365,
+        "cw": 375,
+        "vw": 375
+      }
+    }
+  },
+  "48": {
+    "note": "отзывы: контент строки",
+    "url": "https://cu890693.tw1.ru/account.php?tab=reviews",
+    "res": {
+      "review_topic": {
+        "count": 2,
+        "before": [
+          {
+            "tag": "h3",
+            "cls": "",
+            "text": "Развивающий коврик ретест 20261125174416",
+            "x": 32,
+            "right": 333,
+            "w": 301,
+            "sw": 301,
+            "cw": 301,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "anywhere",
+              "disp": "block"
+            }
+          },
+          {
+            "tag": "a",
+            "cls": "",
+            "text": "Развивающий коврик ретест 20261125174416",
+            "x": 32,
+            "right": 258,
+            "w": 226,
+            "sw": 0,
+            "cw": 0,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "anywhere",
+              "disp": "inline"
+            }
+          }
+        ],
+        "after": [
+          {
+            "tag": "h3",
+            "cls": "",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": 32,
+            "right": 333,
+            "w": 301,
+            "sw": 301,
+            "cw": 301,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "anywhere",
+              "disp": "block"
+            }
+          },
+          {
+            "tag": "a",
+            "cls": "",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": 0,
+            "right": 0,
+            "w": 0,
+            "sw": 0,
+            "cw": 0,
+            "css": {
+              "ow": "",
+              "oy": "",
+              "toh": "",
+              "ws": "",
+              "wb": "",
+              "owrap": "",
+              "disp": ""
+            }
+          }
+        ]
+      },
+      "row": {
+        "count": 1,
+        "before": [
+          {
+            "tag": "article",
+            "cls": "manage-row",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": 16,
+            "right": 349,
+            "w": 333,
+            "sw": 329,
+            "cw": 329,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "flex"
+            }
+          }
+        ],
+        "after": [
+          {
+            "tag": "article",
+            "cls": "manage-row",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": 16,
+            "right": 349,
+            "w": 333,
+            "sw": 1297,
+            "cw": 329,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "flex"
+            }
+          }
+        ]
+      },
+      "docScroller": {
+        "sw": 1315,
+        "cw": 375,
+        "vw": 375
+      }
+    }
+  },
+  "67": {
+    "note": "характеристики лота: ячейка значения vs весь dl",
+    "url": "https://cu890693.tw1.ru/item/16-razvivayuschiy-kovrik-retest-20261125174416",
+    "res": {
+      "spec_dd": {
+        "count": 6,
+        "before": [
+          {
+            "tag": "dd",
+            "cls": "",
+            "text": "Новое с биркой",
+            "x": 34,
+            "right": 174,
+            "w": 140,
+            "sw": 140,
+            "cw": 140,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "anywhere",
+              "disp": "block"
+            }
+          },
+          {
+            "tag": "dd",
+            "cls": "",
+            "text": "Любому",
+            "x": 192,
+            "right": 331,
+            "w": 140,
+            "sw": 140,
+            "cw": 140,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "anywhere",
+              "disp": "block"
+            }
+          },
+          {
+            "tag": "dd",
+            "cls": "",
+            "text": "0–3 лет",
+            "x": 34,
+            "right": 174,
+            "w": 140,
+            "sw": 140,
+            "cw": 140,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "anywhere",
+              "disp": "block"
+            }
+          }
+        ],
+        "after": [
+          {
+            "tag": "dd",
+            "cls": "",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": 34,
+            "right": 174,
+            "w": 140,
+            "sw": 140,
+            "cw": 140,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "anywhere",
+              "disp": "block"
+            }
+          },
+          {
+            "tag": "dd",
+            "cls": "",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": 192,
+            "right": 331,
+            "w": 140,
+            "sw": 140,
+            "cw": 140,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "anywhere",
+              "disp": "block"
+            }
+          }
+        ]
+      },
+      "spec_dl": {
+        "count": 1,
+        "before": [
+          {
+            "tag": "dl",
+            "cls": "specs",
+            "text": "СОСТОЯНИЕ АААААААААААААААААААААААААААААААААААААААА",
+            "x": 16,
+            "right": 349,
+            "w": 333,
+            "sw": 329,
+            "cw": 329,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "grid"
+            }
+          }
+        ],
+        "after": [
+          {
+            "tag": "dl",
+            "cls": "specs",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": 16,
+            "right": 349,
+            "w": 333,
+            "sw": 1299,
+            "cw": 329,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "grid"
+            }
+          }
+        ]
+      },
+      "docScroller": {
+        "sw": 1317,
+        "cw": 375,
+        "vw": 375
+      }
+    }
+  },
+  "72_masha": {
+    "note": "«Мои ставки» masha",
+    "url": "https://cu890693.tw1.ru/account.php?tab=bids",
+    "res": {
+      "bid_rows": {
+        "count": 2,
+        "before": [
+          {
+            "tag": "a",
+            "cls": "account-menu-item mi-main",
+            "text": "Мои аукционы",
+            "x": -148,
+            "right": -8,
+            "w": 140,
+            "sw": 136,
+            "cw": 136,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "nowrap",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "flex"
+            }
+          },
+          {
+            "tag": "a",
+            "cls": "",
+            "text": "аукционах",
+            "x": 112,
+            "right": 192,
+            "w": 80,
+            "sw": 0,
+            "cw": 0,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "inline"
+            }
+          }
+        ],
+        "after": [
+          {
+            "tag": "a",
+            "cls": "account-menu-item mi-main",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": -148,
+            "right": 1074,
+            "w": 1223,
+            "sw": 1219,
+            "cw": 1219,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "nowrap",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "flex"
+            }
+          },
+          {
+            "tag": "a",
+            "cls": "",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": 42,
+            "right": 1325,
+            "w": 1283,
+            "sw": 0,
+            "cw": 0,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "inline"
+            }
+          }
+        ]
+      },
+      "docScroller": {
+        "sw": 1325,
+        "cw": 375,
+        "vw": 375
+      }
+    }
+  },
+  "72_authorized": "<redacted>",
+  "73": {
+    "note": "сравнение: заголовок и таблица/обёртка",
+    "url": "https://cu890693.tw1.ru/compare.php",
+    "res": {
+      "compare_title": {
+        "count": 0,
+        "before": []
+      },
+      "compare_table": {
+        "count": 0,
+        "before": []
+      },
+      "docScroller": {
+        "sw": 365,
+        "cw": 375,
+        "vw": 375
+      }
+    }
+  },
+  "104": {
+    "note": "чат: имя собеседника",
+    "url": "https://cu890693.tw1.ru/account.php?tab=messages&id=7",
+    "res": {
+      "chat_user": {
+        "count": 1,
+        "before": [
+          {
+            "tag": "span",
+            "cls": "chat-user-name",
+            "text": "Маша",
+            "x": 126,
+            "right": 279,
+            "w": 153,
+            "sw": 153,
+            "cw": 153,
+            "css": {
+              "ow": "hidden",
+              "oy": "hidden",
+              "toh": "ellipsis",
+              "ws": "nowrap",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "block"
+            }
+          }
+        ],
+        "after": [
+          {
+            "tag": "span",
+            "cls": "chat-user-name",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": 126,
+            "right": 279,
+            "w": 153,
+            "sw": 1228,
+            "cw": 153,
+            "css": {
+              "ow": "hidden",
+              "oy": "hidden",
+              "toh": "ellipsis",
+              "ws": "nowrap",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "block"
+            }
+          }
+        ]
+      },
+      "docScroller": {
+        "sw": 365,
+        "cw": 375,
+        "vw": 375
+      }
+    }
+  },
+  "115": {
+    "note": "переписка: имя/тема",
+    "url": "https://cu890693.tw1.ru/account.php?tab=messages&id=7",
+    "res": {
+      "chat_user": {
+        "count": 1,
+        "before": [
+          {
+            "tag": "span",
+            "cls": "chat-user-name",
+            "text": "Маша",
+            "x": 126,
+            "right": 279,
+            "w": 153,
+            "sw": 153,
+            "cw": 153,
+            "css": {
+              "ow": "hidden",
+              "oy": "hidden",
+              "toh": "ellipsis",
+              "ws": "nowrap",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "block"
+            }
+          }
+        ],
+        "after": [
+          {
+            "tag": "span",
+            "cls": "chat-user-name",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": 126,
+            "right": 279,
+            "w": 153,
+            "sw": 1228,
+            "cw": 153,
+            "css": {
+              "ow": "hidden",
+              "oy": "hidden",
+              "toh": "ellipsis",
+              "ws": "nowrap",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "block"
+            }
+          }
+        ]
+      },
+      "chat_topic": {
+        "count": 1,
+        "before": [
+          {
+            "tag": "span",
+            "cls": "chat-topic-text",
+            "text": "Развивающий коврик ретест 20261125174416",
+            "x": 136,
+            "right": 297,
+            "w": 161,
+            "sw": 161,
+            "cw": 161,
+            "css": {
+              "ow": "hidden",
+              "oy": "hidden",
+              "toh": "ellipsis",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "anywhere",
+              "disp": "flow-root"
+            }
+          }
+        ],
+        "after": [
+          {
+            "tag": "span",
+            "cls": "chat-topic-text",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": 136,
+            "right": 297,
+            "w": 161,
+            "sw": 161,
+            "cw": 161,
+            "css": {
+              "ow": "hidden",
+              "oy": "hidden",
+              "toh": "ellipsis",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "anywhere",
+              "disp": "flow-root"
+            }
+          }
+        ]
+      },
+      "docScroller": {
+        "sw": 365,
+        "cw": 375,
+        "vw": 375
+      }
+    }
+  },
+  "196": {
+    "note": "диалог: имя/тема",
+    "url": "https://cu890693.tw1.ru/account.php?tab=messages&id=7",
+    "res": {
+      "chat_user": {
+        "count": 1,
+        "before": [
+          {
+            "tag": "span",
+            "cls": "chat-user-name",
+            "text": "Маша",
+            "x": 126,
+            "right": 279,
+            "w": 153,
+            "sw": 153,
+            "cw": 153,
+            "css": {
+              "ow": "hidden",
+              "oy": "hidden",
+              "toh": "ellipsis",
+              "ws": "nowrap",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "block"
+            }
+          }
+        ],
+        "after": [
+          {
+            "tag": "span",
+            "cls": "chat-user-name",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": 126,
+            "right": 279,
+            "w": 153,
+            "sw": 1228,
+            "cw": 153,
+            "css": {
+              "ow": "hidden",
+              "oy": "hidden",
+              "toh": "ellipsis",
+              "ws": "nowrap",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "block"
+            }
+          }
+        ]
+      },
+      "chat_topic": {
+        "count": 1,
+        "before": [
+          {
+            "tag": "span",
+            "cls": "chat-topic-text",
+            "text": "Развивающий коврик ретест 20261125174416",
+            "x": 136,
+            "right": 297,
+            "w": 161,
+            "sw": 161,
+            "cw": 161,
+            "css": {
+              "ow": "hidden",
+              "oy": "hidden",
+              "toh": "ellipsis",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "anywhere",
+              "disp": "flow-root"
+            }
+          }
+        ],
+        "after": [
+          {
+            "tag": "span",
+            "cls": "chat-topic-text",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": 136,
+            "right": 297,
+            "w": 161,
+            "sw": 161,
+            "cw": 161,
+            "css": {
+              "ow": "hidden",
+              "oy": "hidden",
+              "toh": "ellipsis",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "anywhere",
+              "disp": "flow-root"
+            }
+          }
+        ]
+      },
+      "docScroller": {
+        "sw": 365,
+        "cw": 375,
+        "vw": 375
+      }
+    }
+  },
+  "197": {
+    "note": "аукцион: имя продавца и вложенная ссылка",
+    "url": "https://cu890693.tw1.ru/auction/2-test-aukcion-retest-20261125174416",
+    "res": {
+      "seller_name": {
+        "count": 1,
+        "before": [
+          {
+            "tag": "strong",
+            "cls": "seller-name",
+            "text": "Маша",
+            "x": 94,
+            "right": 331,
+            "w": 237,
+            "sw": 237,
+            "cw": 237,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "flex"
+            }
+          }
+        ],
+        "after": [
+          {
+            "tag": "strong",
+            "cls": "seller-name",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": 94,
+            "right": 331,
+            "w": 237,
+            "sw": 1309,
+            "cw": 237,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "flex"
+            }
+          }
+        ]
+      },
+      "seller_name_link": {
+        "count": 0,
+        "before": []
+      },
+      "docScroller": {
+        "sw": 1403,
+        "cw": 375,
+        "vw": 375
+      }
+    }
+  },
+  "202": {
+    "note": "завершённый аукцион: имя победителя/галочка",
+    "url": "https://cu890693.tw1.ru/auction/2-test-aukcion-retest-20261125174416",
+    "res": {
+      "seller_name": {
+        "count": 1,
+        "before": [
+          {
+            "tag": "strong",
+            "cls": "seller-name",
+            "text": "Маша",
+            "x": 94,
+            "right": 331,
+            "w": 237,
+            "sw": 237,
+            "cw": 237,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "flex"
+            }
+          }
+        ],
+        "after": [
+          {
+            "tag": "strong",
+            "cls": "seller-name",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": 94,
+            "right": 331,
+            "w": 237,
+            "sw": 1309,
+            "cw": 237,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "flex"
+            }
+          }
+        ]
+      },
+      "seller_name_link": {
+        "count": 0,
+        "before": []
+      },
+      "winner_check": {
+        "count": 1,
+        "before": [
+          {
+            "tag": "span",
+            "cls": "winner-banner-check",
+            "text": "✓",
+            "x": 36,
+            "right": 56,
+            "w": 20,
+            "sw": 20,
+            "cw": 20,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "grid"
+            }
+          }
+        ],
+        "after": [
+          {
+            "tag": "span",
+            "cls": "winner-banner-check",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": 36,
+            "right": 56,
+            "w": 20,
+            "sw": 1035,
+            "cw": 20,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "normal",
+              "disp": "grid"
+            }
+          }
+        ]
+      },
+      "docScroller": {
+        "sw": 1403,
+        "cw": 375,
+        "vw": 375
+      }
+    }
+  },
+  "86": {
+    "note": "форма «Изменить отзыв»: «Продавец …, лот «…»»",
+    "url": "https://cu890693.tw1.ru/edit_review.php?id=3",
+    "res": {
+      "meta": {
+        "count": 1,
+        "before": [
+          {
+            "tag": "p",
+            "cls": "muted review-edit-meta",
+            "text": "Продавец Маша, лот «АААААААААААААААААААААААААААААА",
+            "x": 16,
+            "right": 349,
+            "w": 333,
+            "sw": 333,
+            "cw": 333,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "anywhere",
+              "disp": "block"
+            }
+          }
+        ],
+        "after": [
+          {
+            "tag": "p",
+            "cls": "muted review-edit-meta",
+            "text": "АААААААААААААААААААААААААААААААААААААААААААААААААА",
+            "x": 16,
+            "right": 349,
+            "w": 333,
+            "sw": 333,
+            "cw": 333,
+            "css": {
+              "ow": "visible",
+              "oy": "visible",
+              "toh": "clip",
+              "ws": "normal",
+              "wb": "normal",
+              "owrap": "anywhere",
+              "disp": "block"
+            }
+          }
+        ]
+      },
+      "docScroller": {
+        "sw": 365,
+        "cw": 375,
+        "vw": 375
+      }
+    }
+  }
+}

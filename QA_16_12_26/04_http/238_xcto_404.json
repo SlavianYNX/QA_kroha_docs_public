@@ -1,0 +1,24 @@
+{
+ "at": "15.12.2026 14:47:48",
+ "url": "https://cu890693.tw1.ru/definitely-missing-page.php",
+ "status": 404,
+ "final": "https://cu890693.tw1.ru/definitely-missing-page.php",
+ "xcto": "nosniff",
+ "keys": [
+  "cache-control",
+  "connection",
+  "content-type",
+  "date",
+  "expires",
+  "permissions-policy",
+  "pragma",
+  "referrer-policy",
+  "server",
+  "set-cookie",
+  "transfer-encoding",
+  "vary",
+  "x-content-type-options"
+ ],
+ "bytes": 113347,
+ "summary": "status=404 xcto=nosniff"
+}

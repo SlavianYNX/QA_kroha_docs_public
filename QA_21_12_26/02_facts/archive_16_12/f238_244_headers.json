@@ -1,0 +1,12 @@
+{
+  "status": 200,
+  "xcto": "nosniff",
+  "referrer_policy": "strict-origin-when-cross-origin",
+  "permissions_policy": "camera=(), microphone=(), geolocation=()",
+  "csp": null,
+  "xfo": null,
+  "hsts": null,
+  "server": "nginx/1.30.9",
+  "summary": "xcto=nosniff ref=strict-origin-when-cross-origin perm=camera=(), microphone=(), geolocation=() csp=None xfo=None hsts=None srv=nginx/1.30.9",
+  "at": "15.12.2026 14:52:18"
+}

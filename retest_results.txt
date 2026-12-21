@@ -1,0 +1,1 @@
+C:\Python314_2\python.exe: can't open file 'D:\\╧╨╬┼╩╥█_└╩└╥╬╤╘┼╨└\\╩Ёюїр\\run_retest.py': [Errno 2] No such file or directory
