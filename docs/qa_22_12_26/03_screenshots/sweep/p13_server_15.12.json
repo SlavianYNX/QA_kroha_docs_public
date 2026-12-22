@@ -1,0 +1,12 @@
+{
+  "at": "15.12.2026 14:48:58",
+  "email": "srv131797335338@kroha.test",
+  "get_status": 200,
+  "csrf_used": "<redacted>",
+  "status": 200,
+  "final_url": "https://cu890693.tw1.ru/register.php",
+  "rate_limit": false,
+  "created": false,
+  "pwd_error": true,
+  "pwd_error_snippet": "Пароль — от 8 до 64 символов без пробелов и минимум три вида символов из четырёх: строчные буквы, заглавные буквы, цифры, спецсимволы."
+}

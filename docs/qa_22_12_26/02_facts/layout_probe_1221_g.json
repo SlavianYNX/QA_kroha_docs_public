@@ -1,0 +1,859 @@
+{
+  "chat_375x812": {
+    "url": "https://cu890693.tw1.ru/account.php?tab=messages&id=7",
+    "html": "<header class=\"chat-head\"> <a class=\"icon-btn chat-back\" href=\"account.php?tab=messages\" data-tooltip=\"Ко всем диалогам\" aria-label=\"Ко всем диалогам\"> <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"19\" y1=\"12\" x2=\"5\" y2=\"12\"></line><polyline points=\"12 19 5 12 12 5\"></polyline></svg> </a> <a class=\"chat-user\" href=\"profile.php?id=21\"> <span class=\"avatar avatar-sm has-drawn\"><picture><source srcset=\"assets/img/avatar/av-house.webp\" type=\"image/webp\"><img src=\"assets/img/avatar/av-house.png\" alt=\"\" loading=\"lazy\" decoding=\"async\" width=\"224\" height=\"224\"></picture></span> <span class=\"chat-user-info\"> <span class=\"chat-user-name\" title=\"Маша\">Маша</span> <span class=\"chat-user-sub\"> Москва · рейтинг 4.7/5 </span> </span> </a> <a class=\"chip chat-topic\" href=\"item.php?id=16\"> <span class=\"chat-topic-label\">Объявление</span> <span class=\"chat-topic-text\" title=\"Развивающий коврик ретест 20261125174416\">Развивающий коврик ретест 20261125174416</span> <span class=\"chat-topic-arrow\" aria-hidden=\"true\">→</span> </a> <form class=\"chat-arch-form\" method=\"post\" action=\"account.php?tab=messages\"> <input type=\"hidden\" name=\"csrf\" value=\"<redacted>\"> <input type=\"hidden\" name=\"conv_id\" value=\"7\"> <input type=\"hidden\" name=\"action\" value=\"archive\"> <button class=\"icon-btn\" type=\"submit\" data-tooltip=\"В архив\" aria-label=\"В архив\"> <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><polyline points=\"21 8 21 21 3 21 3 8\"></polyline><rect x=\"1\" y=\"3\" width=\"22\" height=\"5\" rx=\"1\"></rect><line x1=\"10\" y1=\"12\" x2=\"14\" y2=\"12\"></line></svg> </button> </form> <button class=\"icon-btn chat-expand\" id=\"chatExpand\" type=\"button\" data-tooltip=\"На весь экран\" aria-label=\"Развернуть чат на весь экран\" aria-pressed=\"false\"> <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 3H5a2 2 0 0 0-2 2v3\"></path><pat",
+    "head": {
+      "tag": "HEADER",
+      "cls": "chat-head",
+      "text": "Маша ОБЪЯВЛЕНИЕ Развивающий коврик ретест 20261125174416 →",
+      "x": 18,
+      "y": 144,
+      "right": 347,
+      "bottom": 275,
+      "w": 329,
+      "h": 131,
+      "sw": 329,
+      "cw": 329,
+      "ow": "visible",
+      "ws": "normal",
+      "toh": "clip",
+      "wrap": "normal",
+      "wb": "normal",
+      "disp": "flex",
+      "flex": "0 1 auto",
+      "minW": "auto"
+    },
+    "user": {
+      "tag": "A",
+      "cls": "chat-user",
+      "text": "Маша",
+      "x": 86,
+      "y": 161,
+      "right": 279,
+      "bottom": 191,
+      "w": 193,
+      "h": 30,
+      "sw": 193,
+      "cw": 193,
+      "ow": "visible",
+      "ws": "normal",
+      "toh": "clip",
+      "wrap": "normal",
+      "wb": "normal",
+      "disp": "flex",
+      "flex": "1 1 0px",
+      "minW": "40px"
+    },
+    "info": {
+      "tag": "SPAN",
+      "cls": "chat-user-info",
+      "text": "Маша",
+      "x": 126,
+      "y": 167,
+      "right": 279,
+      "bottom": 185,
+      "w": 153,
+      "h": 18,
+      "sw": 153,
+      "cw": 153,
+      "ow": "visible",
+      "ws": "normal",
+      "toh": "clip",
+      "wrap": "normal",
+      "wb": "normal",
+      "disp": "flex",
+      "flex": "1 1 auto",
+      "minW": "0px"
+    },
+    "name": {
+      "tag": "SPAN",
+      "cls": "chat-user-name",
+      "text": "Маша",
+      "x": 126,
+      "y": 167,
+      "right": 279,
+      "bottom": 185,
+      "w": 153,
+      "h": 18,
+      "sw": 153,
+      "cw": 153,
+      "ow": "hidden",
+      "ws": "nowrap",
+      "toh": "ellipsis",
+      "wrap": "normal",
+      "wb": "normal",
+      "disp": "block",
+      "flex": "0 1 auto",
+      "minW": "auto"
+    },
+    "topic": {
+      "tag": "A",
+      "cls": "chip chat-topic",
+      "text": "ОБЪЯВЛЕНИЕ Развивающий коврик ретест 20261125174416 →",
+      "x": 32,
+      "y": 206,
+      "right": 333,
+      "bottom": 263,
+      "w": 301,
+      "h": 57,
+      "sw": 297,
+      "cw": 297,
+      "ow": "hidden",
+      "ws": "normal",
+      "toh": "clip",
+      "wrap": "anywhere",
+      "wb": "normal",
+      "disp": "flex",
+      "flex": "1 0 100%",
+      "minW": "48px"
+    },
+    "allBtns": [
+      {
+        "tag": "A",
+        "cls": "icon-btn chat-back",
+        "label": "Ко всем диалогам",
+        "x": 32,
+        "right": 76,
+        "y": 154,
+        "bottom": 198
+      },
+      {
+        "tag": "A",
+        "cls": "chat-user",
+        "label": "Маша",
+        "x": 86,
+        "right": 279,
+        "y": 161,
+        "bottom": 191
+      },
+      {
+        "tag": "A",
+        "cls": "chip chat-topic",
+        "label": "ОБЪЯВЛЕНИЕ\nРазвивающий коврик ретест 20261125174416\n→",
+        "x": 32,
+        "right": 333,
+        "y": 206,
+        "bottom": 263
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "icon-btn",
+        "label": "В архив",
+        "x": 289,
+        "right": 333,
+        "y": 154,
+        "bottom": 198
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "icon-btn chat-expand",
+        "label": "Развернуть чат на весь экран",
+        "x": 0,
+        "right": 0,
+        "y": 0,
+        "bottom": 0
+      }
+    ],
+    "doc": {
+      "sw": 365,
+      "cw": 375
+    }
+  },
+  "chat_768x1024": {
+    "url": "https://cu890693.tw1.ru/account.php?tab=messages&id=7",
+    "html": "<header class=\"chat-head\"> <a class=\"icon-btn chat-back\" href=\"account.php?tab=messages\" data-tooltip=\"Ко всем диалогам\" aria-label=\"Ко всем диалогам\"> <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"19\" y1=\"12\" x2=\"5\" y2=\"12\"></line><polyline points=\"12 19 5 12 12 5\"></polyline></svg> </a> <a class=\"chat-user\" href=\"profile.php?id=21\"> <span class=\"avatar avatar-sm has-drawn\"><picture><source srcset=\"assets/img/avatar/av-house.webp\" type=\"image/webp\"><img src=\"assets/img/avatar/av-house.png\" alt=\"\" loading=\"lazy\" decoding=\"async\" width=\"224\" height=\"224\"></picture></span> <span class=\"chat-user-info\"> <span class=\"chat-user-name\" title=\"Маша\">Маша</span> <span class=\"chat-user-sub\"> Москва · рейтинг 4.7/5 </span> </span> </a> <a class=\"chip chat-topic\" href=\"item.php?id=16\"> <span class=\"chat-topic-label\">Объявление</span> <span class=\"chat-topic-text\" title=\"Развивающий коврик ретест 20261125174416\">Развивающий коврик ретест 20261125174416</span> <span class=\"chat-topic-arrow\" aria-hidden=\"true\">→</span> </a> <form class=\"chat-arch-form\" method=\"post\" action=\"account.php?tab=messages\"> <input type=\"hidden\" name=\"csrf\" value=\"<redacted>\"> <input type=\"hidden\" name=\"conv_id\" value=\"7\"> <input type=\"hidden\" name=\"action\" value=\"archive\"> <button class=\"icon-btn\" type=\"submit\" data-tooltip=\"В архив\" aria-label=\"В архив\"> <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><polyline points=\"21 8 21 21 3 21 3 8\"></polyline><rect x=\"1\" y=\"3\" width=\"22\" height=\"5\" rx=\"1\"></rect><line x1=\"10\" y1=\"12\" x2=\"14\" y2=\"12\"></line></svg> </button> </form> <button class=\"icon-btn chat-expand\" id=\"chatExpand\" type=\"button\" data-tooltip=\"На весь экран\" aria-label=\"Развернуть чат на весь экран\" aria-pressed=\"false\"> <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 3H5a2 2 0 0 0-2 2v3\"></path><pat",
+    "head": {
+      "tag": "HEADER",
+      "cls": "chat-head",
+      "text": "Маша Москва · рейтинг 4.7/5 Развивающий коврик ретест 202611",
+      "x": 268,
+      "y": 92,
+      "right": 736,
+      "bottom": 150,
+      "w": 468,
+      "h": 58,
+      "sw": 468,
+      "cw": 468,
+      "ow": "visible",
+      "ws": "normal",
+      "toh": "clip",
+      "wrap": "normal",
+      "wb": "normal",
+      "disp": "flex",
+      "flex": "0 1 auto",
+      "minW": "auto"
+    },
+    "user": {
+      "tag": "A",
+      "cls": "chat-user",
+      "text": "Маша Москва · рейтинг 4.7/5",
+      "x": 328,
+      "y": 103,
+      "right": 368,
+      "bottom": 136,
+      "w": 40,
+      "h": 33,
+      "sw": 40,
+      "cw": 40,
+      "ow": "visible",
+      "ws": "normal",
+      "toh": "clip",
+      "wrap": "normal",
+      "wb": "normal",
+      "disp": "flex",
+      "flex": "1 1 0px",
+      "minW": "40px"
+    },
+    "info": {
+      "tag": "SPAN",
+      "cls": "chat-user-info",
+      "text": "Маша Москва · рейтинг 4.7/5",
+      "x": 368,
+      "y": 103,
+      "right": 368,
+      "bottom": 136,
+      "w": 0,
+      "h": 33,
+      "sw": 0,
+      "cw": 0,
+      "ow": "visible",
+      "ws": "normal",
+      "toh": "clip",
+      "wrap": "normal",
+      "wb": "normal",
+      "disp": "flex",
+      "flex": "1 1 auto",
+      "minW": "0px"
+    },
+    "name": {
+      "tag": "SPAN",
+      "cls": "chat-user-name",
+      "text": "Маша",
+      "x": 368,
+      "y": 103,
+      "right": 368,
+      "bottom": 121,
+      "w": 0,
+      "h": 18,
+      "sw": 42,
+      "cw": 0,
+      "ow": "hidden",
+      "ws": "nowrap",
+      "toh": "ellipsis",
+      "wrap": "normal",
+      "wb": "normal",
+      "disp": "block",
+      "flex": "0 1 auto",
+      "minW": "auto"
+    },
+    "topic": {
+      "tag": "A",
+      "cls": "chip chat-topic",
+      "text": "Развивающий коврик ретест 20261125174416 →",
+      "x": 378,
+      "y": 104,
+      "right": 630,
+      "bottom": 135,
+      "w": 252,
+      "h": 31,
+      "sw": 248,
+      "cw": 248,
+      "ow": "hidden",
+      "ws": "nowrap",
+      "toh": "clip",
+      "wrap": "anywhere",
+      "wb": "normal",
+      "disp": "flex",
+      "flex": "0 1 auto",
+      "minW": "48px"
+    },
+    "allBtns": [
+      {
+        "tag": "A",
+        "cls": "icon-btn chat-back",
+        "label": "Ко всем диалогам",
+        "x": 282,
+        "right": 318,
+        "y": 102,
+        "bottom": 138
+      },
+      {
+        "tag": "A",
+        "cls": "chat-user",
+        "label": "Маша\nМосква · рейтинг 4.7/5",
+        "x": 328,
+        "right": 368,
+        "y": 103,
+        "bottom": 136
+      },
+      {
+        "tag": "A",
+        "cls": "chip chat-topic",
+        "label": "Развивающий коврик ретест 20261125174416\n→",
+        "x": 378,
+        "right": 630,
+        "y": 104,
+        "bottom": 135
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "icon-btn",
+        "label": "В архив",
+        "x": 640,
+        "right": 676,
+        "y": 102,
+        "bottom": 138
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "icon-btn chat-expand",
+        "label": "Развернуть чат на весь экран",
+        "x": 686,
+        "right": 722,
+        "y": 102,
+        "bottom": 138
+      }
+    ],
+    "doc": {
+      "sw": 758,
+      "cw": 768
+    }
+  },
+  "chat_667x375": {
+    "url": "https://cu890693.tw1.ru/account.php?tab=messages&id=7",
+    "html": "<header class=\"chat-head\"> <a class=\"icon-btn chat-back\" href=\"account.php?tab=messages\" data-tooltip=\"Ко всем диалогам\" aria-label=\"Ко всем диалогам\"> <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"19\" y1=\"12\" x2=\"5\" y2=\"12\"></line><polyline points=\"12 19 5 12 12 5\"></polyline></svg> </a> <a class=\"chat-user\" href=\"profile.php?id=21\"> <span class=\"avatar avatar-sm has-drawn\"><picture><source srcset=\"assets/img/avatar/av-house.webp\" type=\"image/webp\"><img src=\"assets/img/avatar/av-house.png\" alt=\"\" loading=\"lazy\" decoding=\"async\" width=\"224\" height=\"224\"></picture></span> <span class=\"chat-user-info\"> <span class=\"chat-user-name\" title=\"Маша\">Маша</span> <span class=\"chat-user-sub\"> Москва · рейтинг 4.7/5 </span> </span> </a> <a class=\"chip chat-topic\" href=\"item.php?id=16\"> <span class=\"chat-topic-label\">Объявление</span> <span class=\"chat-topic-text\" title=\"Развивающий коврик ретест 20261125174416\">Развивающий коврик ретест 20261125174416</span> <span class=\"chat-topic-arrow\" aria-hidden=\"true\">→</span> </a> <form class=\"chat-arch-form\" method=\"post\" action=\"account.php?tab=messages\"> <input type=\"hidden\" name=\"csrf\" value=\"<redacted>\"> <input type=\"hidden\" name=\"conv_id\" value=\"7\"> <input type=\"hidden\" name=\"action\" value=\"archive\"> <button class=\"icon-btn\" type=\"submit\" data-tooltip=\"В архив\" aria-label=\"В архив\"> <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><polyline points=\"21 8 21 21 3 21 3 8\"></polyline><rect x=\"1\" y=\"3\" width=\"22\" height=\"5\" rx=\"1\"></rect><line x1=\"10\" y1=\"12\" x2=\"14\" y2=\"12\"></line></svg> </button> </form> <button class=\"icon-btn chat-expand\" id=\"chatExpand\" type=\"button\" data-tooltip=\"На весь экран\" aria-label=\"Развернуть чат на весь экран\" aria-pressed=\"false\"> <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 3H5a2 2 0 0 0-2 2v3\"></path><pat",
+    "head": {
+      "tag": "HEADER",
+      "cls": "chat-head",
+      "text": "Маша ОБЪЯВЛЕНИЕ Развивающий коврик ретест 20261125174416 →",
+      "x": 18,
+      "y": 144,
+      "right": 639,
+      "bottom": 263,
+      "w": 621,
+      "h": 119,
+      "sw": 621,
+      "cw": 621,
+      "ow": "visible",
+      "ws": "normal",
+      "toh": "clip",
+      "wrap": "normal",
+      "wb": "normal",
+      "disp": "flex",
+      "flex": "0 1 auto",
+      "minW": "auto"
+    },
+    "user": {
+      "tag": "A",
+      "cls": "chat-user",
+      "text": "Маша",
+      "x": 86,
+      "y": 161,
+      "right": 571,
+      "bottom": 191,
+      "w": 485,
+      "h": 30,
+      "sw": 485,
+      "cw": 485,
+      "ow": "visible",
+      "ws": "normal",
+      "toh": "clip",
+      "wrap": "normal",
+      "wb": "normal",
+      "disp": "flex",
+      "flex": "1 1 0px",
+      "minW": "40px"
+    },
+    "info": {
+      "tag": "SPAN",
+      "cls": "chat-user-info",
+      "text": "Маша",
+      "x": 126,
+      "y": 167,
+      "right": 571,
+      "bottom": 185,
+      "w": 445,
+      "h": 18,
+      "sw": 445,
+      "cw": 445,
+      "ow": "visible",
+      "ws": "normal",
+      "toh": "clip",
+      "wrap": "normal",
+      "wb": "normal",
+      "disp": "flex",
+      "flex": "1 1 auto",
+      "minW": "0px"
+    },
+    "name": {
+      "tag": "SPAN",
+      "cls": "chat-user-name",
+      "text": "Маша",
+      "x": 126,
+      "y": 167,
+      "right": 571,
+      "bottom": 185,
+      "w": 445,
+      "h": 18,
+      "sw": 445,
+      "cw": 445,
+      "ow": "hidden",
+      "ws": "nowrap",
+      "toh": "ellipsis",
+      "wrap": "normal",
+      "wb": "normal",
+      "disp": "block",
+      "flex": "0 1 auto",
+      "minW": "auto"
+    },
+    "topic": {
+      "tag": "A",
+      "cls": "chip chat-topic",
+      "text": "ОБЪЯВЛЕНИЕ Развивающий коврик ретест 20261125174416 →",
+      "x": 32,
+      "y": 206,
+      "right": 625,
+      "bottom": 251,
+      "w": 593,
+      "h": 45,
+      "sw": 589,
+      "cw": 589,
+      "ow": "hidden",
+      "ws": "normal",
+      "toh": "clip",
+      "wrap": "anywhere",
+      "wb": "normal",
+      "disp": "flex",
+      "flex": "1 0 100%",
+      "minW": "48px"
+    },
+    "allBtns": [
+      {
+        "tag": "A",
+        "cls": "icon-btn chat-back",
+        "label": "Ко всем диалогам",
+        "x": 32,
+        "right": 76,
+        "y": 154,
+        "bottom": 198
+      },
+      {
+        "tag": "A",
+        "cls": "chat-user",
+        "label": "Маша",
+        "x": 86,
+        "right": 571,
+        "y": 161,
+        "bottom": 191
+      },
+      {
+        "tag": "A",
+        "cls": "chip chat-topic",
+        "label": "ОБЪЯВЛЕНИЕ\nРазвивающий коврик ретест 20261125174416\n→",
+        "x": 32,
+        "right": 625,
+        "y": 206,
+        "bottom": 251
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "icon-btn",
+        "label": "В архив",
+        "x": 581,
+        "right": 625,
+        "y": 154,
+        "bottom": 198
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "icon-btn chat-expand",
+        "label": "Развернуть чат на весь экран",
+        "x": 0,
+        "right": 0,
+        "y": 0,
+        "bottom": 0
+      }
+    ],
+    "doc": {
+      "sw": 657,
+      "cw": 667
+    }
+  },
+  "chat_812x375": {
+    "url": "https://cu890693.tw1.ru/account.php?tab=messages&id=7",
+    "html": "<header class=\"chat-head\"> <a class=\"icon-btn chat-back\" href=\"account.php?tab=messages\" data-tooltip=\"Ко всем диалогам\" aria-label=\"Ко всем диалогам\"> <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"19\" y1=\"12\" x2=\"5\" y2=\"12\"></line><polyline points=\"12 19 5 12 12 5\"></polyline></svg> </a> <a class=\"chat-user\" href=\"profile.php?id=21\"> <span class=\"avatar avatar-sm has-drawn\"><picture><source srcset=\"assets/img/avatar/av-house.webp\" type=\"image/webp\"><img src=\"assets/img/avatar/av-house.png\" alt=\"\" loading=\"lazy\" decoding=\"async\" width=\"224\" height=\"224\"></picture></span> <span class=\"chat-user-info\"> <span class=\"chat-user-name\" title=\"Маша\">Маша</span> <span class=\"chat-user-sub\"> Москва · рейтинг 4.7/5 </span> </span> </a> <a class=\"chip chat-topic\" href=\"item.php?id=16\"> <span class=\"chat-topic-label\">Объявление</span> <span class=\"chat-topic-text\" title=\"Развивающий коврик ретест 20261125174416\">Развивающий коврик ретест 20261125174416</span> <span class=\"chat-topic-arrow\" aria-hidden=\"true\">→</span> </a> <form class=\"chat-arch-form\" method=\"post\" action=\"account.php?tab=messages\"> <input type=\"hidden\" name=\"csrf\" value=\"<redacted>\"> <input type=\"hidden\" name=\"conv_id\" value=\"7\"> <input type=\"hidden\" name=\"action\" value=\"archive\"> <button class=\"icon-btn\" type=\"submit\" data-tooltip=\"В архив\" aria-label=\"В архив\"> <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><polyline points=\"21 8 21 21 3 21 3 8\"></polyline><rect x=\"1\" y=\"3\" width=\"22\" height=\"5\" rx=\"1\"></rect><line x1=\"10\" y1=\"12\" x2=\"14\" y2=\"12\"></line></svg> </button> </form> <button class=\"icon-btn chat-expand\" id=\"chatExpand\" type=\"button\" data-tooltip=\"На весь экран\" aria-label=\"Развернуть чат на весь экран\" aria-pressed=\"false\"> <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 3H5a2 2 0 0 0-2 2v3\"></path><pat",
+    "head": {
+      "tag": "HEADER",
+      "cls": "chat-head",
+      "text": "Маша Москва · рейтинг 4.7/5 Развивающий коврик ретест 202611",
+      "x": 268,
+      "y": 92,
+      "right": 780,
+      "bottom": 150,
+      "w": 512,
+      "h": 58,
+      "sw": 512,
+      "cw": 512,
+      "ow": "visible",
+      "ws": "normal",
+      "toh": "clip",
+      "wrap": "normal",
+      "wb": "normal",
+      "disp": "flex",
+      "flex": "0 1 auto",
+      "minW": "auto"
+    },
+    "user": {
+      "tag": "A",
+      "cls": "chat-user",
+      "text": "Маша Москва · рейтинг 4.7/5",
+      "x": 328,
+      "y": 103,
+      "right": 368,
+      "bottom": 136,
+      "w": 40,
+      "h": 33,
+      "sw": 40,
+      "cw": 40,
+      "ow": "visible",
+      "ws": "normal",
+      "toh": "clip",
+      "wrap": "normal",
+      "wb": "normal",
+      "disp": "flex",
+      "flex": "1 1 0px",
+      "minW": "40px"
+    },
+    "info": {
+      "tag": "SPAN",
+      "cls": "chat-user-info",
+      "text": "Маша Москва · рейтинг 4.7/5",
+      "x": 368,
+      "y": 103,
+      "right": 368,
+      "bottom": 136,
+      "w": 0,
+      "h": 33,
+      "sw": 0,
+      "cw": 0,
+      "ow": "visible",
+      "ws": "normal",
+      "toh": "clip",
+      "wrap": "normal",
+      "wb": "normal",
+      "disp": "flex",
+      "flex": "1 1 auto",
+      "minW": "0px"
+    },
+    "name": {
+      "tag": "SPAN",
+      "cls": "chat-user-name",
+      "text": "Маша",
+      "x": 368,
+      "y": 103,
+      "right": 368,
+      "bottom": 121,
+      "w": 0,
+      "h": 18,
+      "sw": 42,
+      "cw": 0,
+      "ow": "hidden",
+      "ws": "nowrap",
+      "toh": "ellipsis",
+      "wrap": "normal",
+      "wb": "normal",
+      "disp": "block",
+      "flex": "0 1 auto",
+      "minW": "auto"
+    },
+    "topic": {
+      "tag": "A",
+      "cls": "chip chat-topic",
+      "text": "Развивающий коврик ретест 20261125174416 →",
+      "x": 378,
+      "y": 104,
+      "right": 674,
+      "bottom": 135,
+      "w": 296,
+      "h": 31,
+      "sw": 292,
+      "cw": 292,
+      "ow": "hidden",
+      "ws": "nowrap",
+      "toh": "clip",
+      "wrap": "anywhere",
+      "wb": "normal",
+      "disp": "flex",
+      "flex": "0 1 auto",
+      "minW": "48px"
+    },
+    "allBtns": [
+      {
+        "tag": "A",
+        "cls": "icon-btn chat-back",
+        "label": "Ко всем диалогам",
+        "x": 282,
+        "right": 318,
+        "y": 102,
+        "bottom": 138
+      },
+      {
+        "tag": "A",
+        "cls": "chat-user",
+        "label": "Маша\nМосква · рейтинг 4.7/5",
+        "x": 328,
+        "right": 368,
+        "y": 103,
+        "bottom": 136
+      },
+      {
+        "tag": "A",
+        "cls": "chip chat-topic",
+        "label": "Развивающий коврик ретест 20261125174416\n→",
+        "x": 378,
+        "right": 674,
+        "y": 104,
+        "bottom": 135
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "icon-btn",
+        "label": "В архив",
+        "x": 684,
+        "right": 720,
+        "y": 102,
+        "bottom": 138
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "icon-btn chat-expand",
+        "label": "Развернуть чат на весь экран",
+        "x": 730,
+        "right": 766,
+        "y": 102,
+        "bottom": 138
+      }
+    ],
+    "doc": {
+      "sw": 802,
+      "cw": 812
+    }
+  },
+  "40_375": {
+    "found": 20,
+    "card": {
+      "x": 16,
+      "right": 177,
+      "w": 161
+    },
+    "before": {
+      "x": 28,
+      "right": 165,
+      "w": 137,
+      "toh": "ellipsis",
+      "ow": "hidden"
+    },
+    "after": {
+      "x": 28,
+      "right": 165,
+      "w": 137,
+      "sw": 642,
+      "cw": 137,
+      "wrap": "normal",
+      "ws": "nowrap",
+      "ow": "hidden",
+      "toh": "ellipsis",
+      "ellipsis": true
+    },
+    "cta": {
+      "x": 28,
+      "right": 113,
+      "w": 85,
+      "text": "Смотреть"
+    },
+    "ctaAfter": {
+      "x": 28,
+      "right": 113,
+      "w": 85
+    },
+    "doc": {
+      "sw": 365,
+      "cw": 375
+    }
+  },
+  "86_meta": {
+    "h1": {
+      "text": "Изменить отзыв",
+      "x": 16,
+      "right": 349
+    },
+    "main": {
+      "x": 0,
+      "right": 365,
+      "w": 365
+    },
+    "before": {
+      "x": 16,
+      "y": 218,
+      "w": 333,
+      "h": 248,
+      "sw": 333,
+      "cw": 333,
+      "wrap": "anywhere",
+      "doc": 365
+    },
+    "after": {
+      "x": 16,
+      "y": 218,
+      "right": 349,
+      "w": 333,
+      "h": 248,
+      "sw": 333,
+      "cw": 333,
+      "wrap": "anywhere",
+      "doc": 365,
+      "cwDoc": 375
+    }
+  },
+  "73_compare": {
+    "before": [
+      {
+        "x": 17,
+        "w": 160,
+        "text": "Характеристика"
+      },
+      {
+        "x": 177,
+        "w": 160,
+        "text": "×\nГ2 проверка ффмтшк\nНово"
+      },
+      {
+        "x": 337,
+        "w": 160,
+        "text": "×\nКукла\nб/у"
+      },
+      {
+        "x": 497,
+        "w": 160,
+        "text": "×\nQA фото JFIF 44f8f94d\nб"
+      },
+      {
+        "x": 657,
+        "w": 160,
+        "text": "×\nQA-ретест-1d0618e5-детс"
+      }
+    ],
+    "after": [
+      {
+        "x": 17,
+        "w": 160,
+        "text": "Характеристика"
+      },
+      {
+        "x": 177,
+        "w": 160,
+        "text": "×\nГ2 проверка ффмтшк\nНово"
+      },
+      {
+        "x": 337,
+        "w": 160,
+        "text": "×\nКукла\nб/у"
+      },
+      {
+        "x": 497,
+        "w": 160,
+        "text": "×\nQA фото JFIF 44f8f94d\nб"
+      },
+      {
+        "x": 657,
+        "w": 160,
+        "text": "×\nQA-ретест-1d0618e5-детс"
+      }
+    ],
+    "titles": [
+      {
+        "before": {
+          "x": 191,
+          "y": 458,
+          "w": 132,
+          "h": 50
+        },
+        "after": {
+          "x": 191,
+          "y": 458,
+          "w": 132,
+          "h": 248
+        },
+        "sw": 132,
+        "cw": 132,
+        "wrap": "anywhere",
+        "ov": "visible"
+      },
+      {
+        "before": {
+          "x": 351,
+          "y": 458,
+          "w": 132,
+          "h": 25
+        },
+        "after": {
+          "x": 351,
+          "y": 458,
+          "w": 132,
+          "h": 248
+        },
+        "sw": 132,
+        "cw": 132,
+        "wrap": "anywhere",
+        "ov": "visible"
+      },
+      {
+        "before": {
+          "x": 511,
+          "y": 458,
+          "w": 132,
+          "h": 50
+        },
+        "after": {
+          "x": 511,
+          "y": 458,
+          "w": 132,
+          "h": 248
+        },
+        "sw": 132,
+        "cw": 132,
+        "wrap": "anywhere",
+        "ov": "visible"
+      },
+      {
+        "before": {
+          "x": 671,
+          "y": 457,
+          "w": 131,
+          "h": 124
+        },
+        "after": {
+          "x": 671,
+          "y": 457,
+          "w": 131,
+          "h": 248
+        },
+        "sw": 131,
+        "cw": 131,
+        "wrap": "anywhere",
+        "ov": "visible"
+      }
+    ],
+    "wrap": {
+      "sw": 802,
+      "cw": 333,
+      "ow": "auto",
+      "x": 16,
+      "right": 349
+    },
+    "doc": {
+      "sw": 365,
+      "cw": 375
+    }
+  }
+}

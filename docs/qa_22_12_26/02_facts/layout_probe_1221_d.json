@@ -1,0 +1,534 @@
+{
+  "40_home_cards": [
+    {
+      "title": "Г2 проверка ффмтшк",
+      "footer": "Москва\nСмотреть",
+      "seller": "Москва",
+      "sellerHTML": "<span class=\"seller\" title=\"Москва\">Москва</span>",
+      "cta": "Смотреть",
+      "hasRating": false,
+      "footerHTML": "<div class=\"card-footer\"> <span class=\"seller\" title=\"Москва\">Москва</span> <a class=\"btn btn-primary btn-sm card-cta\" href=\"/item/100-g2-proverka-ffmtshk\">Смотреть</a> <form class=\"card-fav-form\" method=\"post\" action=\"favorites.php\"> <input type=\"hidden\" name=\"csrf\" value=\"<redacted>\"> <input type=\"hidden\" name=\"toggle_fav\" value=\"item\"> <input type=\"hidden\" name=\"target_id\" value=\"100\"> <input type=\"hidden\" name=\"next\" value=\"/index.php?type=all\"> <button class=\"card-fav\" type=\"submit\" data-login-modal=\"\" aria-label=\"В избранное\"> <svg viewBox=\"0 0 24 24\" width=\"18\" hei"
+    },
+    {
+      "title": "Кукла",
+      "footer": "Санкт-Петербург\nСмотреть",
+      "seller": "Санкт-Петербург",
+      "sellerHTML": "<span class=\"seller\" title=\"Санкт-Петербург\">Санкт-Петербург</span>",
+      "cta": "Смотреть",
+      "hasRating": false,
+      "footerHTML": "<div class=\"card-footer\"> <span class=\"seller\" title=\"Санкт-Петербург\">Санкт-Петербург</span> <a class=\"btn btn-primary btn-sm card-cta\" href=\"/item/97-kukla\">Смотреть</a> <form class=\"card-fav-form\" method=\"post\" action=\"favorites.php\"> <input type=\"hidden\" name=\"csrf\" value=\"<redacted>\"> <input type=\"hidden\" name=\"toggle_fav\" value=\"item\"> <input type=\"hidden\" name=\"target_id\" value=\"97\"> <input type=\"hidden\" name=\"next\" value=\"/index.php?type=all\"> <button class=\"card-fav\" type=\"submit\" data-login-modal=\"\" aria-label=\"В избранное\"> <svg viewBox=\"0 0 24 24\" width=\"18\" h"
+    },
+    {
+      "title": "QA фото JFIF 44f8f94d",
+      "footer": "Москва\nСмотреть",
+      "seller": "Москва",
+      "sellerHTML": "<span class=\"seller\" title=\"Москва\">Москва</span>",
+      "cta": "Смотреть",
+      "hasRating": false,
+      "footerHTML": "<div class=\"card-footer\"> <span class=\"seller\" title=\"Москва\">Москва</span> <a class=\"btn btn-primary btn-sm card-cta\" href=\"/item/94-qa-foto-jfif-44f8f94d\">Смотреть</a> <form class=\"card-fav-form\" method=\"post\" action=\"favorites.php\"> <input type=\"hidden\" name=\"csrf\" value=\"<redacted>\"> <input type=\"hidden\" name=\"toggle_fav\" value=\"item\"> <input type=\"hidden\" name=\"target_id\" value=\"94\"> <input type=\"hidden\" name=\"next\" value=\"/index.php?type=all\"> <button class=\"card-fav\" type=\"submit\" data-login-modal=\"\" aria-label=\"В избранное\"> <svg viewBox=\"0 0 24 24\" width=\"18\" hei"
+    },
+    {
+      "title": "QA-ретест-1d0618e5-детскаяигрушкадетскаяигрушкадетскаяигрушк…",
+      "footer": "Москва\nСмотреть",
+      "seller": "Москва",
+      "sellerHTML": "<span class=\"seller\" title=\"Москва\">Москва</span>",
+      "cta": "Смотреть",
+      "hasRating": false,
+      "footerHTML": "<div class=\"card-footer\"> <span class=\"seller\" title=\"Москва\">Москва</span> <a class=\"btn btn-primary btn-sm card-cta\" href=\"/item/93-qa-retest-1d0618e5-detskayaigrushkadetskayaigrushkadetskayai\">Смотреть</a> <form class=\"card-fav-form\" method=\"post\" action=\"favorites.php\"> <input type=\"hidden\" name=\"csrf\" value=\"<redacted>\"> <input type=\"hidden\" name=\"toggle_fav\" value=\"item\"> <input type=\"hidden\" name=\"target_id\" value=\"93\"> <input type=\"hidden\" name=\"next\" value=\"/index.php?type=all\"> <button class=\"card-fav\" type=\"submit\" data-login-modal=\"\" aria-label=\"В избранное\"> "
+    },
+    {
+      "title": "QA ретест смены типа объявления",
+      "footer": "Москва\nСмотреть",
+      "seller": "Москва",
+      "sellerHTML": "<span class=\"seller\" title=\"Москва\">Москва</span>",
+      "cta": "Смотреть",
+      "hasRating": false,
+      "footerHTML": "<div class=\"card-footer\"> <span class=\"seller\" title=\"Москва\">Москва</span> <a class=\"btn btn-primary btn-sm card-cta\" href=\"/item/92-qa-retest-smeny-tipa-obyavleniya\">Смотреть</a> <form class=\"card-fav-form\" method=\"post\" action=\"favorites.php\"> <input type=\"hidden\" name=\"csrf\" value=\"<redacted>\"> <input type=\"hidden\" name=\"toggle_fav\" value=\"item\"> <input type=\"hidden\" name=\"target_id\" value=\"92\"> <input type=\"hidden\" name=\"next\" value=\"/index.php?type=all\"> <button class=\"card-fav\" type=\"submit\" data-login-modal=\"\" aria-label=\"В избранное\"> <svg viewBox=\"0 0 24 24\" wid"
+    },
+    {
+      "title": "QA ретест 14 f7fdeeaf",
+      "footer": "Москва\nСмотреть",
+      "seller": "Москва",
+      "sellerHTML": "<span class=\"seller\" title=\"Москва\">Москва</span>",
+      "cta": "Смотреть",
+      "hasRating": false,
+      "footerHTML": "<div class=\"card-footer\"> <span class=\"seller\" title=\"Москва\">Москва</span> <a class=\"btn btn-primary btn-sm card-cta\" href=\"/item/91-qa-retest-14-f7fdeeaf\">Смотреть</a> <form class=\"card-fav-form\" method=\"post\" action=\"favorites.php\"> <input type=\"hidden\" name=\"csrf\" value=\"<redacted>\"> <input type=\"hidden\" name=\"toggle_fav\" value=\"item\"> <input type=\"hidden\" name=\"target_id\" value=\"91\"> <input type=\"hidden\" name=\"next\" value=\"/index.php?type=all\"> <button class=\"card-fav\" type=\"submit\" data-login-modal=\"\" aria-label=\"В избранное\"> <svg viewBox=\"0 0 24 24\" width=\"18\" hei"
+    },
+    {
+      "title": "Г2 проверка фпщпбу",
+      "footer": "Москва\nСмотреть",
+      "seller": "Москва",
+      "sellerHTML": "<span class=\"seller\" title=\"Москва\">Москва</span>",
+      "cta": "Смотреть",
+      "hasRating": false,
+      "footerHTML": "<div class=\"card-footer\"> <span class=\"seller\" title=\"Москва\">Москва</span> <a class=\"btn btn-primary btn-sm card-cta\" href=\"/item/90-g2-proverka-fpschpbu\">Смотреть</a> <form class=\"card-fav-form\" method=\"post\" action=\"favorites.php\"> <input type=\"hidden\" name=\"csrf\" value=\"<redacted>\"> <input type=\"hidden\" name=\"toggle_fav\" value=\"item\"> <input type=\"hidden\" name=\"target_id\" value=\"90\"> <input type=\"hidden\" name=\"next\" value=\"/index.php?type=all\"> <button class=\"card-fav\" type=\"submit\" data-login-modal=\"\" aria-label=\"В избранное\"> <svg viewBox=\"0 0 24 24\" width=\"18\" heig"
+    },
+    {
+      "title": "lot-079ad8",
+      "footer": "Москва\nСмотреть",
+      "seller": "Москва",
+      "sellerHTML": "<span class=\"seller\" title=\"Москва\">Москва</span>",
+      "cta": "Смотреть",
+      "hasRating": false,
+      "footerHTML": "<div class=\"card-footer\"> <span class=\"seller\" title=\"Москва\">Москва</span> <a class=\"btn btn-primary btn-sm card-cta\" href=\"/item/89-lot-079ad8\">Смотреть</a> <form class=\"card-fav-form\" method=\"post\" action=\"favorites.php\"> <input type=\"hidden\" name=\"csrf\" value=\"<redacted>\"> <input type=\"hidden\" name=\"toggle_fav\" value=\"item\"> <input type=\"hidden\" name=\"target_id\" value=\"89\"> <input type=\"hidden\" name=\"next\" value=\"/index.php?type=all\"> <button class=\"card-fav\" type=\"submit\" data-login-modal=\"\" aria-label=\"В избранное\"> <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fi"
+    },
+    {
+      "title": "Коляска",
+      "footer": "Москва\nСмотреть",
+      "seller": "Москва",
+      "sellerHTML": "<span class=\"seller\" title=\"Москва\">Москва</span>",
+      "cta": "Смотреть",
+      "hasRating": false,
+      "footerHTML": "<div class=\"card-footer\"> <span class=\"seller\" title=\"Москва\">Москва</span> <a class=\"btn btn-primary btn-sm card-cta\" href=\"/item/88-kolyaska\">Смотреть</a> <form class=\"card-fav-form\" method=\"post\" action=\"favorites.php\"> <input type=\"hidden\" name=\"csrf\" value=\"<redacted>\"> <input type=\"hidden\" name=\"toggle_fav\" value=\"item\"> <input type=\"hidden\" name=\"target_id\" value=\"88\"> <input type=\"hidden\" name=\"next\" value=\"/index.php?type=all\"> <button class=\"card-fav\" type=\"submit\" data-login-modal=\"\" aria-label=\"В избранное\"> <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill"
+    },
+    {
+      "title": "QA Кроха декабрь cat06 35834e3e",
+      "footer": "Санкт-Петербург\nСмотреть",
+      "seller": "Санкт-Петербург",
+      "sellerHTML": "<span class=\"seller\" title=\"Санкт-Петербург\">Санкт-Петербург</span>",
+      "cta": "Смотреть",
+      "hasRating": false,
+      "footerHTML": "<div class=\"card-footer\"> <span class=\"seller\" title=\"Санкт-Петербург\">Санкт-Петербург</span> <a class=\"btn btn-primary btn-sm card-cta\" href=\"/item/86-qa-kroha-dekabr-cat06-35834e3e\">Смотреть</a> <form class=\"card-fav-form\" method=\"post\" action=\"favorites.php\"> <input type=\"hidden\" name=\"csrf\" value=\"<redacted>\"> <input type=\"hidden\" name=\"toggle_fav\" value=\"item\"> <input type=\"hidden\" name=\"target_id\" value=\"86\"> <input type=\"hidden\" name=\"next\" value=\"/index.php?type=all\"> <button class=\"card-fav\" type=\"submit\" data-login-modal=\"\" aria-label=\"В избранное\"> <svg viewBox"
+    },
+    {
+      "title": "QA Кроха декабрь POST10 9b4a0e0e",
+      "footer": "Москва\nСмотреть",
+      "seller": "Москва",
+      "sellerHTML": "<span class=\"seller\" title=\"Москва\">Москва</span>",
+      "cta": "Смотреть",
+      "hasRating": false,
+      "footerHTML": "<div class=\"card-footer\"> <span class=\"seller\" title=\"Москва\">Москва</span> <a class=\"btn btn-primary btn-sm card-cta\" href=\"/item/85-qa-kroha-dekabr-post10-9b4a0e0e\">Смотреть</a> <form class=\"card-fav-form\" method=\"post\" action=\"favorites.php\"> <input type=\"hidden\" name=\"csrf\" value=\"<redacted>\"> <input type=\"hidden\" name=\"toggle_fav\" value=\"item\"> <input type=\"hidden\" name=\"target_id\" value=\"85\"> <input type=\"hidden\" name=\"next\" value=\"/index.php?type=all\"> <button class=\"card-fav\" type=\"submit\" data-login-modal=\"\" aria-label=\"В избранное\"> <svg viewBox=\"0 0 24 24\" widt"
+    },
+    {
+      "title": "QA Кроха кадр f25605ff",
+      "footer": "Москва\nСмотреть",
+      "seller": "Москва",
+      "sellerHTML": "<span class=\"seller\" title=\"Москва\">Москва</span>",
+      "cta": "Смотреть",
+      "hasRating": false,
+      "footerHTML": "<div class=\"card-footer\"> <span class=\"seller\" title=\"Москва\">Москва</span> <a class=\"btn btn-primary btn-sm card-cta\" href=\"/item/84-qa-kroha-kadr-f25605ff\">Смотреть</a> <form class=\"card-fav-form\" method=\"post\" action=\"favorites.php\"> <input type=\"hidden\" name=\"csrf\" value=\"<redacted>\"> <input type=\"hidden\" name=\"toggle_fav\" value=\"item\"> <input type=\"hidden\" name=\"target_id\" value=\"84\"> <input type=\"hidden\" name=\"next\" value=\"/index.php?type=all\"> <button class=\"card-fav\" type=\"submit\" data-login-modal=\"\" aria-label=\"В избранное\"> <svg viewBox=\"0 0 24 24\" width=\"18\" he"
+    }
+  ],
+  "40_layout_css": {
+    "article.card": {
+      "x": 16,
+      "right": 177,
+      "w": 161,
+      "sw": 157,
+      "cw": 157,
+      "display": "flex",
+      "flexWrap": "nowrap",
+      "overflowX": "hidden",
+      "wrap": "normal",
+      "minW": "auto",
+      "ws": "normal"
+    },
+    ".card-body": {
+      "x": 18,
+      "right": 175,
+      "w": 157,
+      "sw": 157,
+      "cw": 157,
+      "display": "flex",
+      "flexWrap": "nowrap",
+      "overflowX": "visible",
+      "wrap": "normal",
+      "minW": "auto",
+      "ws": "normal"
+    },
+    ".card-footer": {
+      "x": 28,
+      "right": 165,
+      "w": 137,
+      "sw": 137,
+      "cw": 137,
+      "display": "flex",
+      "flexWrap": "wrap",
+      "overflowX": "visible",
+      "wrap": "normal",
+      "minW": "auto",
+      "ws": "normal"
+    },
+    ".card-footer .seller": {
+      "x": 28,
+      "right": 165,
+      "w": 137,
+      "sw": 137,
+      "cw": 137,
+      "display": "block",
+      "flexWrap": "nowrap",
+      "overflowX": "hidden",
+      "wrap": "normal",
+      "minW": "0px",
+      "ws": "nowrap"
+    },
+    ".card-cta": {
+      "x": 28,
+      "right": 113,
+      "w": 85,
+      "sw": 85,
+      "cw": 85,
+      "display": "flex",
+      "flexWrap": "nowrap",
+      "overflowX": "visible",
+      "wrap": "normal",
+      "minW": "0px",
+      "ws": "normal"
+    },
+    ".card-price": {
+      "x": 28,
+      "right": 165,
+      "w": 137,
+      "sw": 137,
+      "cw": 137,
+      "display": "block",
+      "flexWrap": "nowrap",
+      "overflowX": "visible",
+      "wrap": "normal",
+      "minW": "auto",
+      "ws": "normal"
+    }
+  },
+  "48_reviews": {
+    "sub": [
+      {
+        "tag": "A",
+        "cls": "tab is-active",
+        "href": "account.php?tab=reviews&sub=given",
+        "text": "Мои отзывы (1)"
+      }
+    ],
+    "rows": [
+      "<article class=\"review-row\"> <div class=\"review-head\"> <span class=\"avatar avatar-sm has-drawn\"><picture><source srcset=\"assets/img/avatar/av-house.webp\" type=\"image/webp\"><img src=\"assets/img/avatar/av-house.png\" alt=\"\" loading=\"lazy\" decoding=\"async\" width=\"224\" height=\"224\"></picture></span> <span class=\"review-who\"> <strong title=\"Маша\">Маша</strong> <span class=\"review-stars-sm\">★★★★★</span> </span> <span class=\"msg-row-time\"> <time datetime=\"2026-11-30T09:53:40Z\" title=\"30.11.2026 12:53:40 MSK (+03:00)\">30.11.2026</time> </span> </div> <div class=\"review-topic\"> Объявление: <a href=\"item.php?id=53\" title=\"АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА\">АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА…</a> </div> <p class=\"review-text longtext\" data-longtext=\"6\" style=\"-webkit-line-clamp: 6;\">Хороший лот, всё быстро и понятно.</p> <div class=\"review-own-actions\"> <a class=\"mng-icon\" href=\"edit_review.php?id=3\" title=\"Изменить отзыв\" aria-label=\"Изменить отзыв\"> <svg viewBox=\"0 0 24 24\" width=\"17\" height=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-widt"
+    ],
+    "body": "Мой кабинет Анна Москва без оценок Мой профиль Обзор Мои покупки Мои объявления Мои аукционы Черновики Мои ставки Отзывы 1 Избранное Поиски История Баллы Настройки Сообщения Уведомления 20 Ожидают отзыва (1) Мои отзывы (1) Обо мне (0) О площадке Мои отзывы (1) Маша ★★★★★ 30.11.2026 Объявление: АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА… Хороший лот, всё быстро и понятно."
+  },
+  "48_reviews_after": {
+    "url": "https://cu890693.tw1.ru/account.php?tab=reviews&sub=given",
+    "rows": [
+      "<article class=\"review-row\"> <div class=\"review-head\"> <span class=\"avatar avatar-sm has-drawn\"><picture><source srcset=\"assets/img/avatar/av-house.webp\" type=\"image/webp\"><img src=\"assets/img/avatar/av-house.png\" alt=\"\" loading=\"lazy\" decoding=\"async\" width=\"224\" height=\"224\"></picture></span> <span class=\"review-who\"> <strong title=\"Маша\">Маша</strong> <span class=\"review-stars-sm\">★★★★★</span> </span> <span class=\"msg-row-time\"> <time datetime=\"2026-11-30T09:53:40Z\" title=\"30.11.2026 12:53:40 MSK (+03:00)\">30.11.2026</time> </span> </div> <div class=\"review-topic\"> Объявление: <a href=\"item.php?id=53\" title=\"АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА\">АААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА…</a> </div> <p class=\"review-text longtext\" data-longtext=\"6\" style=\"-webkit-line-clamp: 6;\">Хороший лот, всё быстро и понятно.</p> <div class=\"review-own-actions\"> <a class=\"mng-icon\" href=\"edit_review.php?id=3\" title=\"Изменить отзыв\" aria-label=\"Изменить отзыв\"> <svg viewBox=\"0 0 24 24\" width=\"17\" height=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z\"></path></svg> </a> <details class=\"confirm-pop\"><summary class=\"mng-icon mng-icon-danger\" data-tooltip=\"Убрать отзыв\" aria-label=\"Убрать отзыв\"><svg viewBox=\"0 0 "
+    ]
+  },
+  "67_specs": {
+    "html": "<dl class=\"specs\"> <div><dt>Состояние</dt><dd>Новое с биркой</dd></div> <div><dt>Для кого</dt><dd>Любому</dd></div> <div><dt>Возраст</dt><dd>0–3 лет</dd></div> <div><dt>Город</dt><dd>Москва</dd></div> <div><dt>Передача</dt><dd>Самовывоз</dd></div> <div><dt>Размещено</dt><dd><time datetime=\"2026-11-25T14:44:22Z\" title=\"25.11.2026 17:44:22 MSK (+03:00)\">25.11.2026</time></dd></div> </dl>",
+    "dt_dd": [
+      {
+        "dt": "СОСТОЯНИЕ",
+        "dd": "Новое с биркой",
+        "ddHTML": "<dd>Новое с биркой</dd>"
+      },
+      {
+        "dt": "ДЛЯ КОГО",
+        "dd": "Любому",
+        "ddHTML": "<dd>Любому</dd>"
+      },
+      {
+        "dt": "ВОЗРАСТ",
+        "dd": "0–3 лет",
+        "ddHTML": "<dd>0–3 лет</dd>"
+      },
+      {
+        "dt": "ГОРОД",
+        "dd": "Москва",
+        "ddHTML": "<dd>Москва</dd>"
+      },
+      {
+        "dt": "ПЕРЕДАЧА",
+        "dd": "Самовывоз",
+        "ddHTML": "<dd>Самовывоз</dd>"
+      },
+      {
+        "dt": "РАЗМЕЩЕНО",
+        "dd": "25.11.2026",
+        "ddHTML": "<dd><time datetime=\"2026-11-25T14:44:22Z\" title=\"25.11.2026 17:44:22 MSK (+03:00)\">25.11.2026</time></dd>"
+      }
+    ]
+  },
+  "72_buyer_bids": {
+    "url": "https://cu890693.tw1.ru/account.php?tab=bids",
+    "text": "Мой кабинет Тест Покупатель Москва без оценок Мой профиль Обзор Мои покупки 1 Мои объявления Мои аукционы Черновики Мои ставки Отзывы 6 Избранное 5 Поиски История Баллы Настройки Сообщения Уведомления 9 Мои ставки (5) тест-46e401 1 050 ₽ ваша ставка 1 050 ₽ итоговая цена продавец Тест Продавец Москва ставка 07.12.2026 17:00 Выиграно Открыть лот тест-56d176 1 050 ₽ ваша ставка 1 050 ₽ итоговая цена продавец Тест Продавец Москва ставка 07.12.2026 15:55 Выиграно Открыть лот тест-c3fcf3 1 050 ₽ ваша ставка 1 050 ₽ итоговая цена продавец Тест Продавец Москва ставка 07.12.2026 15:11 Выиграно Открыть лот тест-91f7a4 1 050 ₽ ваша ставка 1 050 ₽ итоговая цена продавец Тест Продавец Москва ставка 07.12.2026 14:57 Выиграно Открыть лот тест-aaeefe 1 050 ₽ ваша ставка 1 050 ₽ итоговая цена продавец Тест Продавец Москва ставка 07.12.2026 14:47 Выиграно Открыть лот",
+    "rows": [
+      {
+        "tag": "ARTICLE",
+        "cls": "manage-row bid-row is-closed",
+        "html": "<article class=\"manage-row bid-row is-closed\"> <div class=\"manage-info\"> <div class=\"bid-head\"> <h3><a href=\"auction.php?id=31\" title=\"тест-46e401\">тест-46e401</a></h3> </div> <div class=\"bid-figures\"> <span class=\"bid-fig is-lead\"> <b>1 050 ₽</b> <span>ваша ставка</span> </span> <span class=\"bid-fig\"> <b>1 050 ₽</b> <span>итоговая цена</span> </span> </div> <p class=\"seller-sub\"><span class=\"seller-fact\">продавец Тест Продавец</span><span class=\"seller-fact\">Москва</span><span class=\"seller-fact\">ставка 07.12.2026 17:00</span></p> </div> <div class=\"manage-actions bid-side\"> <span class=\"chip manage-status status-won\">Выиграно</span> <a class=\"btn btn-secondary\" href=\"auction.php?id=31\">Открыть лот</a> </div> </article>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "bid-head",
+        "html": "<div class=\"bid-head\"> <h3><a href=\"auction.php?id=31\" title=\"тест-46e401\">тест-46e401</a></h3> </div>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "bid-figures",
+        "html": "<div class=\"bid-figures\"> <span class=\"bid-fig is-lead\"> <b>1 050 ₽</b> <span>ваша ставка</span> </span> <span class=\"bid-fig\"> <b>1 050 ₽</b> <span>итоговая цена</span> </span> </div>"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "bid-fig is-lead",
+        "html": "<span class=\"bid-fig is-lead\"> <b>1 050 ₽</b> <span>ваша ставка</span> </span>"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "bid-fig",
+        "html": "<span class=\"bid-fig\"> <b>1 050 ₽</b> <span>итоговая цена</span> </span>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "manage-actions bid-side",
+        "html": "<div class=\"manage-actions bid-side\"> <span class=\"chip manage-status status-won\">Выиграно</span> <a class=\"btn btn-secondary\" href=\"auction.php?id=31\">Открыть лот</a> </div>"
+      }
+    ]
+  },
+  "197_auction_11": {
+    "url": "https://cu890693.tw1.ru/auction/11-qa-kroha-aukcion-vykupa-74171c",
+    "bet": [],
+    "seller": [
+      {
+        "tag": "DIV",
+        "cls": "seller-meta",
+        "text": "Крха БББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББ",
+        "html": "<div class=\"seller-meta\"> <strong class=\"seller-name\"> <a href=\"profile.php?id=43\">Крха БББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББ</a> </strong> <span class=\"seller-sub\"><span class=\"seller-fact\">Каань</span><span class=\"seller-fact\">без оценок</span><span class=\"seller-fact\">продано 1</span></span> </div>"
+      },
+      {
+        "tag": "STRONG",
+        "cls": "seller-name",
+        "text": "Крха БББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББ",
+        "html": "<strong class=\"seller-name\"> <a href=\"profile.php?id=43\">Крха БББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББ</a> </strong>"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "seller-sub",
+        "text": "Каань без оценок продано 1",
+        "html": "<span class=\"seller-sub\"><span class=\"seller-fact\">Каань</span><span class=\"seller-fact\">без оценок</span><span class=\"seller-fact\">продано 1</span></span>"
+      }
+    ],
+    "winner": [
+      {
+        "tag": "DIV",
+        "cls": "winner-banner",
+        "text": "✓ АУКЦИОН ЗАВЕРШЁН ПОБЕДИТЕЛЬ Тест Участник ЦЕНА 3 600 ₽",
+        "html": "<div class=\"winner-banner\"> <div class=\"winner-banner-head\"> <span class=\"winner-banner-check\">✓</span> Аукцион завершён </div> <div class=\"winner-banner-body\"> <span class=\"avatar has-drawn\"><picture><source srcset=\"assets/img/avatar/av-bunny.webp\" type=\"image/webp\"><img src=\"assets/img/avatar/av-bunny.png\" alt=\"\" loading=\"lazy\" decoding=\"async\" width=\"224\" height=\"224\"></picture></span> <div cla"
+      },
+      {
+        "tag": "DIV",
+        "cls": "winner-banner-head",
+        "text": "✓ АУКЦИОН ЗАВЕРШЁН",
+        "html": "<div class=\"winner-banner-head\"> <span class=\"winner-banner-check\">✓</span> Аукцион завершён </div>"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "winner-banner-check",
+        "text": "✓",
+        "html": "<span class=\"winner-banner-check\">✓</span>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "winner-banner-body",
+        "text": "ПОБЕДИТЕЛЬ Тест Участник ЦЕНА 3 600 ₽",
+        "html": "<div class=\"winner-banner-body\"> <span class=\"avatar has-drawn\"><picture><source srcset=\"assets/img/avatar/av-bunny.webp\" type=\"image/webp\"><img src=\"assets/img/avatar/av-bunny.png\" alt=\"\" loading=\"lazy\" decoding=\"async\" width=\"224\" height=\"224\"></picture></span> <div class=\"winner-banner-info\"> <span class=\"winner-banner-label\">Победитель</span> <strong class=\"winner-banner-name\">Тест Участник</s"
+      },
+      {
+        "tag": "DIV",
+        "cls": "winner-banner-info",
+        "text": "ПОБЕДИТЕЛЬ Тест Участник",
+        "html": "<div class=\"winner-banner-info\"> <span class=\"winner-banner-label\">Победитель</span> <strong class=\"winner-banner-name\">Тест Участник</strong> </div>"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "winner-banner-label",
+        "text": "ПОБЕДИТЕЛЬ",
+        "html": "<span class=\"winner-banner-label\">Победитель</span>"
+      },
+      {
+        "tag": "STRONG",
+        "cls": "winner-banner-name",
+        "text": "Тест Участник",
+        "html": "<strong class=\"winner-banner-name\">Тест Участник</strong>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "winner-banner-price",
+        "text": "ЦЕНА 3 600 ₽",
+        "html": "<div class=\"winner-banner-price\"> <span class=\"winner-banner-label\">Цена</span> <span class=\"amount\">3 600 ₽</span> </div>"
+      }
+    ],
+    "mainText": "Каталог › Аукционы › QA Кроха аукцион выкупа 74171c Игрушки Аукцион б/у Как новое Самовывоз QA Кроха аукцион выкупа 74171c ✓ АУКЦИОН ЗАВЕРШЁН ПОБЕДИТЕЛЬ Тест Участник ЦЕНА 3 600 ₽ ЦЕНА ПРОДАЖИ 3 600 ₽ старт 1 200 ₽ · шаг 60 ₽ · завершён Описание Синтетическая запись для сценариев автотестов на выделенном QA-стенде Кроха. Крха БББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББ Каань без оценок продано 1 Написать продавцу Пожаловаться История ставок (1) КТО СТАВКА КОГДА Тест Участник (Москва) 3 600 ₽ 05.12.2026 07:42"
+  },
+  "197_auction_9": {
+    "url": "https://cu890693.tw1.ru/auction/9-qa-kroha-aukcion-minimalnoy-stavki-74171c",
+    "bet": [],
+    "seller": [
+      {
+        "tag": "DIV",
+        "cls": "seller-meta",
+        "text": "Крха БББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББ",
+        "html": "<div class=\"seller-meta\"> <strong class=\"seller-name\"> <a href=\"profile.php?id=43\">Крха БББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББ</a> </strong> <span class=\"seller-sub\"><span class=\"seller-fact\">Каань</span><span class=\"seller-fact\">без оценок</span><span class=\"seller-fact\">продано 1</span></span> </div>"
+      },
+      {
+        "tag": "STRONG",
+        "cls": "seller-name",
+        "text": "Крха БББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББ",
+        "html": "<strong class=\"seller-name\"> <a href=\"profile.php?id=43\">Крха БББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББ</a> </strong>"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "seller-sub",
+        "text": "Каань без оценок продано 1",
+        "html": "<span class=\"seller-sub\"><span class=\"seller-fact\">Каань</span><span class=\"seller-fact\">без оценок</span><span class=\"seller-fact\">продано 1</span></span>"
+      }
+    ],
+    "winner": [
+      {
+        "tag": "DIV",
+        "cls": "winner-banner",
+        "text": "✓ АУКЦИОН ЗАВЕРШЁН ПОБЕДИТЕЛЬ Тест Участник ЦЕНА 1 050 ₽",
+        "html": "<div class=\"winner-banner\"> <div class=\"winner-banner-head\"> <span class=\"winner-banner-check\">✓</span> Аукцион завершён </div> <div class=\"winner-banner-body\"> <span class=\"avatar has-drawn\"><picture><source srcset=\"assets/img/avatar/av-bunny.webp\" type=\"image/webp\"><img src=\"assets/img/avatar/av-bunny.png\" alt=\"\" loading=\"lazy\" decoding=\"async\" width=\"224\" height=\"224\"></picture></span> <div cla"
+      },
+      {
+        "tag": "DIV",
+        "cls": "winner-banner-head",
+        "text": "✓ АУКЦИОН ЗАВЕРШЁН",
+        "html": "<div class=\"winner-banner-head\"> <span class=\"winner-banner-check\">✓</span> Аукцион завершён </div>"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "winner-banner-check",
+        "text": "✓",
+        "html": "<span class=\"winner-banner-check\">✓</span>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "winner-banner-body",
+        "text": "ПОБЕДИТЕЛЬ Тест Участник ЦЕНА 1 050 ₽",
+        "html": "<div class=\"winner-banner-body\"> <span class=\"avatar has-drawn\"><picture><source srcset=\"assets/img/avatar/av-bunny.webp\" type=\"image/webp\"><img src=\"assets/img/avatar/av-bunny.png\" alt=\"\" loading=\"lazy\" decoding=\"async\" width=\"224\" height=\"224\"></picture></span> <div class=\"winner-banner-info\"> <span class=\"winner-banner-label\">Победитель</span> <strong class=\"winner-banner-name\">Тест Участник</s"
+      },
+      {
+        "tag": "DIV",
+        "cls": "winner-banner-info",
+        "text": "ПОБЕДИТЕЛЬ Тест Участник",
+        "html": "<div class=\"winner-banner-info\"> <span class=\"winner-banner-label\">Победитель</span> <strong class=\"winner-banner-name\">Тест Участник</strong> </div>"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "winner-banner-label",
+        "text": "ПОБЕДИТЕЛЬ",
+        "html": "<span class=\"winner-banner-label\">Победитель</span>"
+      },
+      {
+        "tag": "STRONG",
+        "cls": "winner-banner-name",
+        "text": "Тест Участник",
+        "html": "<strong class=\"winner-banner-name\">Тест Участник</strong>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "winner-banner-price",
+        "text": "ЦЕНА 1 050 ₽",
+        "html": "<div class=\"winner-banner-price\"> <span class=\"winner-banner-label\">Цена</span> <span class=\"amount\">1 050 ₽</span> </div>"
+      }
+    ],
+    "mainText": "Каталог › Аукционы › QA Кроха аукцион минимальной ставки 74171c Игрушки Аукцион б/у Как новое Самовывоз QA Кроха аукцион минимальной ставки 74171c ✓ АУКЦИОН ЗАВЕРШЁН ПОБЕДИТЕЛЬ Тест Участник ЦЕНА 1 050 ₽ ЦЕНА ПРОДАЖИ 1 050 ₽ старт 1 000 ₽ · шаг 50 ₽ · завершён Описание Синтетическая запись для сценариев автотестов на выделенном QA-стенде Кроха. Крха БББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББББ Каань без оценок продано 1 Написать продавцу Пожаловаться История ставок (1) КТО СТАВКА КОГДА Тест Участник (Москва) 1 050 ₽ 05.12.2026 08:06"
+  },
+  "104_chat_head": {
+    "head": {
+      "tag": "HEADER",
+      "cls": "chat-head",
+      "text": "Маша\nОБЪЯВЛЕНИЕ\nРазвивающий коврик ретест 20261125174416\n→",
+      "x": 18,
+      "right": 347,
+      "y": 144,
+      "w": 329,
+      "h": 131,
+      "sw": 329,
+      "cw": 329,
+      "ow": "visible",
+      "ws": "normal",
+      "toh": "clip",
+      "wrap": "normal",
+      "minW": "auto",
+      "flex": "0 1 auto",
+      "html": "<header class=\"chat-head\"> <a class=\"icon-btn chat-back\" href=\"account.php?tab=messages\" data-tooltip=\"Ко всем диалогам\" aria-label=\"Ко всем диалогам\"> <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"19\" y1=\"12\" x2=\"5\" y2=\"12\"></line><polyline points=\"12 19 5 12 12 5\"></polyline></svg> </a> <a class=\"chat-user\" href=\"profile.php?id=21\"> <span class=\"avatar avatar-sm has-drawn\"><picture><source srcset=\"assets/img/avatar/av-house.webp\" type=\"image/webp\"><img src=\"assets/img/avatar/av-house.png\" alt=\"\" loading=\"lazy\" decoding=\"async\" width=\"224\" height=\"224\"></picture"
+    },
+    "name": {
+      "tag": "SPAN",
+      "cls": "chat-user-name",
+      "text": "Маша",
+      "x": 126,
+      "right": 279,
+      "y": 167,
+      "w": 153,
+      "h": 18,
+      "sw": 153,
+      "cw": 153,
+      "ow": "hidden",
+      "ws": "nowrap",
+      "toh": "ellipsis",
+      "wrap": "normal",
+      "minW": "auto",
+      "flex": "0 1 auto",
+      "html": "<span class=\"chat-user-name\" title=\"Маша\">Маша</span>"
+    },
+    "sub": {
+      "tag": "SPAN",
+      "cls": "chat-user-sub",
+      "text": "Москва · рейтинг 4.7/5",
+      "x": 0,
+      "right": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "sw": 0,
+      "cw": 0,
+      "ow": "hidden",
+      "ws": "nowrap",
+      "toh": "ellipsis",
+      "wrap": "normal",
+      "minW": "0px",
+      "flex": "0 1 auto",
+      "html": "<span class=\"chat-user-sub\"> Москва · рейтинг 4.7/5 </span>"
+    },
+    "buttons": [
+      {
+        "text": "Ко всем диалогам",
+        "cls": "icon-btn chat-back",
+        "x": 32,
+        "right": 76,
+        "y": 154,
+        "w": 44
+      },
+      {
+        "text": "Маша",
+        "cls": "chat-user",
+        "x": 86,
+        "right": 279,
+        "y": 161,
+        "w": 193
+      },
+      {
+        "text": "ОБЪЯВЛЕНИЕ\nРазвивающий коврик ретест 20261125174416\n→",
+        "cls": "chip chat-topic",
+        "x": 32,
+        "right": 333,
+        "y": 206,
+        "w": 301
+      },
+      {
+        "text": "В архив",
+        "cls": "icon-btn",
+        "x": 289,
+        "right": 333,
+        "y": 154,
+        "w": 44
+      },
+      {
+        "text": "",
+        "cls": "icon-btn chat-expand",
+        "x": 0,
+        "right": 0,
+        "y": 0,
+        "w": 0
+      }
+    ]
+  }
+}

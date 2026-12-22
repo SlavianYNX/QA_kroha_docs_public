@@ -1,0 +1,50 @@
+{
+  "/index.php": {
+    "status": 200,
+    "size": 121528,
+    "xfo": "SAMEORIGIN",
+    "nosniff": "nosniff",
+    "csp": null,
+    "hsts": null,
+    "referrer": "strict-origin-when-cross-origin",
+    "perms": "camera=(), microphone=(), geolocation=()",
+    "server": "nginx/1.30.9"
+  },
+  "/register.php": {
+    "status": 200,
+    "size": 106317,
+    "xfo": "SAMEORIGIN",
+    "nosniff": "nosniff",
+    "csp": null,
+    "hsts": null,
+    "referrer": "strict-origin-when-cross-origin",
+    "perms": "camera=(), microphone=(), geolocation=()",
+    "server": "nginx/1.30.9"
+  },
+  "/item.php?id=1": {
+    "status": 200,
+    "size": 120780,
+    "xfo": "SAMEORIGIN",
+    "nosniff": "nosniff",
+    "csp": null,
+    "hsts": null,
+    "referrer": "strict-origin-when-cross-origin",
+    "perms": "camera=(), microphone=(), geolocation=()",
+    "server": "nginx/1.30.9"
+  },
+  "/index.php?page=9999": {
+    "status": 200,
+    "size": 109975,
+    "xfo": "SAMEORIGIN",
+    "nosniff": "nosniff",
+    "csp": null,
+    "hsts": null,
+    "referrer": "strict-origin-when-cross-origin",
+    "perms": "camera=(), microphone=(), geolocation=()",
+    "server": "nginx/1.30.9"
+  },
+  "http_redirect": {
+    "status": 200,
+    "url": "http://cu890693.tw1.ru/index.php"
+  }
+}

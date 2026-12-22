@@ -1,0 +1,456 @@
+{
+  "date": "22.12.2026",
+  "registry": "Дефекты_Кроха_22_12_26.xlsx",
+  "in_registry": 243,
+  "M": {
+    "agree": 168,
+    "conflict": 72,
+    "empty": 3,
+    "conflicts": [
+      {
+        "id": 10,
+        "M": "NOT APPLICABLE",
+        "M_verdict": "BLOCKED",
+        "sweep": "PASS"
+      },
+      {
+        "id": 12,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 15,
+        "M": "NOT APPLICABLE",
+        "M_verdict": "BLOCKED",
+        "sweep": "PASS"
+      },
+      {
+        "id": 17,
+        "M": "NOT APPLICABLE",
+        "M_verdict": "BLOCKED",
+        "sweep": "PASS"
+      },
+      {
+        "id": 36,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 39,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 40,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 43,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 48,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 54,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 56,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 57,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 59,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 61,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 65,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 66,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 67,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 68,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 70,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 72,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 73,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 75,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 86,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 95,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 99,
+        "M": "NOT APPLICABLE",
+        "M_verdict": "BLOCKED",
+        "sweep": "PASS"
+      },
+      {
+        "id": 104,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 106,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 108,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 115,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 117,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 121,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 125,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 126,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 132,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 133,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 137,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 138,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 144,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 148,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 151,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 160,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 170,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 171,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 172,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 173,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 174,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 178,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 181,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 185,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 190,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 193,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 196,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 197,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 200,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 201,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 202,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 203,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 204,
+        "M": "NOT APPLICABLE",
+        "M_verdict": "BLOCKED",
+        "sweep": "PASS"
+      },
+      {
+        "id": 205,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 206,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 210,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 211,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 214,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 215,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 216,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 220,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 222,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 223,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 224,
+        "M": "FAILED",
+        "M_verdict": "FAIL",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 225,
+        "M": "PASSED",
+        "M_verdict": "PASS",
+        "sweep": "BLOCKED"
+      },
+      {
+        "id": 228,
+        "M": "FAIL",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      },
+      {
+        "id": 237,
+        "M": "FAIL",
+        "M_verdict": "FAIL",
+        "sweep": "PASS"
+      }
+    ],
+    "empty_ids": [
+      227,
+      231,
+      232
+    ]
+  },
+  "N": {
+    "agree": 243,
+    "conflict": 0,
+    "empty": 0,
+    "conflicts": [],
+    "empty_ids": []
+  }
+}
