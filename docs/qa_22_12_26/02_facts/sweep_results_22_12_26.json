@@ -1504,7 +1504,7 @@
     "verdict": "PASS",
     "fact": "лот «Качалка» в БД отсутствует; проверено 6 лотов в каталоге — все фото загружаются (naturalWidth>0), 404 не найдено",
     "shot": "",
-    "date": "14.12.2026"
+    "date": "22.12.2026"
   },
   "235": {
     "group": "sweep_g12_catalog",
@@ -1651,69 +1651,69 @@
     "verdict": "FAIL",
     "fact": "HTTP 200: заголовка Content-Security-Policy нет (ключи ответа: ['cache-control', 'connection', 'content-type', 'date', 'expires', 'permissions-policy', 'pragma', 'referrer-policy', 'server', 'set-cookie', 'transfer-encoding', 'vary'])",
     "shot": "",
-    "date": "14.12.2026"
+    "date": "22.12.2026"
   },
   "237": {
     "group": "sweep_g15_secapi",
     "verdict": "PASS",
     "fact": "HTTP 200: X-Frame-Options: SAMEORIGIN",
     "shot": "",
-    "date": "18.12.2026"
+    "date": "22.12.2026"
   },
   "238": {
     "group": "sweep_g15_secapi",
     "verdict": "PASS",
     "fact": "HTTP 200: X-Content-Type-Options: nosniff",
     "shot": "",
-    "date": "14.12.2026"
+    "date": "22.12.2026"
   },
   "239": {
     "group": "sweep_g15_secapi",
     "verdict": "FAIL",
-    "fact": "HTTP 0: Strict-Transport-Security отсутствует (HTTPS не принудителен)",
+    "fact": "HTTP 200: Strict-Transport-Security отсутствует (HTTPS не принудителен)",
     "shot": "",
-    "date": "14.12.2026"
+    "date": "22.12.2026"
   },
   "240": {
     "group": "sweep_g15_secapi",
     "verdict": "FAIL",
     "fact": "http://cu890693.tw1.ru/ отдаёт HTTP 200 без редиректа на HTTPS (Location=http://cu890693.tw1.ru/)",
     "shot": "",
-    "date": "14.12.2026"
+    "date": "22.12.2026"
   },
   "241": {
     "group": "sweep_g15_secapi",
     "verdict": "FAIL",
     "fact": "HTTP 200, bytes=106318 — отдаёт полный контент вместо 404",
     "shot": "",
-    "date": "14.12.2026"
+    "date": "22.12.2026"
   },
   "242": {
     "group": "sweep_g15_secapi",
     "verdict": "PASS",
     "fact": "уровни заголовков идут без пропусков: ['H1', 'H2', 'H2', 'H2', 'H2', 'H2', 'H2', 'H2', 'H2', 'H2', 'H2', 'H2']",
     "shot": "g15_242.png",
-    "date": "18.12.2026"
+    "date": "22.12.2026"
   },
   "243": {
     "group": "sweep_g15_secapi",
     "verdict": "FAIL",
     "fact": "H1 на странице регистрации отсутствует (https://cu890693.tw1.ru/register.php)",
     "shot": "g15_243.png",
-    "date": "18.12.2026"
+    "date": "22.12.2026"
   },
   "244": {
     "group": "sweep_g15_secapi",
     "verdict": "PASS",
     "fact": "Referrer-Policy: strict-origin-when-cross-origin; Permissions-Policy: camera=(), microphone=(), geolocation=()",
     "shot": "",
-    "date": "14.12.2026"
+    "date": "22.12.2026"
   },
   "245": {
     "group": "sweep_g15_secapi",
     "verdict": "FAIL",
     "fact": "раскрывается: Server=nginx/1.30.9, X-Powered-by=— (HTTP 200)",
     "shot": "",
-    "date": "14.12.2026"
+    "date": "22.12.2026"
   }
 }
