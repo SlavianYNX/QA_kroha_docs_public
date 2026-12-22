@@ -7870,6 +7870,10 @@
     ],
     "note": "Повторная проверка 22.12.2026 (заголовки/HTTPS/контракт каталога/фото и H1–H6): вердикты не изменились, даты и факты обновлены."
   },
+  "screenshots_annotated": {
+    "done": 331,
+    "skipped": 0
+  },
   "files": [
     "01_registry/registry_22_12_dump.json",
     "01_registry/registry_reconcile_22_12.json",
